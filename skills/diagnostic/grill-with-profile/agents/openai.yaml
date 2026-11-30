@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill With Profile"
+  short_description: "有状态数学深度追问，同步沉淀学习洞察记录与破题暗号词典"
+policy:
+  allow_implicit_invocation: false

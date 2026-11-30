@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190">
+  <rect width="540" height="190" fill="#ffffff"/>
+  <defs>
+    <g id="wgrid">
+      <rect x="0" y="0" width="54" height="54" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+      <line x1="18" y1="0" x2="18" y2="54" stroke="#111" stroke-width="1.2"/>
+      <line x1="36" y1="0" x2="36" y2="54" stroke="#111" stroke-width="1.2"/>
+      <line x1="0" y1="18" x2="54" y2="18" stroke="#111" stroke-width="1.2"/>
+      <line x1="0" y1="36" x2="54" y2="36" stroke="#111" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <!-- Inside window pattern: [[1,1,0],[0,1,0],[0,0,1]] -->
+  <text x="225" y="45" font-family="sans-serif" font-size="14" font-weight="600" fill="#111" text-anchor="end">屋里贴在窗户上的图案：</text>
+  <g transform="translate(240,14)">
+    <use href="#wgrid"/>
+    <rect x="0" y="0" width="36" height="18" fill="#111"/>
+    <rect x="18" y="18" width="18" height="18" fill="#111"/>
+    <rect x="36" y="36" width="18" height="18" fill="#111"/>
+  </g>
+
+  <line x1="20" y1="84" x2="520" y2="84" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- (A): [[1,1,0],[1,0,0],[0,0,1]] -->
+  <text x="16" y="148" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(A)</text>
+  <g transform="translate(42,110)">
+    <use href="#wgrid"/>
+    <rect x="0" y="0" width="36" height="18" fill="#111"/>
+    <rect x="0" y="18" width="18" height="18" fill="#111"/>
+    <rect x="36" y="36" width="18" height="18" fill="#111"/>
+  </g>
+
+  <!-- (B): [[1,1,0],[0,1,0],[0,0,1]] (unflipped distractor) -->
+  <text x="120" y="148" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(B)</text>
+  <g transform="translate(146,110)">
+    <use href="#wgrid"/>
+    <rect x="0" y="0" width="36" height="18" fill="#111"/>
+    <rect x="18" y="18" width="18" height="18" fill="#111"/>
+    <rect x="36" y="36" width="18" height="18" fill="#111"/>
+  </g>
+
+  <!-- (C): [[0,1,1],[0,0,1],[0,1,0]] -->
+  <text x="224" y="148" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(C)</text>
+  <g transform="translate(250,110)">
+    <use href="#wgrid"/>
+    <rect x="18" y="0" width="36" height="18" fill="#111"/>
+    <rect x="36" y="18" width="18" height="18" fill="#111"/>
+    <rect x="18" y="36" width="18" height="18" fill="#111"/>
+  </g>
+
+  <!-- (D): [[0,1,1],[0,1,0],[1,0,0]] (TRUE HORIZONTAL MIRROR!) -->
+  <text x="328" y="148" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(D)</text>
+  <g transform="translate(354,110)">
+    <use href="#wgrid"/>
+    <rect x="18" y="0" width="36" height="18" fill="#111"/>
+    <rect x="18" y="18" width="18" height="18" fill="#111"/>
+    <rect x="0" y="36" width="18" height="18" fill="#111"/>
+  </g>
+
+  <!-- (E): [[0,1,1],[0,0,1],[1,0,0]] -->
+  <text x="432" y="148" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(E)</text>
+  <g transform="translate(458,110)">
+    <use href="#wgrid"/>
+    <rect x="18" y="0" width="36" height="18" fill="#111"/>
+    <rect x="36" y="18" width="18" height="18" fill="#111"/>
+    <rect x="0" y="36" width="18" height="18" fill="#111"/>
+  </g>
+</svg>

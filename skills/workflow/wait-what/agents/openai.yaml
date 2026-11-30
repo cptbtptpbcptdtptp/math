@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wait What"
+  short_description: "急刹车重讲：补齐跳步背景并用具象大白话重新讲透刚才那一步"
+policy:
+  allow_implicit_invocation: false

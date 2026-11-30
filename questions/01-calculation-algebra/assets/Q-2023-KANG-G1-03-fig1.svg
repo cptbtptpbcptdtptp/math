@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 135">
+  <rect width="550" height="135" fill="#ffffff"/>
+  <defs>
+    <g id="bowl">
+      <circle cx="0" cy="0" r="34" fill="#F8FAFC" stroke="#475569" stroke-width="1.5"/>
+      <ellipse cx="0" cy="-28" rx="20" ry="5" fill="#ffffff" stroke="#475569" stroke-width="1.3"/>
+    </g>
+    <g id="ball_y"><circle r="10.5" fill="#FEF08A" stroke="#334155" stroke-width="1.2"/></g>
+    <g id="ball_b"><circle r="10.5" fill="#BFDBFE" stroke="#334155" stroke-width="1.2"/></g>
+    <g id="ball_g"><circle r="10.5" fill="#86EFAC" stroke="#334155" stroke-width="1.2"/></g>
+    <g id="ball_r"><circle r="10.5" fill="#FCA5A5" stroke="#334155" stroke-width="1.2"/></g>
+    <g id="ball_o"><circle r="10.5" fill="#FDBA74" stroke="#334155" stroke-width="1.2"/></g>
+    <g id="ball_p"><circle r="10.5" fill="#D8B4FE" stroke="#334155" stroke-width="1.2"/></g>
+  </defs>
+
+  <!-- (A): 8, 7, 4, 9 (sum = 28) -->
+  <g transform="translate(60,68)">
+    <text x="-48" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#111">(A)</text>
+    <use href="#bowl"/>
+    <use href="#ball_y" x="-11" y="-6"/><use href="#ball_b" x="12" y="-6"/>
+    <use href="#ball_g" x="-8" y="16"/><use href="#ball_r" x="15" y="12"/>
+    <g font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle" dominant-baseline="central">
+      <text x="-11" y="-6">8</text><text x="12" y="-6">7</text><text x="-8" y="16">4</text><text x="15" y="12">9</text>
+    </g>
+  </g>
+
+  <!-- (B): 4, 6, 7, 9 (sum = 26) -->
+  <g transform="translate(168,68)">
+    <text x="-48" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#111">(B)</text>
+    <use href="#bowl"/>
+    <use href="#ball_g" x="-12" y="-6"/><use href="#ball_o" x="12" y="-7"/>
+    <use href="#ball_b" x="-8" y="16"/><use href="#ball_r" x="15" y="14"/>
+    <g font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle" dominant-baseline="central">
+      <text x="-12" y="-6">4</text><text x="12" y="-7">6</text><text x="-8" y="16">7</text><text x="15" y="14">9</text>
+    </g>
+  </g>
+
+  <!-- (C): 7, 9, 4, 7 (sum = 27) -->
+  <g transform="translate(276,68)">
+    <text x="-48" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#111">(C)</text>
+    <use href="#bowl"/>
+    <use href="#ball_b" x="-12" y="-6"/><use href="#ball_r" x="13" y="-6"/>
+    <use href="#ball_g" x="-8" y="16"/><use href="#ball_b" x="15" y="15"/>
+    <g font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle" dominant-baseline="central">
+      <text x="-12" y="-6">7</text><text x="13" y="-6">9</text><text x="-8" y="16">4</text><text x="15" y="15">7</text>
+    </g>
+  </g>
+
+  <!-- (D): 9, 7, 4, 4 (sum = 24) -->
+  <g transform="translate(384,68)">
+    <text x="-48" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#111">(D)</text>
+    <use href="#bowl"/>
+    <use href="#ball_r" x="-13" y="-6"/><use href="#ball_b" x="13" y="-5"/>
+    <use href="#ball_g" x="-9" y="16"/><use href="#ball_g" x="15" y="15"/>
+    <g font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle" dominant-baseline="central">
+      <text x="-13" y="-6">9</text><text x="13" y="-5">7</text><text x="-9" y="16">4</text><text x="15" y="15">4</text>
+    </g>
+  </g>
+
+  <!-- (E): 7, 4, 9, 5 (sum = 25) -->
+  <g transform="translate(492,68)">
+    <text x="-48" y="34" font-family="sans-serif" font-size="14" font-weight="700" fill="#111">(E)</text>
+    <use href="#bowl"/>
+    <use href="#ball_b" x="-13" y="-6"/><use href="#ball_g" x="13" y="-7"/>
+    <use href="#ball_r" x="-10" y="15"/><use href="#ball_p" x="14" y="14"/>
+    <g font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle" dominant-baseline="central">
+      <text x="-13" y="-6">7</text><text x="13" y="-7">4</text><text x="-10" y="15">9</text><text x="14" y="14">5</text>
+    </g>
+  </g>
+</svg>

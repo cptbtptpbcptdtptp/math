@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260">
+  <rect width="320" height="260" fill="#ffffff"/>
+  <defs>
+    <!-- Single pencil centered at (0,0), total body length 160: eraser on left (-88..-72), body (-72..68), cone (68..92) -->
+    <g id="pencil">
+      <!-- Eraser -->
+      <rect x="-92" y="-6" width="14" height="12" rx="2" fill="#F48FB1" stroke="#D87093" stroke-width="0.8"/>
+      <!-- Ferrule (silver ring) -->
+      <rect x="-78" y="-6" width="6" height="12" fill="#CFD8DC" stroke="#90A4AE" stroke-width="0.8"/>
+      <!-- Wooden hex shaft -->
+      <rect x="-72" y="-6" width="140" height="3.5" fill="#FFCA28"/>
+      <rect x="-72" y="-2.5" width="140" height="5" fill="#FFB300"/>
+      <rect x="-72" y="2.5" width="140" height="3.5" fill="#FFA000"/>
+      <rect x="-72" y="-6" width="140" height="12" fill="none" stroke="#C68400" stroke-width="0.6"/>
+      <!-- Sharpened wood cone -->
+      <polygon points="68,-6 92,0 68,6" fill="#FFE0B2" stroke="#C68400" stroke-width="0.6"/>
+      <!-- Graphite lead tip -->
+      <polygon points="84,-2 92,0 84,2" fill="#263238"/>
+    </g>
+  </defs>
+  <!-- 8 overlapping pencils matching 2025 Felix Q3: 8 tips & 8 erasers around perimeter -->
+  <use href="#pencil" transform="translate(160,130) rotate(-108)"/>
+  <use href="#pencil" transform="translate(160,130) rotate(-66)"/>
+  <use href="#pencil" transform="translate(162,122) rotate(148)"/>
+  <use href="#pencil" transform="translate(164,138) rotate(160)"/>
+  <use href="#pencil" transform="translate(158,134) rotate(2)"/>
+  <use href="#pencil" transform="translate(162,126) rotate(26)"/>
+  <use href="#pencil" transform="translate(156,132) rotate(38)"/>
+  <use href="#pencil" transform="translate(155,128) rotate(-152)"/>
+</svg>

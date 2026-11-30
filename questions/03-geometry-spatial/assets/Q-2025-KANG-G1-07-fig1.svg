@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <rect width="640" height="310" fill="#ffffff"/>
+  <!-- Top Padlock with Keyhole: Top=Square, Middle=Up-Triangle, Bottom=Circle -->
+  <g transform="translate(270, 12)">
+    <!-- Shackle -->
+    <path d="M 28,48 L 28,26 A 22,22 0 0,1 72,26 L 72,48" fill="none" stroke="#6E6E6E" stroke-width="10" stroke-linecap="round"/>
+    <!-- Lock body -->
+    <rect x="6" y="42" width="88" height="84" rx="12" fill="#9E9E9E" stroke="#666666" stroke-width="2"/>
+    <path d="M 80,42 L 94,48 L 94,120 L 80,126 Z" fill="#8A8A8A" opacity="0.5"/>
+    <!-- Keyhole (from top to bottom: Square, Upward Triangle, Circle) -->
+    <rect x="42" y="64" width="16" height="15" fill="#2B2B2B"/>
+    <polygon points="50,79 41,94 59,94" fill="#2B2B2B"/>
+    <circle cx="50" cy="102" r="8.5" fill="#2B2B2B"/>
+  </g>
+
+  <defs>
+    <!-- Key handle + shaft going from right handle (75,30) to left blade (22,30) -->
+    <g id="key-base">
+      <ellipse cx="78" cy="28" rx="18" ry="22" fill="#BDBDBD" stroke="#666666" stroke-width="1.5"/>
+      <ellipse cx="86" cy="26" rx="3.5" ry="5" fill="#ffffff" stroke="#666666" stroke-width="1.2"/>
+      <polygon points="30,28 66,20 66,30 30,38" fill="#AFAFAF" stroke="#666666" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <!-- (A): Top=Triangle, Middle=Square, Bottom=Circle -->
+  <g transform="translate(80, 155)">
+    <use href="#key-base"/>
+    <polygon points="26,6 15,22 37,22" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <rect x="17" y="22" width="18" height="16" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <circle cx="26" cy="46" r="9" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <text x="-18" y="54" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(A)</text>
+  </g>
+
+  <!-- (B): Top=Square, Middle=Circle, Bottom=Up-Triangle -->
+  <g transform="translate(275, 155)">
+    <use href="#key-base"/>
+    <rect x="17" y="8" width="18" height="16" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <circle cx="26" cy="32" r="8.5" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <polygon points="26,40 16,56 36,56" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <text x="-18" y="54" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(B)</text>
+  </g>
+
+  <!-- (C): Top=Circle, Middle=Up-Triangle, Bottom=Square -->
+  <g transform="translate(470, 155)">
+    <use href="#key-base"/>
+    <circle cx="26" cy="15" r="8.5" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <polygon points="26,23 16,39 36,39" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <rect x="17" y="39" width="18" height="16" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <text x="-18" y="54" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(C)</text>
+  </g>
+
+  <!-- (D): CORRECT -> Top=Square, Middle=Up-Triangle, Bottom=Circle -->
+  <g transform="translate(175, 238)">
+    <use href="#key-base"/>
+    <rect x="17" y="6" width="18" height="16" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <polygon points="26,22 16,38 36,38" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <circle cx="26" cy="46" r="8.5" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <text x="-18" y="54" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(D)</text>
+  </g>
+
+  <!-- (E): House pentagon (triangle merged on square) + Circle -->
+  <g transform="translate(380, 238)">
+    <use href="#key-base"/>
+    <polygon points="26,6 15,20 15,38 37,38 37,20" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <circle cx="26" cy="46" r="8.5" fill="#CFCFCF" stroke="#555" stroke-width="1.5"/>
+    <text x="-18" y="54" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(E)</text>
+  </g>
+</svg>

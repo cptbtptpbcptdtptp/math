@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240">
+  <rect width="540" height="240" fill="#ffffff"/>
+  <defs>
+    <!-- Green unit cube: origin (0,0) = bottom-back-left corner!
+         Projection axes: +c=(26,0), +r=(-10,9), +z=(0,-26)
+         Back-to-front painter's order: draw r=0,1,2; z=0,1,2; c=0,1,2.
+         Visible faces of a green unit cube from bottom-back-left (0,0):
+           Front face (r=1): (-10,9), (16,9), (16,-17), (-10,-17)
+           Top face   (z=1): (0,-26), (26,-26), (16,-17), (-10,-17)
+           Right face (c=1): (26,0), (16,9), (16,-17), (26,-26) -->
+    <g id="gcube">
+      <polygon points="-10,9 16,9 16,-17 -10,-17" fill="#22C55E" stroke="#111" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="0,-26 26,-26 16,-17 -10,-17" fill="#4ADE80" stroke="#111" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="26,0 16,9 16,-17 26,-26" fill="#16A34A" stroke="#111" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+    <g id="gcube_dot">
+      <use href="#gcube"/>
+      <!-- White small square marker centered on top face (center=(8,-21.5)) -->
+      <polygon points="4,-23.5 12,-23.5 9,-20 1,-20" fill="#ffffff" stroke="#111" stroke-width="0.9"/>
+    </g>
+    <!-- 3x3 Top-view base grid (54x54) -->
+    <g id="tv_grid">
+      <rect width="54" height="54" fill="#ffffff" stroke="#111" stroke-width="1.4"/>
+      <line x1="18" y1="0" x2="18" y2="54" stroke="#111" stroke-width="1.1"/>
+      <line x1="36" y1="0" x2="36" y2="54" stroke="#111" stroke-width="1.1"/>
+      <line x1="0" y1="18" x2="54" y2="18" stroke="#111" stroke-width="1.1"/>
+      <line x1="0" y1="36" x2="54" y2="36" stroke="#111" stroke-width="1.1"/>
+    </g>
+    <g id="wmark">
+      <rect x="4" y="4" width="7" height="7" fill="#ffffff" stroke="#111" stroke-width="0.9"/>
+    </g>
+  </defs>
+
+  <!-- 3x3x3 Transparent Cube anchored at bottom-back-left = (232, 102)
+       Outer corners:
+         Back-Bottom-Left  (0,0,0): (232, 102)
+         Back-Bottom-Right (3,0,0): (310, 102)
+         Back-Top-Left     (0,0,3): (232, 24)
+         Back-Top-Right    (3,0,3): (310, 24)
+         Front-Bottom-Left (0,3,0): (202, 129)
+         Front-Bottom-Right(3,3,0): (280, 129)
+         Front-Top-Left    (0,3,3): (202, 51)
+         Front-Top-Right   (3,3,3): (280, 51) -->
+
+  <!-- 1. Faint floor 3x3 grid & back-right/back wall lines behind cubes -->
+  <g stroke="#cbd5e1" stroke-width="0.9" fill="none">
+    <line x1="258" y1="102" x2="228" y2="129"/>
+    <line x1="284" y1="102" x2="254" y2="129"/>
+    <line x1="222" y1="111" x2="300" y2="111"/>
+    <line x1="212" y1="120" x2="290" y2="120"/>
+    <!-- Back wall outer edges -->
+    <polyline points="232,24 232,102 310,102" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="232" y1="102" x2="202" y2="129" stroke="#64748b" stroke-width="1.2"/>
+  </g>
+
+  <!-- 2. Six Green Unit Cubes in exact back-to-front painter's order -->
+  <!-- r=0, c=0, z=0: (232, 102) -->
+  <use href="#gcube" x="232" y="102"/>
+  <!-- r=0, c=2, z=0: (284, 102) [isolated back-right floor cube] -->
+  <use href="#gcube" x="284" y="102"/>
+  <!-- r=0, c=0, z=1: (232, 76) -->
+  <use href="#gcube" x="232" y="76"/>
+  <!-- r=0, c=0, z=2: (232, 50) [with white square mark] -->
+  <use href="#gcube_dot" x="232" y="50"/>
+  <!-- r=0, c=1, z=2: (258, 50) -->
+  <use href="#gcube" x="258" y="50"/>
+  <!-- r=1, c=0, z=2: (222, 59) [in front of (0,0,2)] -->
+  <use href="#gcube" x="222" y="59"/>
+
+  <!-- 3. Front wireframe & subtle 3x3 ceiling frame -->
+  <g stroke="#334155" stroke-width="1.35" fill="none">
+    <!-- Top 3x3 faint grid -->
+    <g stroke="#94a3b8" stroke-width="0.8">
+      <line x1="258" y1="24" x2="228" y2="51"/>
+      <line x1="284" y1="24" x2="254" y2="51"/>
+      <line x1="222" y1="33" x2="300" y2="33"/>
+      <line x1="212" y1="42" x2="290" y2="42"/>
+    </g>
+    <!-- Front face -->
+    <rect x="202" y="51" width="78" height="78"/>
+    <!-- Back top, back right, depth connectors -->
+    <polyline points="202,51 232,24 310,24 310,102 280,129"/>
+    <line x1="280" y1="51" x2="310" y2="24"/>
+  </g>
+
+  <line x1="20" y1="146" x2="520" y2="146" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Options (A)-(E) at y=166 -->
+  <!-- (A): {(1,1),(1,2),(1,3),(2,1),(3,1)} [5 green] -->
+  <text x="16" y="198" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(A)</text>
+  <g transform="translate(42,165)">
+    <rect x="0" y="0" width="54" height="18" fill="#22C55E"/><rect x="0" y="18" width="18" height="36" fill="#22C55E"/>
+    <rect x="0" y="0" width="54" height="54" fill="none" stroke="#111" stroke-width="1.4"/>
+    <path d="M18,0 V54 M36,0 V54 M0,18 H54 M0,36 H54" stroke="#111" stroke-width="1.1"/>
+    <use href="#wmark"/>
+  </g>
+
+  <!-- (B): {(1,1),(1,2),(1,3),(3,1)} [4 green] -->
+  <text x="120" y="198" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(B)</text>
+  <g transform="translate(146,165)">
+    <rect x="0" y="0" width="54" height="18" fill="#22C55E"/><rect x="0" y="36" width="18" height="18" fill="#22C55E"/>
+    <rect x="0" y="0" width="54" height="54" fill="none" stroke="#111" stroke-width="1.4"/>
+    <path d="M18,0 V54 M36,0 V54 M0,18 H54 M0,36 H54" stroke="#111" stroke-width="1.1"/>
+    <use href="#wmark"/>
+  </g>
+
+  <!-- (C): {(1,1),(1,2),(1,3),(2,2)} [4 green] -->
+  <text x="224" y="198" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(C)</text>
+  <g transform="translate(250,165)">
+    <rect x="0" y="0" width="54" height="18" fill="#22C55E"/><rect x="18" y="18" width="18" height="18" fill="#22C55E"/>
+    <rect x="0" y="0" width="54" height="54" fill="none" stroke="#111" stroke-width="1.4"/>
+    <path d="M18,0 V54 M36,0 V54 M0,18 H54 M0,36 H54" stroke="#111" stroke-width="1.1"/>
+    <use href="#wmark"/>
+  </g>
+
+  <!-- (D): {(1,1),(1,2),(1,3),(2,1),(2,2)} [5 green] -->
+  <text x="328" y="198" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(D)</text>
+  <g transform="translate(354,165)">
+    <rect x="0" y="0" width="54" height="18" fill="#22C55E"/><rect x="0" y="18" width="36" height="18" fill="#22C55E"/>
+    <rect x="0" y="0" width="54" height="54" fill="none" stroke="#111" stroke-width="1.4"/>
+    <path d="M18,0 V54 M36,0 V54 M0,18 H54 M0,36 H54" stroke="#111" stroke-width="1.1"/>
+    <use href="#wmark"/>
+  </g>
+
+  <!-- (E): {(1,1),(1,2),(1,3),(2,1)} [4 green - EXACT TOP VIEW ANSWER!] -->
+  <text x="432" y="198" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(E)</text>
+  <g transform="translate(458,165)">
+    <rect x="0" y="0" width="54" height="18" fill="#22C55E"/><rect x="0" y="18" width="18" height="18" fill="#22C55E"/>
+    <rect x="0" y="0" width="54" height="54" fill="none" stroke="#111" stroke-width="1.4"/>
+    <path d="M18,0 V54 M36,0 V54 M0,18 H54 M0,36 H54" stroke="#111" stroke-width="1.1"/>
+    <use href="#wmark"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <rect width="680" height="310" fill="#ffffff"/>
+  <defs>
+    <!-- 8x8 grid, cell size 14px -> 112x112 -->
+    <g id="grid8">
+      <rect x="0" y="0" width="112" height="112" fill="#FFFDF7" stroke="#7A6A58" stroke-width="1"/>
+      <path d="M14,0v112 M28,0v112 M42,0v112 M56,0v112 M70,0v112 M84,0v112 M98,0v112
+               M0,14h112 M0,28h112 M0,42h112 M0,56h112 M0,70h112 M0,84h112 M0,98h112"
+            stroke="#9E8E7E" stroke-width="0.8"/>
+      <!-- Baby kangaroo start marker at (0, 42) [row 3] & Mother kangaroo at right (112, 56) [row 4] -->
+      <circle cx="0" cy="42" r="3.5" fill="#D9531E"/>
+      <text x="-14" y="46" font-size="11" font-family="sans-serif" fill="#B84B18">🦘</text>
+      <circle cx="112" cy="56" r="3.5" fill="#D9531E"/>
+      <text x="116" y="62" font-size="18" font-family="sans-serif">🦘</text>
+    </g>
+  </defs>
+
+  <!-- (A): (0,3)->(2,3)->(2,2)->(5,2)->(5,3)->(7,3)->(7,4)->(8,4) length = 11 -->
+  <g transform="translate(52, 18)">
+    <use href="#grid8"/>
+    <polyline points="0,42 28,42 28,28 70,28 70,42 98,42 98,56 112,56" fill="none" stroke="#E51C23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-34" y="112" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(A)</text>
+  </g>
+
+  <!-- (B): (0,3)->(1,3)->(1,5)->(3,5)->(3,6)->(6,6)->(6,4)->(8,4) length = 13 -->
+  <g transform="translate(272, 18)">
+    <use href="#grid8"/>
+    <polyline points="0,42 14,42 14,70 42,70 42,84 84,84 84,56 112,56" fill="none" stroke="#E51C23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-34" y="112" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(B)</text>
+  </g>
+
+  <!-- (C): (0,3)->(2,3)->(2,1)->(6,1)->(6,4)->(8,4) length = 13 -->
+  <g transform="translate(492, 18)">
+    <use href="#grid8"/>
+    <polyline points="0,42 28,42 28,14 84,14 84,56 112,56" fill="none" stroke="#E51C23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-34" y="112" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(C)</text>
+  </g>
+
+  <!-- (D): (0,3)->(2,3)->(2,5)->(3,5)->(3,6)->(6,6)->(6,4)->(8,4) length = 13 -->
+  <g transform="translate(155, 172)">
+    <use href="#grid8"/>
+    <polyline points="0,42 28,42 28,70 42,70 42,84 84,84 84,56 112,56" fill="none" stroke="#E51C23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-34" y="112" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(D)</text>
+  </g>
+
+  <!-- (E): (0,3)->(1,3)->(1,4)->(4,4)->(4,6)->(6,6)->(6,4)->(8,4) length = 13 -->
+  <g transform="translate(385, 172)">
+    <use href="#grid8"/>
+    <polyline points="0,42 14,42 14,56 56,56 56,84 84,84 84,56 112,56" fill="none" stroke="#E51C23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-34" y="112" font-size="15" font-family="sans-serif" font-weight="bold" fill="#111">(E)</text>
+  </g>
+</svg>

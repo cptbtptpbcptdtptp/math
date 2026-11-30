@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 195">
+  <rect width="540" height="195" fill="#ffffff"/>
+  <defs>
+    <g id="car">
+      <!-- Car length = 80px, height ~ 44px above road -->
+      <path d="M4,-12 L4,-24 Q6,-28 16,-30 L26,-44 Q28,-47 34,-47 L60,-47 Q66,-47 68,-44 L76,-28 Q82,-24 82,-12 Z" fill="#AED581" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Windows -->
+      <polygon points="30,-42 46,-42 46,-28 21,-28" fill="#E8F5E9" stroke="#111" stroke-width="1.3"/>
+      <polygon points="50,-42 63,-42 70,-28 50,-28" fill="#E8F5E9" stroke="#111" stroke-width="1.3"/>
+      <!-- Wheels -->
+      <circle cx="22" cy="-10" r="9.5" fill="#37474F" stroke="#111" stroke-width="1.5"/>
+      <circle cx="22" cy="-10" r="4" fill="#ECEFF1"/>
+      <circle cx="66" cy="-10" r="9.5" fill="#37474F" stroke="#111" stroke-width="1.5"/>
+      <circle cx="66" cy="-10" r="4" fill="#ECEFF1"/>
+    </g>
+  </defs>
+
+  <!-- Bridge 1: 3 cars (each 80px), bridge span x=40..500 (460px). Let 1m=16px, car=5m=80px!
+       Wait top gaps: 1m(16) + car(80) + 2m(32) + car(80) + 1m(16) + car(80) + 2m(32) = 336px -> use 1m=20px, car=100px!
+       Total bridge length = 21m -> 21 * 21 = 441px! Let x=48..489, 1m=21px, car=105px!
+       Top: 1m(21) [48..69], car1 [69..174], 2m(42) [174..216], car2 [216..321], 1m(21) [321..342], car3 [342..447], 2m(42) [447..489] -->
+  <g transform="translate(0,0)">
+    <rect x="44" y="80" width="452" height="7" rx="2" fill="#111"/>
+    <g transform="translate(69,80) scale(1.22,1)"><use href="#car"/></g>
+    <g transform="translate(216,80) scale(1.22,1)"><use href="#car"/></g>
+    <g transform="translate(342,80) scale(1.22,1)"><use href="#car"/></g>
+    <!-- Gap labels -->
+    <g stroke="#111" stroke-width="1.2" font-family="sans-serif" font-size="12" font-weight="600" fill="#111" text-anchor="middle">
+      <line x1="48" y1="68" x2="67" y2="68"/><text x="57" y="61" stroke="none">1 m</text>
+      <line x1="176" y1="68" x2="214" y2="68"/><text x="195" y="61" stroke="none">2 m</text>
+      <line x1="323" y1="68" x2="340" y2="68"/><text x="331" y="61" stroke="none">1 m</text>
+      <line x1="449" y1="68" x2="487" y2="68"/><text x="468" y="61" stroke="none">2 m</text>
+    </g>
+  </g>
+
+  <!-- Bridge 2: 2 cars (105px each): 4m(84) [48..132], car1 [132..237], 4m(84) [237..321], car2 [321..426], 3m(63) [426..489] -->
+  <g transform="translate(0,92)">
+    <rect x="44" y="80" width="452" height="7" rx="2" fill="#111"/>
+    <g transform="translate(132,80) scale(1.22,1)"><use href="#car"/></g>
+    <g transform="translate(321,80) scale(1.22,1)"><use href="#car"/></g>
+    <g stroke="#111" stroke-width="1.2" font-family="sans-serif" font-size="12" font-weight="600" fill="#111" text-anchor="middle">
+      <line x1="48" y1="68" x2="130" y2="68"/><text x="89" y="61" stroke="none">4 m</text>
+      <line x1="239" y1="68" x2="319" y2="68"/><text x="279" y="61" stroke="none">4 m</text>
+      <line x1="428" y1="68" x2="487" y2="68"/><text x="457" y="61" stroke="none">3 m</text>
+    </g>
+  </g>
+</svg>

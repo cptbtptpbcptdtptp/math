@@ -1,0 +1,3 @@
+interface:
+  display_name: "Daily Check-in"
+  short_description: "按 75%~85% 心流区召回生成今日 15 分钟数学打卡题单"

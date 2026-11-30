@@ -1,0 +1,5 @@
+interface:
+  display_name: "Craft Problems"
+  short_description: "规则驱动的精准数学巧题创作与程序双盲验题"
+policy:
+  allow_implicit_invocation: true

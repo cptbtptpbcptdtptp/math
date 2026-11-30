@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245">
+  <rect width="540" height="245" fill="#ffffff"/>
+  <defs>
+    <!-- Frog (green) -->
+    <g id="t_frog">
+      <ellipse cx="0" cy="2" rx="9" ry="7" fill="#4ADE80" stroke="#166534" stroke-width="1.1"/>
+      <circle cx="-4" cy="-5" r="3" fill="#4ADE80" stroke="#166534" stroke-width="1"/>
+      <circle cx="4" cy="-5" r="3" fill="#4ADE80" stroke="#166534" stroke-width="1"/>
+      <circle cx="-4" cy="-5.5" r="1.1" fill="#111"/>
+      <circle cx="4" cy="-5.5" r="1.1" fill="#111"/>
+      <path d="M-9,5 Q-12,9 -7,10 M9,5 Q12,9 7,10" fill="none" stroke="#166534" stroke-width="1.3"/>
+    </g>
+    <!-- Duck (yellow) -->
+    <g id="t_duck">
+      <ellipse cx="1" cy="3" rx="8.5" ry="6" fill="#FACC15" stroke="#854D0E" stroke-width="1.1"/>
+      <circle cx="-4" cy="-4" r="5" fill="#FACC15" stroke="#854D0E" stroke-width="1.1"/>
+      <polygon points="-9,-4 -13,-2.5 -9,-1" fill="#FB923C" stroke="#854D0E" stroke-width="0.9"/>
+      <circle cx="-5.5" cy="-5" r="1" fill="#111"/>
+    </g>
+    <!-- Ladybug (red with spots) -->
+    <g id="t_bug">
+      <circle cx="0" cy="1" r="8" fill="#EF4444" stroke="#7F1D1D" stroke-width="1.1"/>
+      <path d="M-5,-5 A7,7 0 0,1 5,-5 Z" fill="#111"/>
+      <line x1="0" y1="-5" x2="0" y2="9" stroke="#111" stroke-width="1.2"/>
+      <circle cx="-3.5" cy="0" r="1.4" fill="#111"/><circle cx="3.5" cy="0" r="1.4" fill="#111"/>
+      <circle cx="-3" cy="4.5" r="1.4" fill="#111"/><circle cx="3" cy="4.5" r="1.4" fill="#111"/>
+    </g>
+    <!-- Hippo (blue) -->
+    <g id="t_hippo">
+      <ellipse cx="1" cy="2" rx="8.5" ry="6" fill="#38BDF8" stroke="#075985" stroke-width="1.1"/>
+      <ellipse cx="-7" cy="-1" rx="5.5" ry="4.5" fill="#7DD3FC" stroke="#075985" stroke-width="1.1"/>
+      <circle cx="-5" cy="-4.5" r="1.8" fill="#38BDF8" stroke="#075985" stroke-width="0.9"/>
+      <rect x="-5" y="7" width="3" height="3.5" fill="#38BDF8" stroke="#075985" stroke-width="0.9"/>
+      <rect x="4" y="7" width="3" height="3.5" fill="#38BDF8" stroke="#075985" stroke-width="0.9"/>
+    </g>
+  </defs>
+
+  <!-- 5 Baskets A..E (96x64 boxes, spacing 102) -->
+  <!-- Basket A: Frog, Duck, Duck, Ladybug -->
+  <g transform="translate(20,14)">
+    <rect width="90" height="62" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
+    <use href="#t_frog" x="24" y="18"/><use href="#t_duck" x="66" y="18"/>
+    <use href="#t_duck" x="24" y="45"/><use href="#t_bug" x="66" y="45"/>
+    <text x="45" y="77" font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle">A</text>
+  </g>
+  <!-- Basket B: Ladybug, Frog, Ladybug, Hippo -->
+  <g transform="translate(122,14)">
+    <rect width="90" height="62" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
+    <use href="#t_bug" x="24" y="18"/><use href="#t_frog" x="66" y="18"/>
+    <use href="#t_bug" x="24" y="45"/><use href="#t_hippo" x="66" y="45"/>
+    <text x="45" y="77" font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle">B</text>
+  </g>
+  <!-- Basket C: Duck, Hippo, Frog, Hippo -->
+  <g transform="translate(224,14)">
+    <rect width="90" height="62" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
+    <use href="#t_duck" x="24" y="18"/><use href="#t_hippo" x="66" y="18"/>
+    <use href="#t_frog" x="24" y="45"/><use href="#t_hippo" x="66" y="45"/>
+    <text x="45" y="77" font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle">C</text>
+  </g>
+  <!-- Basket D: Ladybug, Ladybug, Hippo, Duck -->
+  <g transform="translate(326,14)">
+    <rect width="90" height="62" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
+    <use href="#t_bug" x="24" y="18"/><use href="#t_bug" x="66" y="18"/>
+    <use href="#t_hippo" x="24" y="45"/><use href="#t_duck" x="66" y="45"/>
+    <text x="45" y="77" font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle">D</text>
+  </g>
+  <!-- Basket E: Frog, Duck, Hippo, Duck -->
+  <g transform="translate(428,14)">
+    <rect width="90" height="62" rx="6" fill="#F8FAFC" stroke="#64748B" stroke-width="1.3"/>
+    <use href="#t_frog" x="24" y="18"/><use href="#t_duck" x="66" y="18"/>
+    <use href="#t_hippo" x="24" y="45"/><use href="#t_duck" x="66" y="45"/>
+    <text x="45" y="77" font-family="sans-serif" font-size="13" font-weight="700" fill="#111" text-anchor="middle">E</text>
+  </g>
+
+  <line x1="20" y1="100" x2="520" y2="100" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="270" y="117" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">掉在地上混在一起的 16 个玩具（来自其中 4 个篮子）：</text>
+
+  <!-- Floor = A + C + D + E = 3 Frogs, 6 Ducks, 3 Ladybugs, 4 Hippos (16 total) -->
+  <use href="#t_duck" x="95" y="142"/>
+  <use href="#t_bug" x="155" y="148"/>
+  <use href="#t_duck" x="215" y="138"/>
+  <use href="#t_bug" x="275" y="145"/>
+  <use href="#t_hippo" x="340" y="138"/>
+  <use href="#t_duck" x="415" y="142"/>
+
+  <use href="#t_duck" x="75" y="178"/>
+  <use href="#t_hippo" x="145" y="184"/>
+  <use href="#t_duck" x="225" y="176"/>
+  <use href="#t_frog" x="295" y="182"/>
+  <use href="#t_hippo" x="385" y="172"/>
+
+  <use href="#t_frog" x="105" y="216"/>
+  <use href="#t_bug" x="180" y="218"/>
+  <use href="#t_hippo" x="255" y="220"/>
+  <use href="#t_duck" x="345" y="212"/>
+  <use href="#t_frog" x="435" y="215"/>
+</svg>

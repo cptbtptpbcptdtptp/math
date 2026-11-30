@@ -1,0 +1,5 @@
+interface:
+  display_name: "Retro"
+  short_description: "复盘本次伴学或录卷会话中 Agent 与技能库自身的表现，升级规则与校验护栏"
+policy:
+  allow_implicit_invocation: false

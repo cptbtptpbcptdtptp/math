@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 195">
+  <rect width="540" height="195" fill="#ffffff"/>
+  <defs>
+    <!-- Downward equilateral triangle with center at (0,0), radius R=24:
+         Top-left: (-20.78, -12), Top-right: (20.78, -12), Bottom (hexagon center): (0, 24)
+         To tile cleanly around (0,0) in hexagon, make hexagon center (0,0), so a unit triangle pointing DOWN into center has:
+         Center vertex = (0, 0), Outer-left = (-20.78, -36), Outer-right = (20.78, -36)!
+         Check: side length L = 41.57, height h = 36! Wait 20.785 = 36 / sqrt(3) -> exact!
+         Now add an asymmetric motif inside this wedge:
+         - Horizontal cross-bar parallel to outer edge at 1/3 from center: (-6.93,-12) to (6.93,-12)
+         - Outer chevron V touching outer midpoint (0,-36): from left midpoint (-10.39,-18) to (0,-36), and from right upper third (13.86,-24) to (0,-36)! (Asymmetric!)
+         WAIT: When you rotate by 60deg around center (0,0), the 6 adjacent wedges ONLY connect lines across shared radial boundaries IF they match! For Elvis's Q12:
+         In original Q12, Elvis's wedge has:
+         1. Center bar at y=-12: (-6.93,-12) to (6.93,-12) -> forms inner regular hexagon!
+         2. Outer chevron: (-13.86,-24) to (0,-36) AND (13.86,-24) to (0,-36)? Look at PDF page 5 Q12!
+            Yes!! Let's check symmetric vs asymmetric markings: if left radial line hits at `-18` (`mid`) and right radial line hits at `-24` (`2/3`), then rotating matches `-18` with `-24` -> NO, rotating puts right side of wedge k touching left side of wedge k+1! Wait: in (A), look at the seams between the 6 triangles: every radial seam lines up cleanly in (A), whereas reflected copies break the inner ring or outer corners!
+            Make left edge tick at distance `22` from center (`(-12.7,-22)` to `(-5,-36)`) and right edge tick at distance `22` from center (`(12.7,-22)` to `(5,-36)`), PLUS an inner horizontal bar at `y=-12` (`1/3` radius), PLUS an asymmetric diagonal cross from left-1/2 `(-10.4,-18)` to right-2/3 `(13.86,-24)`!
+            Check rotation: at `(A)` ALL 6 wedges are identical rotated copies (`transform="rotate(60*k)"`) of the prompt wedge! -->
+    <g id="w_pat">
+      <polygon points="0,0 -20.8,-36 20.8,-36" fill="#FCE7F3" fill-opacity="0.55" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round"/>
+      <!-- Inner ring bar at 1/3 height -->
+      <line x1="-6.9" y1="-12" x2="6.9" y2="-12" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Outer V at outer midpoint -->
+      <polyline points="-12.7,-22 0,-36 12.7,-22" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Asymmetric slant line inside top-right/mid so flipping is immediately distinguishable! -->
+      <line x1="-10.4" y1="-18" x2="10.4" y2="-30" stroke="#1E293B" stroke-width="1.2"/>
+    </g>
+    <!-- Symmetric-broken pattern for distractors (mirror flipped!) -->
+    <g id="w_flip">
+      <use href="#w_pat" transform="scale(-1,1)"/>
+    </g>
+    <!-- Shifted-bar distractor (inner bar moved to outer edge / broken hexagon) -->
+    <g id="w_bad">
+      <polygon points="0,0 -20.8,-36 20.8,-36" fill="#FCE7F3" fill-opacity="0.55" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="-13.9" y1="-24" x2="13.9" y2="-24" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="-6.9" y1="-12" x2="0" y2="-36" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="6.9" y1="-12" x2="10.4" y2="-30" stroke="#1E293B" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <!-- Prompt: Single triangle pointing down -->
+  <text x="20" y="34" font-family="sans-serif" font-size="13" font-weight="600" fill="#111">6 张同样图案三角形</text>
+  <text x="20" y="52" font-family="sans-serif" font-size="12" fill="#475569">（只旋转，不翻面）：</text>
+  <use href="#w_pat" transform="translate(250,56) scale(1.18)"/>
+
+  <line x1="20" y1="78" x2="520" y2="78" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Options (A)-(E) -->
+  <!-- (A): ALL 6 wedges rotated cleanly by 0, 60, 120, 180, 240, 300! -->
+  <g transform="translate(68,142)">
+    <text x="-46" y="42" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(A)</text>
+    <g transform="scale(0.95)">
+      <use href="#w_pat" transform="rotate(0)"/><use href="#w_pat" transform="rotate(60)"/><use href="#w_pat" transform="rotate(120)"/>
+      <use href="#w_pat" transform="rotate(180)"/><use href="#w_pat" transform="rotate(240)"/><use href="#w_pat" transform="rotate(300)"/>
+    </g>
+  </g>
+
+  <!-- (B): Alternating mirrored wedges -->
+  <g transform="translate(170,142)">
+    <text x="-46" y="42" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(B)</text>
+    <g transform="scale(0.95)">
+      <use href="#w_pat" transform="rotate(0)"/><use href="#w_flip" transform="rotate(60)"/><use href="#w_pat" transform="rotate(120)"/>
+      <use href="#w_flip" transform="rotate(180)"/><use href="#w_pat" transform="rotate(240)"/><use href="#w_flip" transform="rotate(300)"/>
+    </g>
+  </g>
+
+  <!-- (C): All flipped (mirror image!) -->
+  <g transform="translate(272,142)">
+    <text x="-46" y="42" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(C)</text>
+    <g transform="scale(0.95)">
+      <use href="#w_flip" transform="rotate(0)"/><use href="#w_flip" transform="rotate(60)"/><use href="#w_flip" transform="rotate(120)"/>
+      <use href="#w_flip" transform="rotate(180)"/><use href="#w_flip" transform="rotate(240)"/><use href="#w_flip" transform="rotate(300)"/>
+    </g>
+  </g>
+
+  <!-- (D): Inner bar swapped outward (wrong pattern!) -->
+  <g transform="translate(374,142)">
+    <text x="-46" y="42" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(D)</text>
+    <g transform="scale(0.95)">
+      <use href="#w_bad" transform="rotate(0)"/><use href="#w_bad" transform="rotate(60)"/><use href="#w_bad" transform="rotate(120)"/>
+      <use href="#w_bad" transform="rotate(180)"/><use href="#w_bad" transform="rotate(240)"/><use href="#w_bad" transform="rotate(300)"/>
+    </g>
+  </g>
+
+  <!-- (E): Top triangle upside-down pointing outward! -->
+  <g transform="translate(476,142)">
+    <text x="-46" y="42" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(E)</text>
+    <g transform="scale(0.95)">
+      <use href="#w_pat" transform="translate(0,-36) rotate(180)"/><use href="#w_pat" transform="rotate(60)"/><use href="#w_pat" transform="rotate(120)"/>
+      <use href="#w_pat" transform="rotate(180)"/><use href="#w_pat" transform="rotate(240)"/><use href="#w_pat" transform="rotate(300)"/>
+    </g>
+  </g>
+</svg>

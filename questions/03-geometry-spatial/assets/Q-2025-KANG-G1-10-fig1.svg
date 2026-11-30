@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 235" width="650" height="235">
+  <rect width="650" height="235" fill="#ffffff"/>
+  <defs>
+    <g id="btn-disc">
+      <circle cx="0" cy="0" r="42" fill="#A8A8A8" stroke="#4A4A4A" stroke-width="2.2"/>
+      <circle cx="0" cy="0" r="37" fill="#BDBDBD" stroke="#7A7A7A" stroke-width="1"/>
+    </g>
+    <g id="holes-2x2">
+      <circle cx="-9" cy="-9" r="3.4" fill="#ffffff" stroke="#333333" stroke-width="1.6"/>
+      <circle cx="9" cy="-9" r="3.4" fill="#ffffff" stroke="#333333" stroke-width="1.6"/>
+      <circle cx="-9" cy="9" r="3.4" fill="#ffffff" stroke="#333333" stroke-width="1.6"/>
+      <circle cx="9" cy="9" r="3.4" fill="#ffffff" stroke="#333333" stroke-width="1.6"/>
+    </g>
+    <!-- Heart centered at (0,0) with sharp point pointing DOWN (+y) -->
+    <path id="heart" d="M 0,7 L -6.5,0 A 3.8,3.8 0 1,1 0,-4.5 A 3.8,3.8 0 1,1 6.5,0 Z" fill="#636363" stroke="#333333" stroke-width="1.2"/>
+    <!-- Official Reference Button:
+         10:30 (-21,-15): Heart (tip down)
+          7:30 (-20, 19): Arc curving along outer rim (opening inward)
+          4:30 ( 20, 20): Solid dark dot
+          1:30          : Empty
+    -->
+    <g id="ref-button">
+      <use href="#btn-disc"/>
+      <use href="#holes-2x2"/>
+      <use href="#heart" transform="translate(-21, -15)"/>
+      <path d="M -25,13 A 8,8 0 0,0 -13,25" fill="none" stroke="#555555" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="20" cy="20" r="5" fill="#5A5A5A" stroke="#333333" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <!-- Top: Carola's Reference Button -->
+  <text x="155" y="56" font-family="sans-serif" font-size="14" fill="#222" font-weight="bold">毛衣上的标准纽扣：</text>
+  <g transform="translate(345, 52)">
+    <use href="#ref-button"/>
+  </g>
+
+  <!-- (A): Swapped Dot (at 7:30) and Arc (at 4:30) -->
+  <g transform="translate(76, 168)">
+    <use href="#btn-disc"/>
+    <use href="#holes-2x2"/>
+    <use href="#heart" transform="translate(-21, -15)"/>
+    <circle cx="-20" cy="20" r="5" fill="#5A5A5A" stroke="#333333" stroke-width="1.2"/>
+    <path d="M 13,25 A 8,8 0 0,0 25,13" fill="none" stroke="#555555" stroke-width="4.2" stroke-linecap="round"/>
+    <text x="-48" y="44" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(A)</text>
+  </g>
+
+  <!-- (B): Heart rotated wrong (tip pointing inward/right instead of down toward arc) -->
+  <g transform="translate(202, 168)">
+    <use href="#btn-disc"/>
+    <use href="#holes-2x2"/>
+    <use href="#heart" transform="translate(-21, -15) rotate(-90)"/>
+    <path d="M -25,13 A 8,8 0 0,0 -13,25" fill="none" stroke="#555555" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="20" cy="20" r="5" fill="#5A5A5A" stroke="#333333" stroke-width="1.2"/>
+    <text x="-48" y="44" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(B)</text>
+  </g>
+
+  <!-- (C): Arc at 7:30 flipped inside-out (opening outward toward rim) -->
+  <g transform="translate(328, 168)">
+    <use href="#btn-disc"/>
+    <use href="#holes-2x2"/>
+    <use href="#heart" transform="translate(-21, -15)"/>
+    <path d="M -25,13 A 8,8 0 0,1 -13,25" fill="none" stroke="#555555" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="20" cy="20" r="5" fill="#5A5A5A" stroke="#333333" stroke-width="1.2"/>
+    <text x="-48" y="44" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(C)</text>
+  </g>
+
+  <!-- (D): Heart moved to 1:30 (wrong cyclic order) -->
+  <g transform="translate(454, 168)">
+    <use href="#btn-disc"/>
+    <use href="#holes-2x2"/>
+    <use href="#heart" transform="translate(21, -15)"/>
+    <path d="M -25,13 A 8,8 0 0,0 -13,25" fill="none" stroke="#555555" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="20" cy="20" r="5" fill="#5A5A5A" stroke="#333333" stroke-width="1.2"/>
+    <text x="-48" y="44" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(D)</text>
+  </g>
+
+  <!-- (E): Exact 90° counter-clockwise rotation of #ref-button! -->
+  <g transform="translate(580, 168)">
+    <use href="#ref-button" transform="rotate(-90)"/>
+    <text x="-48" y="44" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(E)</text>
+  </g>
+</svg>

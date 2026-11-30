@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250">
+  <rect width="680" height="250" fill="#ffffff"/>
+  <defs>
+    <!-- Single unit cube in exact cavalier oblique projection:
+         Front square: (0, 0) to (24, 24) (y downward: top=0, bottom=24)
+         Depth vector (-y into page): (+11, -11)
+    -->
+    <g id="cube">
+      <!-- Top face -->
+      <polygon points="0,0 11,-11 35,-11 24,0" fill="#6EC071" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Right face -->
+      <polygon points="24,0 35,-11 35,13 24,24" fill="#3E8E41" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Front face -->
+      <rect x="0" y="0" width="24" height="24" fill="#52AD56" stroke="#111111" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Top Row: Mike's 2 Building Blocks -->
+  <text x="145" y="58" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222">小迈的 2 块积木：</text>
+  <!-- Block 1: 3-cube L-tromino: (0,0,1), (1,0,1), (0,0,2) -->
+  <g transform="translate(285, 42)">
+    <use href="#cube" transform="translate(0, 0)"/>
+    <use href="#cube" transform="translate(24, 0)"/>
+    <use href="#cube" transform="translate(0, -24)"/>
+  </g>
+  <!-- Block 2: 2-cube Domino: (0,0,1), (1,0,1) -->
+  <g transform="translate(365, 42)">
+    <use href="#cube" transform="translate(0, 0)"/>
+    <use href="#cube" transform="translate(24, 0)"/>
+  </g>
+
+  <!-- Painter's algorithm order: back-to-front (smaller y_front first), bottom-to-top (larger svg-y first), left-to-right (smaller x first) -->
+
+  <!-- (A): L3 at {(0,0,1),(0,0,2),(0,1,1)} + Domino at {(1,0,1),(2,0,1)} -->
+  <!-- Coords: back y=0 -> offset (+11,-11); front y=1 -> offset (0,0) -->
+  <g transform="translate(46, 178)">
+    <use href="#cube" transform="translate(11, -11)"/>   <!-- (0,0,1) -->
+    <use href="#cube" transform="translate(35, -11)"/>   <!-- (1,0,1) -->
+    <use href="#cube" transform="translate(59, -11)"/>   <!-- (2,0,1) -->
+    <use href="#cube" transform="translate(11, -35)"/>   <!-- (0,0,2) -->
+    <use href="#cube" transform="translate(0, 0)"/>      <!-- (0,1,1) -->
+    <text x="-28" y="24" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(A)</text>
+  </g>
+
+  <!-- (B): 2-deep wall: back y=0 has height 3 {(0,0,1),(0,0,2),(0,0,3)}, front y=1 has height 2 {(0,1,1),(0,1,2)} -->
+  <g transform="translate(188, 178)">
+    <use href="#cube" transform="translate(11, -11)"/>   <!-- (0,0,1) -->
+    <use href="#cube" transform="translate(11, -35)"/>   <!-- (0,0,2) -->
+    <use href="#cube" transform="translate(11, -59)"/>   <!-- (0,0,3) -->
+    <use href="#cube" transform="translate(0, 0)"/>      <!-- (0,1,1) -->
+    <use href="#cube" transform="translate(0, -24)"/>    <!-- (0,1,2) -->
+    <text x="-28" y="24" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(B)</text>
+  </g>
+
+  <!-- (C): Back 2x2 wall {(0,0,1..2),(1,0,1..2)} + front-left {(0,1,1)} -->
+  <g transform="translate(306, 178)">
+    <use href="#cube" transform="translate(11, -11)"/>   <!-- (0,0,1) -->
+    <use href="#cube" transform="translate(35, -11)"/>   <!-- (1,0,1) -->
+    <use href="#cube" transform="translate(11, -35)"/>   <!-- (0,0,2) -->
+    <use href="#cube" transform="translate(35, -35)"/>   <!-- (1,0,2) -->
+    <use href="#cube" transform="translate(0, 0)"/>      <!-- (0,1,1) -->
+    <text x="-28" y="24" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(C)</text>
+  </g>
+
+  <!-- (D): Left 3-high {(0,1,1..3)} + right front {(1,1,1)} + right back {(1,0,1)} -->
+  <g transform="translate(442, 178)">
+    <use href="#cube" transform="translate(35, -11)"/>   <!-- (1,0,1) back-right -->
+    <use href="#cube" transform="translate(0, 0)"/>      <!-- (0,1,1) -->
+    <use href="#cube" transform="translate(24, 0)"/>     <!-- (1,1,1) front-right -->
+    <use href="#cube" transform="translate(0, -24)"/>    <!-- (0,1,2) -->
+    <use href="#cube" transform="translate(0, -48)"/>    <!-- (0,1,3) -->
+    <text x="-28" y="24" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(D)</text>
+  </g>
+
+  <!-- (E): IMPOSSIBLE 3D Star K_{1,4}: hub (0,1,1) + back (0,0,1) + top (0,1,2) + right (1,1,1) + front (0,2,1) -->
+  <!-- Offsets: y=2 -> (0,0); y=1 -> (+11,-11); y=0 -> (+22,-22) -->
+  <g transform="translate(572, 185)">
+    <use href="#cube" transform="translate(22, -22)"/>   <!-- (0,0,1) back leaf -->
+    <use href="#cube" transform="translate(11, -11)"/>   <!-- (0,1,1) center hub -->
+    <use href="#cube" transform="translate(35, -11)"/>   <!-- (1,1,1) right leaf -->
+    <use href="#cube" transform="translate(11, -35)"/>   <!-- (0,1,2) top leaf -->
+    <use href="#cube" transform="translate(0, 0)"/>      <!-- (0,2,1) front leaf -->
+    <text x="-28" y="18" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(E)</text>
+  </g>
+</svg>

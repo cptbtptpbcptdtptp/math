@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 370" width="650" height="370">
+  <rect width="650" height="370" fill="#ffffff"/>
+  <defs>
+    <g id="bug-base">
+      <path d="M-14,-6 L-19,-10 M-15,2 L-20,2 M-14,10 L-19,14 M14,-6 L19,-10 M15,2 L20,2 M14,10 L19,14" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M-4,-15 Q-8,-21 -11,-20 M4,-15 Q8,-21 11,-20" fill="none" stroke="#111" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="0" cy="-12" r="6" fill="#111"/>
+      <ellipse cx="0" cy="3" rx="13.5" ry="15" fill="#E53935" stroke="#111" stroke-width="1.8"/>
+      <line x1="0" y1="-12" x2="0" y2="18" stroke="#111" stroke-width="1.5"/>
+    </g>
+    <!-- 1 dot: left wing 1 -->
+    <g id="bug-1">
+      <use href="#bug-base"/>
+      <circle cx="-6" cy="2" r="2.7" fill="#111"/>
+    </g>
+    <!-- 2 dots: left wing 1, right wing 1 -->
+    <g id="bug-2">
+      <use href="#bug-base"/>
+      <circle cx="-6" cy="0" r="2.7" fill="#111"/>
+      <circle cx="6" cy="5" r="2.7" fill="#111"/>
+    </g>
+    <!-- 3 dots: left wing 1, right wing 2 -->
+    <g id="bug-3">
+      <use href="#bug-base"/>
+      <circle cx="-6" cy="2" r="2.7" fill="#111"/>
+      <circle cx="6" cy="-3" r="2.7" fill="#111"/>
+      <circle cx="6" cy="8" r="2.7" fill="#111"/>
+    </g>
+    <!-- 4 dots: left wing 2, right wing 2 -->
+    <g id="bug-4">
+      <use href="#bug-base"/>
+      <circle cx="-6" cy="-3" r="2.7" fill="#111"/>
+      <circle cx="-6" cy="8" r="2.7" fill="#111"/>
+      <circle cx="6" cy="-3" r="2.7" fill="#111"/>
+      <circle cx="6" cy="8" r="2.7" fill="#111"/>
+    </g>
+  </defs>
+
+  <!-- Main 4x4 Grid matching official Solutions p.8: R2C3=4, R3C1=3, R4C2=4, R4C3=1 -->
+  <g transform="translate(229, 14)">
+    <line x1="-38" y1="24" x2="-12" y2="24" stroke="#111" stroke-width="3"/>
+    <polygon points="-8,24 -18,18 -18,30" fill="#111"/>
+
+    <rect x="0" y="0" width="192" height="192" fill="none" stroke="#111" stroke-width="2.2"/>
+    <path d="M48,0v192 M96,0v192 M144,0v192 M0,48h192 M0,96h192 M0,144h192" stroke="#111" stroke-width="1.8"/>
+
+    <!-- Official givens: R2C3 = 4, R3C1 = 3, R4C2 = 4, R4C3 = 1 -->
+    <use href="#bug-4" transform="translate(120, 72)"/>
+    <use href="#bug-3" transform="translate(24, 120)"/>
+    <use href="#bug-4" transform="translate(72, 168)"/>
+    <use href="#bug-1" transform="translate(120, 168)"/>
+  </g>
+
+  <!-- Candidate Top Rows matching official Page 8 -->
+  <!-- (A): [3, 2, 4, 1] -->
+  <g transform="translate(52, 238)">
+    <text x="-28" y="28" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(A)</text>
+    <rect x="0" y="0" width="160" height="44" fill="none" stroke="#111" stroke-width="1.8"/>
+    <path d="M40,0v44 M80,0v44 M120,0v44" stroke="#111" stroke-width="1.5"/>
+    <use href="#bug-3" transform="translate(20, 22) scale(0.86)"/>
+    <use href="#bug-2" transform="translate(60, 22) scale(0.86)"/>
+    <use href="#bug-4" transform="translate(100, 22) scale(0.86)"/>
+    <use href="#bug-1" transform="translate(140, 22) scale(0.86)"/>
+  </g>
+
+  <!-- (B): [4, 2, 3, 1] (OFFICIAL CORRECT ANSWER B) -->
+  <g transform="translate(256, 238)">
+    <text x="-28" y="28" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(B)</text>
+    <rect x="0" y="0" width="160" height="44" fill="none" stroke="#111" stroke-width="1.8"/>
+    <path d="M40,0v44 M80,0v44 M120,0v44" stroke="#111" stroke-width="1.5"/>
+    <use href="#bug-4" transform="translate(20, 22) scale(0.86)"/>
+    <use href="#bug-2" transform="translate(60, 22) scale(0.86)"/>
+    <use href="#bug-3" transform="translate(100, 22) scale(0.86)"/>
+    <use href="#bug-1" transform="translate(140, 22) scale(0.86)"/>
+  </g>
+
+  <!-- (C): [2, 1, 3, 4] -->
+  <g transform="translate(460, 238)">
+    <text x="-28" y="28" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(C)</text>
+    <rect x="0" y="0" width="160" height="44" fill="none" stroke="#111" stroke-width="1.8"/>
+    <path d="M40,0v44 M80,0v44 M120,0v44" stroke="#111" stroke-width="1.5"/>
+    <use href="#bug-2" transform="translate(20, 22) scale(0.86)"/>
+    <use href="#bug-1" transform="translate(60, 22) scale(0.86)"/>
+    <use href="#bug-3" transform="translate(100, 22) scale(0.86)"/>
+    <use href="#bug-4" transform="translate(140, 22) scale(0.86)"/>
+  </g>
+
+  <!-- (D): [3, 1, 4, 2] -->
+  <g transform="translate(150, 304)">
+    <text x="-28" y="28" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(D)</text>
+    <rect x="0" y="0" width="160" height="44" fill="none" stroke="#111" stroke-width="1.8"/>
+    <path d="M40,0v44 M80,0v44 M120,0v44" stroke="#111" stroke-width="1.5"/>
+    <use href="#bug-3" transform="translate(20, 22) scale(0.86)"/>
+    <use href="#bug-1" transform="translate(60, 22) scale(0.86)"/>
+    <use href="#bug-4" transform="translate(100, 22) scale(0.86)"/>
+    <use href="#bug-2" transform="translate(140, 22) scale(0.86)"/>
+  </g>
+
+  <!-- (E): [2, 3, 4, 1] -->
+  <g transform="translate(364, 304)">
+    <text x="-28" y="28" font-size="14" font-family="sans-serif" font-weight="bold" fill="#111">(E)</text>
+    <rect x="0" y="0" width="160" height="44" fill="none" stroke="#111" stroke-width="1.8"/>
+    <path d="M40,0v44 M80,0v44 M120,0v44" stroke="#111" stroke-width="1.5"/>
+    <use href="#bug-2" transform="translate(20, 22) scale(0.86)"/>
+    <use href="#bug-3" transform="translate(60, 22) scale(0.86)"/>
+    <use href="#bug-4" transform="translate(100, 22) scale(0.86)"/>
+    <use href="#bug-1" transform="translate(140, 22) scale(0.86)"/>
+  </g>
+</svg>

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Log Class"
+  short_description: "录入每周课外奥数培训课主题与好题，自动排布课后穿插巩固"

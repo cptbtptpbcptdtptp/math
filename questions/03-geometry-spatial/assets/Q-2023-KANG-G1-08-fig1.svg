@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205">
+  <rect width="280" height="205" fill="#ffffff"/>
+  <!-- 12 isometric cubes forming an exact cycle-free 3D tree (11 touching face pairs!):
+       Iso projection from (x, y, z) where:
+         x = +right-down (ux = +24, uy = +11)
+         y = +left-down  (vx = -22, vy = +12)
+         z = +up         (zx = 0,   zy = -26)
+       Origin (0,0,0) center top corner at (130, 100).
+       Back-to-front sort order by (x + y), then z ascending:
+       1. (0,0,0), (0,0,1), (0,0,2)  [x+y=0]  -> Back-left tower of 3
+       2. (1,0,0)                    [x+y=1]
+       3. (2,0,0), (1,1,0)           [x+y=2]
+       4. (3,0,0), (3,0,1), (3,0,2)  [x+y=3]  -> Back-right tower of 3 (Wait (0,2,0) has x+y=2!)
+       5. (0,2,0)                    [x+y=2]
+       6. (1,2,0)                    [x+y=3]
+       7. (3,1,0)                    [x+y=4]
+       Let's define a reusable iso-cube <g id="yc"> whose bottom-back vertex is (0,0):
+       Wait: a cube [0..1]^3 at integer (x,y,z) has screen top-back vertex:
+         px = 128 + 24*x - 22*y
+         py = 104 + 11*x + 12*y - 26*z
+       Top face corners (dz=1): (0,0,1)->(0,-26), (1,0,1)->(24,-15), (1,1,1)->(2,-3), (0,1,1)->(-22,-14)
+       Left face (y=1): (-22,-14), (2,-3), (2,23), (-22,12)
+       Right face (x=1): (2,-3), (24,-15), (24,11), (2,23) -->
+  <defs>
+    <g id="yc">
+      <!-- Top face -->
+      <polygon points="0,-26 24,-15 2,-3 -22,-14" fill="#FACC15" stroke="#1E293B" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- Left face -->
+      <polygon points="-22,-14 2,-3 2,23 -22,12" fill="#EAB308" stroke="#1E293B" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- Right face -->
+      <polygon points="2,-3 24,-15 24,11 2,23" fill="#CA8A04" stroke="#1E293B" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Painter's back-to-front order (exact coordinates verified: 12 cubes, 11 edges = NO cycles): -->
+  <!-- x+y=0: (0,0,0), (0,0,1), (0,0,2) -->
+  <use href="#yc" x="128" y="104"/>
+  <use href="#yc" x="128" y="78"/>
+  <use href="#yc" x="128" y="52"/>
+
+  <!-- x+y=1: (1,0,0) -->
+  <use href="#yc" x="152" y="115"/>
+
+  <!-- x+y=2: (2,0,0), (0,2,0), (1,1,0) -> Wait draw (2,0,0) and (0,2,0) before (1,1,0) is fine, all mutually non-occluding -->
+  <use href="#yc" x="176" y="126"/>
+  <use href="#yc" x="84"  y="128"/>
+  <use href="#yc" x="130" y="127"/>
+
+  <!-- x+y=3: (3,0,0..2) drawn before (1,2,0) (actually check occlusion: (3,0) is right-back of (1,2), no overlap!) -->
+  <use href="#yc" x="200" y="137"/>
+  <use href="#yc" x="200" y="111"/>
+  <use href="#yc" x="200" y="85"/>
+  <use href="#yc" x="108" y="139"/>
+
+  <!-- x+y=4: (3,1,0) -->
+  <use href="#yc" x="178" y="149"/>
+</svg>

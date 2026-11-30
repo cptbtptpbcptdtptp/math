@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200">
+  <rect width="560" height="200" fill="#ffffff"/>
+  <defs>
+    <!-- Cute Big Dog -->
+    <g id="big-dog">
+      <ellipse cx="0" cy="-36" rx="24" ry="32" fill="#A6632E" stroke="#5D3414" stroke-width="1.8"/>
+      <ellipse cx="0" cy="-30" rx="11" ry="22" fill="#F5EBE0"/>
+      <!-- Head -->
+      <circle cx="0" cy="-78" r="20" fill="#A6632E" stroke="#5D3414" stroke-width="1.8"/>
+      <!-- Floppy ears -->
+      <ellipse cx="-20" cy="-76" rx="7" ry="16" transform="rotate(14 -20 -76)" fill="#6E3B16"/>
+      <ellipse cx="20" cy="-76" rx="7" ry="16" transform="rotate(-14 20 -76)" fill="#6E3B16"/>
+      <!-- Muzzle & eyes -->
+      <ellipse cx="0" cy="-72" rx="10" ry="8" fill="#F5EBE0"/>
+      <circle cx="-7" cy="-83" r="2.6" fill="#111"/>
+      <circle cx="7" cy="-83" r="2.6" fill="#111"/>
+      <ellipse cx="0" cy="-75" rx="4" ry="2.8" fill="#222"/>
+      <path d="M -3,-66 Q 0,-58 3,-66 Z" fill="#FF6B8B"/>
+      <!-- Paws -->
+      <ellipse cx="-12" cy="-5" rx="7" ry="5" fill="#F5EBE0" stroke="#5D3414" stroke-width="1.5"/>
+      <ellipse cx="12" cy="-5" rx="7" ry="5" fill="#F5EBE0" stroke="#5D3414" stroke-width="1.5"/>
+    </g>
+    <!-- Cute Puppy -->
+    <g id="puppy">
+      <ellipse cx="0" cy="-14" rx="14" ry="12" fill="#B87339" stroke="#5D3414" stroke-width="1.5"/>
+      <circle cx="-10" cy="-28" r="10" fill="#B87339" stroke="#5D3414" stroke-width="1.5"/>
+      <ellipse cx="-18" cy="-27" rx="4" ry="8" fill="#6E3B16"/>
+      <circle cx="-12" cy="-30" r="1.8" fill="#111"/>
+      <circle cx="-15" cy="-26" r="2" fill="#222"/>
+      <ellipse cx="-8" cy="-4" rx="4.5" ry="3.2" fill="#F5EBE0" stroke="#5D3414" stroke-width="1.2"/>
+      <ellipse cx="8" cy="-4" rx="4.5" ry="3.2" fill="#F5EBE0" stroke="#5D3414" stroke-width="1.2"/>
+    </g>
+    <!-- Digital Scale -->
+    <g id="scale">
+      <polygon points="-95,0 95,0 110,22 -110,22" fill="#D9E2EC" stroke="#627D98" stroke-width="1.6"/>
+      <rect x="-110" y="22" width="220" height="32" rx="5" fill="#52606D" stroke="#323F4B" stroke-width="1.6"/>
+      <rect x="-42" y="27" width="84" height="21" rx="3" fill="#C6E6B8" stroke="#3E4C59" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <!-- Picture 1: Big Dog + 1 Puppy = 14 kg -->
+  <g transform="translate(145, 132)">
+    <use href="#scale"/>
+    <use href="#big-dog" transform="translate(14, 2)"/>
+    <use href="#puppy" transform="translate(-32, 2)"/>
+    <text x="6" y="43" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#1B3A1A">14 kg</text>
+    <text x="0" y="-112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444">图 1</text>
+  </g>
+
+  <!-- Picture 2: Big Dog + 2 Puppies = 18 kg -->
+  <g transform="translate(415, 132)">
+    <use href="#scale"/>
+    <use href="#big-dog" transform="translate(0, 2)"/>
+    <use href="#puppy" transform="translate(-44, 2)"/>
+    <use href="#puppy" transform="translate(44, 2) scale(-1, 1)"/>
+    <text x="6" y="43" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#1B3A1A">18 kg</text>
+    <text x="0" y="-112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444">图 2</text>
+  </g>
+</svg>

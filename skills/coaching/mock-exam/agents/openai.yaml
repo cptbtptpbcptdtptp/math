@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mock Exam"
+  short_description: "召回历年整卷、前 60% 分层闯关卷或跨卷摸底卷"

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 130">
+  <rect width="550" height="130" fill="#ffffff"/>
+  <defs>
+    <!-- Dark gray sailboat silhouette -->
+    <g id="boat_frame">
+      <!-- Mast & flag -->
+      <line x1="28" y1="8" x2="28" y2="74" stroke="#334155" stroke-width="2"/>
+      <rect x="28" y="8" width="12" height="7" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+      <!-- Left sail -->
+      <polygon points="26,20 26,68 4,68" fill="#64748B" stroke="#334155" stroke-width="1.2"/>
+      <!-- Right large sail -->
+      <polygon points="30,15 56,68 30,68" fill="#64748B" stroke="#334155" stroke-width="1.2"/>
+      <!-- Hull -->
+      <polygon points="0,72 58,72 48,88 10,88" fill="#64748B" stroke="#334155" stroke-width="1.2"/>
+      <!-- Waves -->
+      <path d="M2,91 Q8,88 14,91 T26,91 T38,91 T50,91 T58,91" fill="none" stroke="#475569" stroke-width="1.4"/>
+    </g>
+  </defs>
+
+  <!-- (A): 1 circle, 3 triangles, 1 square (3-1=2, FAILS >1 circle!) -->
+  <g transform="translate(38,16)">
+    <text x="-28" y="82" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(A)</text>
+    <use href="#boat_frame"/>
+    <circle cx="29" cy="80" r="3.5" fill="#fff"/>
+    <polygon points="20,54 24,62 16,62" fill="#fff"/>
+    <rect x="33" y="34" width="6.5" height="6.5" fill="#fff"/>
+    <polygon points="35,48 40,56 32,56" fill="#fff"/>
+    <polygon points="45,54 50,62 42,62" fill="#fff"/>
+  </g>
+
+  <!-- (B): 3 circles, 2 triangles, 2 squares (2-2=0, FAILS!) -->
+  <g transform="translate(144,16)">
+    <text x="-28" y="82" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(B)</text>
+    <use href="#boat_frame"/>
+    <circle cx="17" cy="80" r="3.5" fill="#fff"/><circle cx="29" cy="80" r="3.5" fill="#fff"/><circle cx="41" cy="80" r="3.5" fill="#fff"/>
+    <rect x="17" y="47" width="6.5" height="6.5" fill="#fff"/>
+    <polygon points="18,57 22,64 14,64" fill="#fff"/>
+    <rect x="33" y="35" width="6.5" height="6.5" fill="#fff"/>
+    <polygon points="39,50 44,58 35,58" fill="#fff"/>
+  </g>
+
+  <!-- (C): 1 circle, 5 triangles, 1 square (FAILS >1 circle and diff=4) -->
+  <g transform="translate(250,16)">
+    <text x="-28" y="82" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(C)</text>
+    <use href="#boat_frame"/>
+    <circle cx="29" cy="80" r="3.5" fill="#fff"/>
+    <polygon points="20,54 24,62 16,62" fill="#fff"/>
+    <rect x="33" y="34" width="6.5" height="6.5" fill="#fff"/>
+    <polygon points="35,46 39,52 32,52" fill="#fff"/><polygon points="43,46 47,52 40,52" fill="#fff"/>
+    <polygon points="35,56 39,62 32,62" fill="#fff"/><polygon points="44,56 48,62 41,62" fill="#fff"/>
+  </g>
+
+  <!-- (D): 2 circles, 2 triangles, 2 squares (2-2=0) -->
+  <g transform="translate(356,16)">
+    <text x="-28" y="82" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(D)</text>
+    <use href="#boat_frame"/>
+    <circle cx="22" cy="80" r="3.5" fill="#fff"/><circle cx="36" cy="80" r="3.5" fill="#fff"/>
+    <rect x="17" y="48" width="6" height="6" fill="#fff"/><polygon points="20,58 24,64 16,64" fill="#fff"/>
+    <rect x="33" y="35" width="6.5" height="6.5" fill="#fff"/><polygon points="38,52 43,60 34,60" fill="#fff"/>
+  </g>
+
+  <!-- (E): 3 circles (>1!), 4 triangles, 2 squares (4-2=2! ANSWER!) -->
+  <g transform="translate(462,16)">
+    <text x="-28" y="82" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#111">(E)</text>
+    <use href="#boat_frame"/>
+    <circle cx="17" cy="80" r="3.5" fill="#fff"/><circle cx="29" cy="80" r="3.5" fill="#fff"/><circle cx="41" cy="80" r="3.5" fill="#fff"/>
+    <!-- Left sail: 1 tri, 1 sq -->
+    <polygon points="20,44 24,52 16,52" fill="#fff"/>
+    <rect x="17" y="57" width="6.5" height="6.5" fill="#fff"/>
+    <!-- Right sail: 1 sq, 3 tri -->
+    <rect x="33" y="34" width="6.5" height="6.5" fill="#fff"/>
+    <polygon points="35,45 40,52 32,52" fill="#fff"/>
+    <polygon points="44,45 48,52 41,52" fill="#fff"/>
+    <polygon points="40,56 45,63 36,63" fill="#fff"/>
+  </g>
+</svg>

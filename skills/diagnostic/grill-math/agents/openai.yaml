@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Math"
+  short_description: "无状态数学版 /grill-me，深度拷问任意题目、概念或规划"
+policy:
+  allow_implicit_invocation: false

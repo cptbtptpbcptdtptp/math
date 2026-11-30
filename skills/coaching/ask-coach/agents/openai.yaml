@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Coach"
+  short_description: "主动式数学伴学总控教练与三大能力入口"
+policy:
+  allow_implicit_invocation: true

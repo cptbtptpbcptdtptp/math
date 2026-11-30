@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220">
+  <rect width="540" height="220" fill="#ffffff"/>
+  <!-- 4x4 Puzzle Board at center-top (x=222, y=14), cell=20px -->
+  <g transform="translate(230,14)">
+    <rect width="80" height="80" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+    <!-- Blue cells: (r1,c2..4), (r3,c4), (r4,c3..4) -> 0-indexed (0,1),(0,2),(0,3),(2,3),(3,2),(3,3) -->
+    <rect x="20" y="0" width="60" height="20" fill="#0EA5E9"/>
+    <rect x="60" y="40" width="20" height="20" fill="#0EA5E9"/>
+    <rect x="40" y="60" width="40" height="20" fill="#0EA5E9"/>
+    <path d="M20,0 V80 M40,0 V80 M60,0 V80 M0,20 H80 M0,40 H80 M0,60 H80" stroke="#111" stroke-width="1.2"/>
+    <rect width="80" height="80" fill="none" stroke="#111" stroke-width="1.6"/>
+  </g>
+
+  <line x1="20" y1="112" x2="520" y2="112" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Options (A)..(E), cell=13px -->
+  <g font-family="sans-serif" font-size="13" font-weight="600" fill="#111">
+    <!-- (A): T-4 + vert I-3 + J-3 (CORRECT! Covers 10 white squares without rotation!) -->
+    <text x="12" y="168">(A)</text>
+    <g transform="translate(38,132)" fill="#0EA5E9" stroke="#111" stroke-width="1.1">
+      <!-- T-4 -->
+      <rect x="0" y="13" width="13" height="13"/><rect x="13" y="13" width="13" height="13"/><rect x="26" y="13" width="13" height="13"/><rect x="13" y="26" width="13" height="13"/>
+      <!-- I-3 -->
+      <rect x="46" y="0" width="13" height="13"/><rect x="46" y="13" width="13" height="13"/><rect x="46" y="26" width="13" height="13"/>
+      <!-- J-3 -->
+      <rect x="79" y="13" width="13" height="13"/><rect x="66" y="26" width="13" height="13"/><rect x="79" y="26" width="13" height="13"/>
+    </g>
+
+    <!-- (B): T-4 + I-3 + I-3 (all straight bars, cannot cover corner J!) -->
+    <text x="150" y="168">(B)</text>
+    <g transform="translate(176,132)" fill="#0EA5E9" stroke="#111" stroke-width="1.1">
+      <rect x="0" y="13" width="13" height="13"/><rect x="13" y="13" width="13" height="13"/><rect x="26" y="13" width="13" height="13"/><rect x="13" y="26" width="13" height="13"/>
+      <rect x="46" y="0" width="13" height="13"/><rect x="46" y="13" width="13" height="13"/><rect x="46" y="26" width="13" height="13"/>
+      <rect x="66" y="0" width="13" height="13"/><rect x="66" y="13" width="13" height="13"/><rect x="66" y="26" width="13" height="13"/>
+    </g>
+
+    <!-- (C): L-4 + L-3 + J-3 (no T-4 or wrong count 4+3+3=10 that fails fit) -->
+    <text x="282" y="168">(C)</text>
+    <g transform="translate(308,132)" fill="#0EA5E9" stroke="#111" stroke-width="1.1">
+      <rect x="0" y="13" width="13" height="13"/><rect x="13" y="13" width="13" height="13"/><rect x="0" y="26" width="13" height="13"/><rect x="13" y="0" width="13" height="13"/>
+      <rect x="33" y="0" width="13" height="13"/><rect x="33" y="13" width="13" height="13"/><rect x="33" y="26" width="13" height="13"/><rect x="46" y="26" width="13" height="13"/>
+      <rect x="66" y="26" width="13" height="13"/><rect x="79" y="26" width="13" height="13"/><rect x="79" y="13" width="13" height="13"/>
+    </g>
+
+    <!-- Second row for (D) and (E) -->
+    <!-- (D): 1 + I-3 + J-3 (7 squares) -->
+    <text x="12" y="206">(D)</text>
+    <g transform="translate(38,180)" fill="#0EA5E9" stroke="#111" stroke-width="1.1">
+      <rect x="0" y="13" width="12" height="12"/>
+      <rect x="20" y="0" width="12" height="12"/><rect x="20" y="12" width="12" height="12"/><rect x="20" y="24" width="12" height="12"/>
+      <rect x="52" y="12" width="12" height="12"/><rect x="40" y="24" width="12" height="12"/><rect x="52" y="24" width="12" height="12"/>
+    </g>
+
+    <!-- (E): T-4 + L-4 + 1 (9 squares) -->
+    <text x="150" y="206">(E)</text>
+    <g transform="translate(176,180)" fill="#0EA5E9" stroke="#111" stroke-width="1.1">
+      <rect x="0" y="10" width="12" height="12"/><rect x="12" y="10" width="12" height="12"/><rect x="24" y="10" width="12" height="12"/><rect x="12" y="22" width="12" height="12"/>
+      <rect x="44" y="0" width="12" height="12"/><rect x="44" y="12" width="12" height="12"/><rect x="44" y="24" width="12" height="12"/><rect x="56" y="24" width="12" height="12"/>
+      <rect x="76" y="24" width="12" height="12"/>
+    </g>
+  </g>
+</svg>

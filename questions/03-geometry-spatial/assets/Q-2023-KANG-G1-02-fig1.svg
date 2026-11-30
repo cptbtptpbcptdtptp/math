@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 190">
+  <rect width="540" height="190" fill="#ffffff"/>
+  <defs>
+    <!-- Draw a single isometric-ish oblique cube: front (28x28), top skew (+11,-9), side (+11,-9) -->
+    <g id="c_white">
+      <rect x="0" y="0" width="28" height="28" fill="#ffffff" stroke="#111" stroke-width="1.4"/>
+      <polygon points="0,0 11,-9 39,-9 28,0" fill="#ffffff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="28,0 39,-9 39,19 28,28" fill="#f1f5f9" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+    <g id="c_dark">
+      <rect x="0" y="0" width="28" height="28" fill="#52525b" stroke="#111" stroke-width="1.4"/>
+      <polygon points="0,0 11,-9 39,-9 28,0" fill="#3f3f46" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="28,0 39,-9 39,19 28,28" fill="#27272a" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+    <g id="c_light">
+      <rect x="0" y="0" width="28" height="28" fill="#cbd5e1" stroke="#111" stroke-width="1.4"/>
+      <polygon points="0,0 11,-9 39,-9 28,0" fill="#94a3b8" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+      <polygon points="28,0 39,-9 39,19 28,28" fill="#64748b" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- 5 cubes from front:
+       Bottom row: 3 white cubes at x=228, 256, 284, y=56
+       Top-left: dark gray cube at x=228, y=28
+       Top-right: light gray cube at x=284, y=28 -->
+  <text x="198" y="64" font-family="sans-serif" font-size="14" font-weight="600" fill="#111" text-anchor="end">从正面看（共 5 块）：</text>
+  <use href="#c_white" x="228" y="56"/>
+  <use href="#c_white" x="256" y="56"/>
+  <use href="#c_white" x="284" y="56"/>
+  <use href="#c_dark" x="228" y="28"/>
+  <use href="#c_light" x="284" y="28"/>
+
+  <line x1="20" y1="106" x2="520" y2="106" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Options (A)-(E): 3 squares (24x24) per option -->
+  <g font-family="sans-serif" font-size="13.5" font-weight="600" fill="#111">
+    <!-- (A): [W, W, W] -->
+    <text x="14" y="152">(A)</text>
+    <rect x="40" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="62" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="84" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+
+    <!-- (B): [Dark, W, Light] -->
+    <text x="118" y="152">(B)</text>
+    <rect x="144" y="135" width="22" height="22" fill="#52525b" stroke="#111" stroke-width="1.4"/>
+    <rect x="166" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="188" y="135" width="22" height="22" fill="#cbd5e1" stroke="#111" stroke-width="1.4"/>
+
+    <!-- (C): [W, Dark, Light] -->
+    <text x="222" y="152">(C)</text>
+    <rect x="248" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+    <rect x="270" y="135" width="22" height="22" fill="#52525b" stroke="#111" stroke-width="1.4"/>
+    <rect x="292" y="135" width="22" height="22" fill="#cbd5e1" stroke="#111" stroke-width="1.4"/>
+
+    <!-- (D): [Light, Dark, W] -->
+    <text x="326" y="152">(D)</text>
+    <rect x="352" y="135" width="22" height="22" fill="#cbd5e1" stroke="#111" stroke-width="1.4"/>
+    <rect x="374" y="135" width="22" height="22" fill="#52525b" stroke="#111" stroke-width="1.4"/>
+    <rect x="396" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+
+    <!-- (E): [Dark, Light, W] -->
+    <text x="430" y="152">(E)</text>
+    <rect x="456" y="135" width="22" height="22" fill="#52525b" stroke="#111" stroke-width="1.4"/>
+    <rect x="478" y="135" width="22" height="22" fill="#cbd5e1" stroke="#111" stroke-width="1.4"/>
+    <rect x="500" y="135" width="22" height="22" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  </g>
+</svg>

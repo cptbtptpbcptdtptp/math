@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 90" width="600" height="90">
+  <rect width="600" height="90" fill="#ffffff"/>
+  <!-- String -->
+  <line x1="25" y1="45" x2="575" y2="45" stroke="#222222" stroke-width="2.5"/>
+  <!-- Left visible beads: White, Black, White, Black -->
+  <circle cx="42" cy="45" r="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <circle cx="68" cy="45" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+  <circle cx="94" cy="45" r="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <circle cx="120" cy="45" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+
+  <!-- Box 1 hiding 5 beads -->
+  <polygon points="138,26 248,26 256,18 146,18" fill="#6B8FD4" stroke="#2C4A86" stroke-width="1.5"/>
+  <polygon points="248,26 256,18 256,54 248,62" fill="#3B5FA3" stroke="#2C4A86" stroke-width="1.5"/>
+  <rect x="138" y="26" width="110" height="36" fill="#4D73BE" stroke="#2C4A86" stroke-width="1.5"/>
+  <text x="193" y="49" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#ffffff" font-weight="bold">遮住 5 颗</text>
+
+  <!-- Middle visible beads: Black, White, Black -->
+  <circle cx="274" cy="45" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+  <circle cx="300" cy="45" r="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <circle cx="326" cy="45" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+
+  <!-- Box 2 hiding 5 beads -->
+  <polygon points="344,26 454,26 462,18 352,18" fill="#6B8FD4" stroke="#2C4A86" stroke-width="1.5"/>
+  <polygon points="454,26 462,18 462,54 454,62" fill="#3B5FA3" stroke="#2C4A86" stroke-width="1.5"/>
+  <rect x="344" y="26" width="110" height="36" fill="#4D73BE" stroke="#2C4A86" stroke-width="1.5"/>
+  <text x="399" y="49" text-anchor="middle" font-size="12" font-family="sans-serif" fill="#ffffff" font-weight="bold">遮住 5 颗</text>
+
+  <!-- Right visible beads: Black, White, Black, White -->
+  <circle cx="480" cy="45" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+  <circle cx="506" cy="45" r="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <circle cx="532" cy="45" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+  <circle cx="558" cy="45" r="9" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+</svg>

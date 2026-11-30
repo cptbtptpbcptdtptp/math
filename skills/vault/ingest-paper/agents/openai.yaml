@@ -1,0 +1,3 @@
+interface:
+  display_name: "Ingest Paper"
+  short_description: "解析试卷照片或PDF，双盲验算并归档至整卷与八大领域单题召回库"

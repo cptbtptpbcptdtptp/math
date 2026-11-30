@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210">
+  <rect width="340" height="210" fill="#ffffff"/>
+  <!-- Small reference unit triangle on left -->
+  <polygon points="48,118 26,156 70,156" fill="#A8A9AD" stroke="#666666" stroke-width="1.4"/>
+  <text x="48" y="176" font-family="sans-serif" font-size="12" fill="#444" text-anchor="middle">1块小三角</text>
+
+  <!-- Big 4-layer equilateral triangle: side s=44, h=38.1 -->
+  <!-- Apex (210, 20)
+       Row 1 base y=58.1: x = 188, 232
+       Row 2 base y=96.2: x = 166, 210, 254
+       Row 3 base y=134.3: x = 144, 188, 232, 276
+       Row 4 base y=172.4: x = 122, 166, 210, 254, 298 -->
+  <g stroke="#666666" stroke-width="1.4" stroke-linejoin="round">
+    <!-- Outer frame (white background for unfilled regions) -->
+    <polygon points="210,20 122,172.4 298,172.4" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+    <!-- Row 1: 1 gray -->
+    <polygon points="210,20 188,58.1 232,58.1" fill="#A8A9AD"/>
+    <!-- Row 2: all 3 gray -->
+    <polygon points="188,58.1 166,96.2 210,96.2" fill="#A8A9AD"/>
+    <polygon points="188,58.1 232,58.1 210,96.2" fill="#A8A9AD"/>
+    <polygon points="232,58.1 210,96.2 254,96.2" fill="#A8A9AD"/>
+    <!-- Row 3: left 2 gray, middle 2 white, rightmost 1 gray -->
+    <polygon points="166,96.2 144,134.3 188,134.3" fill="#A8A9AD"/>
+    <polygon points="166,96.2 210,96.2 188,134.3" fill="#A8A9AD"/>
+    <polygon points="254,96.2 232,134.3 276,134.3" fill="#A8A9AD"/>
+    <!-- Row 4: 1st up gray, 4th down gray, 7th up gray (2nd,3rd and 5th,6th are white!) -->
+    <polygon points="144,134.3 122,172.4 166,172.4" fill="#A8A9AD"/>
+    <polygon points="188,134.3 232,134.3 210,172.4" fill="#A8A9AD"/>
+    <polygon points="276,134.3 254,172.4 298,172.4" fill="#A8A9AD"/>
+  </g>
+</svg>

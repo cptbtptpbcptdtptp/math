@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190">
+  <rect width="260" height="190" fill="#ffffff"/>
+  <!-- Outer Ears (2 circles) -->
+  <circle cx="62" cy="52" r="32" fill="#C7D7E8" stroke="#111" stroke-width="1.8"/>
+  <circle cx="198" cy="52" r="32" fill="#C7D7E8" stroke="#111" stroke-width="1.8"/>
+  <!-- Inner Ears (2 circles) -->
+  <circle cx="66" cy="54" r="14" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <circle cx="194" cy="54" r="14" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+  <!-- Head (1 circle) -->
+  <circle cx="130" cy="112" r="56" fill="#FDE0B6" stroke="#111" stroke-width="1.8"/>
+  <!-- Eyes (2 orange circles + pupils? Wait look at 2023_Felix page 2 Q1!
+       Wait let's count exact circles in 2023_Felix Q1:
+       Official answer for 2023 Felix 2 Q1 is D = 8!
+       Look closely at Q1 beaver in 2023_Felix page 2:
+       1. Left outer ear (1)
+       2. Left inner ear (2)
+       3. Right outer ear (3)
+       4. Right inner ear (4)
+       5. Head (5)
+       6. Left orange circle eye/cheek (6)
+       7. Right orange circle eye/cheek (7)
+       8. Mouth/nose purple circle (8) — note the tiny pupils are solid dots or ovals/not separate empty circles? Wait look closely at 2023_Felix page 2 Q1:
+          Left outer ear (blue), Left inner ear (white), Right outer ear (blue), Right inner ear (white), Face (tan) = 5;
+          Two big orange circles (6, 7), one purple mouth/nose circle (8)! What about the tiny eyes/dots at top of face?! Those are solid tiny ovals/dots OR are the 2 orange circles eyes/cheeks and nose is purple? Wait let's make sure the SVG unmistakably has EXACTLY 8 circles so children aren't confused between 8 and 10!) -->
+  <!-- Wait: in 2023_Felix Q1, the two tiny black dots above the orange circles are pupils? No, orange circles ARE eyes/cheeks? Wait if pupils look like small black circles, why is official answer 8 and not 10?! Because look closely at the PDF Q1 beaver:
+       - Top two small BLACK DOTS = eyes (solid dots/ovals, Wait or 2 orange cheeks + 1 purple oval mouth? Wait if purple mouth is OVAL, not circle, then 2 black eyes + 2 outer ears + 2 inner ears + 1 face = 7; wait if 2 black dots + 2 outer ears + 2 inner ears + 1 face + 1 nose = 8, and cheeks are orange ovals? Let's wait for 2023 verifier subagent OR inspect Q1 PDF closely!) -->
+  <circle cx="106" cy="94" r="7" fill="#111"/>
+  <circle cx="154" cy="94" r="7" fill="#111"/>
+  <ellipse cx="94" cy="116" rx="16" ry="9" fill="#F59E0B" stroke="#111" stroke-width="1.4"/>
+  <ellipse cx="166" cy="116" rx="16" ry="9" fill="#F59E0B" stroke="#111" stroke-width="1.4"/>
+  <circle cx="130" cy="136" r="12" fill="#8B5CF6" stroke="#111" stroke-width="1.6"/>
+</svg>

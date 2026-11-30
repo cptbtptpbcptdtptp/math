@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 285">
+  <rect width="540" height="285" fill="#ffffff"/>
+  <defs>
+    <!-- Head base + ears -->
+    <g id="f_base">
+      <circle cx="-18" cy="1" r="4" fill="#fff" stroke="#111" stroke-width="1.5"/>
+      <circle cx="18" cy="1" r="4" fill="#fff" stroke="#111" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="17.5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    </g>
+    <!-- Hat -->
+    <g id="f_hat">
+      <path d="M-19,-10 L19,-10" stroke="#111" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M-12,-10 L-10,-22 Q0,-25 10,-22 L12,-10 Z" fill="#1e293b" stroke="#111" stroke-width="1.3"/>
+      <line x1="-10.5" y1="-14.5" x2="10.5" y2="-14.5" stroke="#fff" stroke-width="1.4"/>
+    </g>
+    <!-- 3 Curls -->
+    <g id="f_curls">
+      <path d="M-9,-16 Q-12,-24 -6,-23 Q-2,-28 2,-22 Q7,-27 10,-16" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <!-- Dot eyes -->
+    <g id="f_dots">
+      <circle cx="-6" cy="-2" r="2.2" fill="#111"/>
+      <circle cx="6" cy="-2" r="2.2" fill="#111"/>
+    </g>
+    <!-- Glasses -->
+    <g id="f_glasses">
+      <line x1="-17" y1="-2" x2="-12" y2="-2" stroke="#111" stroke-width="1.3"/>
+      <line x1="12" y1="-2" x2="17" y2="-2" stroke="#111" stroke-width="1.3"/>
+      <line x1="-2" y1="-2" x2="2" y2="-2" stroke="#111" stroke-width="1.4"/>
+      <circle cx="-7" cy="-2" r="5.5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+      <circle cx="7" cy="-2" r="5.5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+      <circle cx="-7" cy="-2" r="1.6" fill="#111"/>
+      <circle cx="7" cy="-2" r="1.6" fill="#111"/>
+    </g>
+    <!-- Mouths -->
+    <path id="m_smile" d="M-8,6 Q0,13 8,6" fill="none" stroke="#111" stroke-width="1.7" stroke-linecap="round"/>
+    <line id="m_flat" x1="-7" y1="8.5" x2="7" y2="8.5" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+    <ellipse id="m_oval" cx="0" cy="8.5" rx="4.2" ry="3.4" fill="none" stroke="#111" stroke-width="1.6"/>
+
+    <!-- 8 distinct face types -->
+    <!-- T1 (A): Curls + Dots + Oval -->
+    <g id="t1"><use href="#f_base"/><use href="#f_curls"/><use href="#f_dots"/><use href="#m_oval"/></g>
+    <!-- T2 (B): Hat + Glasses + Smile -->
+    <g id="t2"><use href="#f_base"/><use href="#f_hat"/><use href="#f_glasses"/><use href="#m_smile"/></g>
+    <!-- T3 (C): Hat + Glasses + Oval -->
+    <g id="t3"><use href="#f_base"/><use href="#f_hat"/><use href="#f_glasses"/><use href="#m_oval"/></g>
+    <!-- T4 (D): Curls + Glasses + Oval -->
+    <g id="t4"><use href="#f_base"/><use href="#f_curls"/><use href="#f_glasses"/><use href="#m_oval"/></g>
+    <!-- T5: Curls + Glasses + Smile -->
+    <g id="t5"><use href="#f_base"/><use href="#f_curls"/><use href="#f_glasses"/><use href="#m_smile"/></g>
+    <!-- T6: Hat + Glasses + Flat -->
+    <g id="t6"><use href="#f_base"/><use href="#f_hat"/><use href="#f_glasses"/><use href="#m_flat"/></g>
+    <!-- T7: Hat + Dots + Flat -->
+    <g id="t7"><use href="#f_base"/><use href="#f_hat"/><use href="#f_dots"/><use href="#m_flat"/></g>
+    <!-- T8 (E - UNIQUE!): Hat + Dots + Smile -->
+    <g id="t8"><use href="#f_base"/><use href="#f_hat"/><use href="#f_dots"/><use href="#m_smile"/></g>
+  </defs>
+
+  <!-- Row 1: y=38 -->
+  <use href="#t7" x="115" y="38"/>
+  <use href="#t5" x="192" y="38"/>
+  <use href="#t3" x="269" y="38"/>
+  <use href="#t4" x="346" y="38"/>
+  <use href="#t2" x="423" y="38"/>
+
+  <!-- Row 2: y=96 (Note: (2,4) is T8 singleton!) -->
+  <use href="#t1" x="115" y="96"/>
+  <use href="#t3" x="192" y="96"/>
+  <use href="#t5" x="269" y="96"/>
+  <use href="#t8" x="346" y="96"/>
+  <use href="#t6" x="423" y="96"/>
+
+  <!-- Row 3: y=154 -->
+  <use href="#t6" x="115" y="154"/>
+  <use href="#t7" x="192" y="154"/>
+  <use href="#t2" x="269" y="154"/>
+  <use href="#t4" x="346" y="154"/>
+  <use href="#t1" x="423" y="154"/>
+
+  <line x1="20" y1="194" x2="520" y2="194" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <!-- Options (A)-(E) -->
+  <g font-family="sans-serif" font-size="14" font-weight="700" fill="#111">
+    <text x="18" y="246">(A)</text><use href="#t1" x="68" y="242"/>
+    <text x="120" y="246">(B)</text><use href="#t2" x="170" y="242"/>
+    <text x="222" y="246">(C)</text><use href="#t3" x="272" y="242"/>
+    <text x="324" y="246">(D)</text><use href="#t4" x="374" y="242"/>
+    <text x="426" y="246">(E)</text><use href="#t8" x="476" y="242"/>
+  </g>
+</svg>

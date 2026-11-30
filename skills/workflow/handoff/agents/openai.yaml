@@ -1,0 +1,3 @@
+interface:
+  display_name: "Auto Handoff"
+  short_description: "半途中断或长对话跨阶段时自动保存无感续接书签"
