@@ -9,7 +9,7 @@
 question_id: Q-2025-IHC-G1-R1-13
 paper_id: PAPER-2025-IHC-G1-R1
 question_no: 13
-quality_tier: S                # S(官方正赛历年真题) | A(殿堂级经典母题) —— 严禁低于 A 级的题目入库
+quality_tier: S                # S(官方正赛历年真题) | A(一线竞赛机构/经典体系阶梯母题) —— 严禁低于 A 级的题目入库
 provenance: 2025希望数学(IHC1)一年级春季一试真题·第13题
 source_label: 2025希望数学IHC1春季·第13题
 domain: 02-word-problems
