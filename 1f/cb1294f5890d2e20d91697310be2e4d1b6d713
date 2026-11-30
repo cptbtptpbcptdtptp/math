@@ -1,0 +1,20 @@
+AGENTS.md
+  h_b68f7e1514d4b7 3
+README.md
+  h_b68f7e1514d4b7 3
+docs/workflow/retro.md
+  h_b68f7e1514d4b7 4
+skills/workflow/README.md
+  h_b68f7e1514d4b7 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1fcb1294f5890d2e20d91697310be2e4d1b6d713",
+  "prompts": {},
+  "humans": {
+    "h_b68f7e1514d4b7": {
+      "author": "AZhan <7768919+cptbtptpbcptdtptp@users.noreply.github.com>"
+    }
+  }
+}
