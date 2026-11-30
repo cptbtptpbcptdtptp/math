@@ -1,0 +1,40 @@
+AGENTS.md
+  h_b68f7e1514d4b7 23
+docs/vault/ingest-paper.md
+  h_b68f7e1514d4b7 4
+profile/daily-logs/2026-11-30.md
+  h_b68f7e1514d4b7 4
+profile/skill-tree-status.md
+  h_b68f7e1514d4b7 89
+questions/06-puzzles-arrays/Q-2026-TRAIN-G1-CM-01.md
+  h_b68f7e1514d4b7 1-58
+questions/06-puzzles-arrays/Q-2026-TRAIN-G1-CM-02.md
+  h_b68f7e1514d4b7 1-58
+questions/06-puzzles-arrays/Q-2026-TRAIN-G1-CM-03.md
+  h_b68f7e1514d4b7 1-58
+questions/06-puzzles-arrays/Q-2026-TRAIN-G1-CM-04.md
+  h_b68f7e1514d4b7 1-59
+questions/06-puzzles-arrays/Q-2026-TRAIN-G1-CM-05.md
+  h_b68f7e1514d4b7 1-59
+questions/06-puzzles-arrays/Q-2026-TRAIN-G1-CM-06.md
+  h_b68f7e1514d4b7 1-60
+questions/INDEX.jsonl
+  h_b68f7e1514d4b7 46-51
+skills/vault/ingest-paper/QUALITY-GATE.md
+  h_b68f7e1514d4b7 9-11,17-25,41
+skills/vault/ingest-paper/QUESTION-FORMAT.md
+  h_b68f7e1514d4b7 12
+skills/vault/ingest-paper/SKILL.md
+  h_b68f7e1514d4b7 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab9da55a03cdfc477c0dd63ee2f829d949d6ddd9",
+  "prompts": {},
+  "humans": {
+    "h_b68f7e1514d4b7": {
+      "author": "AZhan <7768919+cptbtptpbcptdtptp@users.noreply.github.com>"
+    }
+  }
+}
