@@ -1,6 +1,6 @@
 # Math Workspace & Skills Architecture
 
-本仓库采用参考 `mattpocock/skills` 的**分桶原子化 Skills 架构**，将「可组合教练技能 (`skills/`)」与「有状态伴学数据区 (`profile/`, `papers/`, `questions/`)」解耦管理。所有领域术语以 [GLOSSARY.md](./GLOSSARY.md) 为准。
+本仓库采用**分桶原子化 Skills 架构**，将「可组合教练技能 (`skills/`)」与「有状态伴学数据区 (`profile/`, `papers/`, `questions/`)」解耦管理。所有领域术语以 [GLOSSARY.md](./GLOSSARY.md) 为准。
 
 ## Skill 分桶结构 (`skills/`)
 
