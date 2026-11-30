@@ -1,0 +1,354 @@
+.gitignore
+  h_b68f7e1514d4b7 1-6
+AGENTS.md
+  h_b68f7e1514d4b7 1-28
+CLAUDE.md
+  h_b68f7e1514d4b7 1
+GLOSSARY.md
+  h_b68f7e1514d4b7 1-77
+MISSION.md
+  h_b68f7e1514d4b7 1-12
+README.md
+  h_b68f7e1514d4b7 1-91
+docs/coaching/ask-coach.md
+  h_b68f7e1514d4b7 1-14
+docs/coaching/craft-problems.md
+  h_b68f7e1514d4b7 1-14
+docs/coaching/daily-checkin.md
+  h_b68f7e1514d4b7 1-13
+docs/coaching/mock-exam.md
+  h_b68f7e1514d4b7 1-13
+docs/coaching/review-work.md
+  h_b68f7e1514d4b7 1-13
+docs/coaching/teach-math.md
+  h_b68f7e1514d4b7 1-13
+docs/diagnostic/grill-math.md
+  h_b68f7e1514d4b7 1-13
+docs/diagnostic/grill-with-profile.md
+  h_b68f7e1514d4b7 1-14
+docs/diagnostic/math-grilling.md
+  h_b68f7e1514d4b7 1-13
+docs/vault/ingest-paper.md
+  h_b68f7e1514d4b7 1-14
+docs/vault/log-class.md
+  h_b68f7e1514d4b7 1-13
+docs/workflow/handoff.md
+  h_b68f7e1514d4b7 1-13
+docs/workflow/research.md
+  h_b68f7e1514d4b7 1-13
+docs/workflow/retro.md
+  h_b68f7e1514d4b7 1-14
+docs/workflow/wait-what.md
+  h_b68f7e1514d4b7 1-13
+inbox/kangaroo-2023/2023_Answers.pdf
+  h_b68f7e1514d4b7 1-1316
+inbox/kangaroo-2024/2024_Answers.pdf
+  h_b68f7e1514d4b7 1-955
+inbox/kangaroo-2025/2025_Answers.pdf
+  h_b68f7e1514d4b7 1-857
+math-coach-research.md
+  h_b68f7e1514d4b7 1-188
+papers/INDEX.md
+  h_b68f7e1514d4b7 1-9
+papers/PAPER-2023-KANG-G1-FELIX/PAPER.md
+  h_b68f7e1514d4b7 1-155
+papers/PAPER-2024-KANG-G1-FELIX/PAPER.md
+  h_b68f7e1514d4b7 1-157
+papers/PAPER-2025-KANG-G1-FELIX/PAPER.md
+  h_b68f7e1514d4b7 1-181
+profile/daily-logs/2026-11-30.md
+  h_b68f7e1514d4b7 1-107
+profile/mistake-memory-ledger.md
+  h_b68f7e1514d4b7 1-44
+profile/session-handoff.md
+  h_b68f7e1514d4b7 1-11
+profile/skill-tree-status.md
+  h_b68f7e1514d4b7 1-113
+profile/student-overview.md
+  h_b68f7e1514d4b7 1-37
+profile/training-log.md
+  h_b68f7e1514d4b7 1-7
+profile/visuals/coin-maze-samples-answers.svg
+  h_b68f7e1514d4b7 1-211
+profile/visuals/coin-maze-samples-blank.svg
+  h_b68f7e1514d4b7 1-104
+questions/01-calculation-algebra/Q-2023-KANG-G1-03.md
+  h_b68f7e1514d4b7 1-56
+questions/01-calculation-algebra/Q-2023-KANG-G1-06.md
+  h_b68f7e1514d4b7 1-55
+questions/01-calculation-algebra/Q-2023-KANG-G1-09.md
+  h_b68f7e1514d4b7 1-52
+questions/01-calculation-algebra/Q-2024-KANG-G1-08.md
+  h_b68f7e1514d4b7 1-53
+questions/01-calculation-algebra/Q-2024-KANG-G1-13.md
+  h_b68f7e1514d4b7 1-55
+questions/01-calculation-algebra/Q-2024-KANG-G1-15.md
+  h_b68f7e1514d4b7 1-56
+questions/01-calculation-algebra/Q-2025-KANG-G1-08.md
+  h_b68f7e1514d4b7 1-57
+questions/01-calculation-algebra/assets/Q-2023-KANG-G1-03-fig1.svg
+  h_b68f7e1514d4b7 1-70
+questions/01-calculation-algebra/assets/Q-2023-KANG-G1-06-fig1.svg
+  h_b68f7e1514d4b7 1-80
+questions/01-calculation-algebra/assets/Q-2023-KANG-G1-09-fig1.svg
+  h_b68f7e1514d4b7 1-18
+questions/01-calculation-algebra/assets/Q-2024-KANG-G1-08-fig1.svg
+  h_b68f7e1514d4b7 1-65
+questions/01-calculation-algebra/assets/Q-2024-KANG-G1-13-fig1.svg
+  h_b68f7e1514d4b7 1-53
+questions/01-calculation-algebra/assets/Q-2024-KANG-G1-15-fig1.svg
+  h_b68f7e1514d4b7 1-47
+questions/01-calculation-algebra/assets/Q-2025-KANG-G1-08-fig1.svg
+  h_b68f7e1514d4b7 1-59
+questions/02-word-problems/Q-2023-KANG-G1-11.md
+  h_b68f7e1514d4b7 1-52
+questions/02-word-problems/Q-2023-KANG-G1-14.md
+  h_b68f7e1514d4b7 1-54
+questions/02-word-problems/Q-2024-KANG-G1-14.md
+  h_b68f7e1514d4b7 1-52
+questions/02-word-problems/Q-2025-KANG-G1-01.md
+  h_b68f7e1514d4b7 1-48
+questions/02-word-problems/Q-2025-KANG-G1-09.md
+  h_b68f7e1514d4b7 1-51
+questions/02-word-problems/assets/Q-2023-KANG-G1-14-fig1.svg
+  h_b68f7e1514d4b7 1-14
+questions/03-geometry-spatial/Q-2023-KANG-G1-01.md
+  h_b68f7e1514d4b7 1-56
+questions/03-geometry-spatial/Q-2023-KANG-G1-02.md
+  h_b68f7e1514d4b7 1-54
+questions/03-geometry-spatial/Q-2023-KANG-G1-04.md
+  h_b68f7e1514d4b7 1-58
+questions/03-geometry-spatial/Q-2023-KANG-G1-07.md
+  h_b68f7e1514d4b7 1-56
+questions/03-geometry-spatial/Q-2023-KANG-G1-08.md
+  h_b68f7e1514d4b7 1-53
+questions/03-geometry-spatial/Q-2023-KANG-G1-10.md
+  h_b68f7e1514d4b7 1-56
+questions/03-geometry-spatial/Q-2023-KANG-G1-12.md
+  h_b68f7e1514d4b7 1-57
+questions/03-geometry-spatial/Q-2024-KANG-G1-04.md
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/Q-2024-KANG-G1-05.md
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/Q-2024-KANG-G1-06.md
+  h_b68f7e1514d4b7 1-54
+questions/03-geometry-spatial/Q-2024-KANG-G1-11.md
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/Q-2025-KANG-G1-02.md
+  h_b68f7e1514d4b7 1-57
+questions/03-geometry-spatial/Q-2025-KANG-G1-04.md
+  h_b68f7e1514d4b7 1-52
+questions/03-geometry-spatial/Q-2025-KANG-G1-05.md
+  h_b68f7e1514d4b7 1-57
+questions/03-geometry-spatial/Q-2025-KANG-G1-06.md
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/Q-2025-KANG-G1-07.md
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/Q-2025-KANG-G1-10.md
+  h_b68f7e1514d4b7 1-57
+questions/03-geometry-spatial/Q-2025-KANG-G1-13.md
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-01-fig1.svg
+  h_b68f7e1514d4b7 1-32
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-02-fig1.svg
+  h_b68f7e1514d4b7 1-67
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-04-fig1.svg
+  h_b68f7e1514d4b7 1-67
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-07-fig1.svg
+  h_b68f7e1514d4b7 1-71
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-08-fig1.svg
+  h_b68f7e1514d4b7 1-57
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-10-fig1.svg
+  h_b68f7e1514d4b7 1-62
+questions/03-geometry-spatial/assets/Q-2023-KANG-G1-12-fig1.svg
+  h_b68f7e1514d4b7 1-93
+questions/03-geometry-spatial/assets/Q-2024-KANG-G1-04-fig1.svg
+  h_b68f7e1514d4b7 1-31
+questions/03-geometry-spatial/assets/Q-2024-KANG-G1-05-fig1.svg
+  h_b68f7e1514d4b7 1-55
+questions/03-geometry-spatial/assets/Q-2024-KANG-G1-06-fig1.svg
+  h_b68f7e1514d4b7 1-68
+questions/03-geometry-spatial/assets/Q-2024-KANG-G1-11-fig1.svg
+  h_b68f7e1514d4b7 1-133
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-02-fig1.svg
+  h_b68f7e1514d4b7 1-34
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-04-fig1.svg
+  h_b68f7e1514d4b7 1-20
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-05-fig1.svg
+  h_b68f7e1514d4b7 1-52
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-06-fig1.svg
+  h_b68f7e1514d4b7 1-46
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-07-fig1.svg
+  h_b68f7e1514d4b7 1-68
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-10-fig1.svg
+  h_b68f7e1514d4b7 1-82
+questions/03-geometry-spatial/assets/Q-2025-KANG-G1-13-fig1.svg
+  h_b68f7e1514d4b7 1-85
+questions/04-counting-probability/Q-2024-KANG-G1-07.md
+  h_b68f7e1514d4b7 1-61
+questions/04-counting-probability/Q-2024-KANG-G1-10.md
+  h_b68f7e1514d4b7 1-54
+questions/04-counting-probability/Q-2025-KANG-G1-03.md
+  h_b68f7e1514d4b7 1-50
+questions/04-counting-probability/assets/Q-2024-KANG-G1-07-fig1.svg
+  h_b68f7e1514d4b7 1-97
+questions/04-counting-probability/assets/Q-2025-KANG-G1-03-fig1.svg
+  h_b68f7e1514d4b7 1-30
+questions/06-puzzles-arrays/Q-2025-KANG-G1-15.md
+  h_b68f7e1514d4b7 1-57
+questions/06-puzzles-arrays/assets/Q-2025-KANG-G1-15-fig1.svg
+  h_b68f7e1514d4b7 1-109
+questions/07-combinatorics-logic/Q-2023-KANG-G1-05.md
+  h_b68f7e1514d4b7 1-58
+questions/07-combinatorics-logic/Q-2023-KANG-G1-13.md
+  h_b68f7e1514d4b7 1-58
+questions/07-combinatorics-logic/Q-2023-KANG-G1-15.md
+  h_b68f7e1514d4b7 1-51
+questions/07-combinatorics-logic/Q-2024-KANG-G1-01.md
+  h_b68f7e1514d4b7 1-55
+questions/07-combinatorics-logic/Q-2024-KANG-G1-03.md
+  h_b68f7e1514d4b7 1-55
+questions/07-combinatorics-logic/Q-2024-KANG-G1-09.md
+  h_b68f7e1514d4b7 1-54
+questions/07-combinatorics-logic/Q-2024-KANG-G1-12.md
+  h_b68f7e1514d4b7 1-64
+questions/07-combinatorics-logic/Q-2025-KANG-G1-11.md
+  h_b68f7e1514d4b7 1-53
+questions/07-combinatorics-logic/Q-2025-KANG-G1-12.md
+  h_b68f7e1514d4b7 1-53
+questions/07-combinatorics-logic/Q-2025-KANG-G1-14.md
+  h_b68f7e1514d4b7 1-56
+questions/07-combinatorics-logic/assets/Q-2023-KANG-G1-05-fig1.svg
+  h_b68f7e1514d4b7 1-76
+questions/07-combinatorics-logic/assets/Q-2023-KANG-G1-13-fig1.svg
+  h_b68f7e1514d4b7 1-35
+questions/07-combinatorics-logic/assets/Q-2024-KANG-G1-01-fig1.svg
+  h_b68f7e1514d4b7 1-22
+questions/07-combinatorics-logic/assets/Q-2024-KANG-G1-03-fig1.svg
+  h_b68f7e1514d4b7 1-90
+questions/07-combinatorics-logic/assets/Q-2024-KANG-G1-09-fig1.svg
+  h_b68f7e1514d4b7 1-72
+questions/07-combinatorics-logic/assets/Q-2024-KANG-G1-12-fig1.svg
+  h_b68f7e1514d4b7 1-62
+questions/07-combinatorics-logic/assets/Q-2025-KANG-G1-11-fig1.svg
+  h_b68f7e1514d4b7 1-33
+questions/07-combinatorics-logic/assets/Q-2025-KANG-G1-14-fig1.svg
+  h_b68f7e1514d4b7 1-75
+questions/08-measurement-life/Q-2024-KANG-G1-02.md
+  h_b68f7e1514d4b7 1-56
+questions/08-measurement-life/assets/Q-2024-KANG-G1-02-fig1.svg
+  h_b68f7e1514d4b7 1-60
+questions/INDEX.jsonl
+  h_b68f7e1514d4b7 1-45
+questions/README.md
+  h_b68f7e1514d4b7 1-12
+reference/curriculum-hz-xihu.md
+  h_b68f7e1514d4b7 1-17
+reference/skill-tree.md
+  h_b68f7e1514d4b7 1-196
+reference/taxonomy-and-rubric.md
+  h_b68f7e1514d4b7 1-60
+scripts/check-skills.sh
+  h_b68f7e1514d4b7 1-60
+scripts/check-vault.sh
+  h_b68f7e1514d4b7 1-225
+scripts/link-skills.sh
+  h_b68f7e1514d4b7 1-48
+scripts/list-skills.sh
+  h_b68f7e1514d4b7 1-19
+skills/coaching/README.md
+  h_b68f7e1514d4b7 1-12
+skills/coaching/ask-coach/SKILL.md
+  h_b68f7e1514d4b7 1-46
+skills/coaching/ask-coach/agents/openai.yaml
+  h_b68f7e1514d4b7 1-5
+skills/coaching/craft-problems/SKILL.md
+  h_b68f7e1514d4b7 1-46
+skills/coaching/craft-problems/agents/openai.yaml
+  h_b68f7e1514d4b7 1-5
+skills/coaching/daily-checkin/SKILL.md
+  h_b68f7e1514d4b7 1-21
+skills/coaching/daily-checkin/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/coaching/mock-exam/SKILL.md
+  h_b68f7e1514d4b7 1-27
+skills/coaching/mock-exam/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/coaching/review-work/MISTAKE-FORMAT.md
+  h_b68f7e1514d4b7 1-35
+skills/coaching/review-work/SKILL.md
+  h_b68f7e1514d4b7 1-24
+skills/coaching/review-work/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/coaching/teach-math/CR-RUBRIC.md
+  h_b68f7e1514d4b7 1-34
+skills/coaching/teach-math/LEARNING-RECORD-FORMAT.md
+  h_b68f7e1514d4b7 1-28
+skills/coaching/teach-math/SKILL.md
+  h_b68f7e1514d4b7 1-42
+skills/coaching/teach-math/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/diagnostic/README.md
+  h_b68f7e1514d4b7 1-12
+skills/diagnostic/grill-math/SKILL.md
+  h_b68f7e1514d4b7 1-9
+skills/diagnostic/grill-math/agents/openai.yaml
+  h_b68f7e1514d4b7 1-5
+skills/diagnostic/grill-with-profile/SKILL.md
+  h_b68f7e1514d4b7 1-13
+skills/diagnostic/grill-with-profile/agents/openai.yaml
+  h_b68f7e1514d4b7 1-5
+skills/diagnostic/math-grilling/SKILL.md
+  h_b68f7e1514d4b7 1-30
+skills/diagnostic/math-grilling/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/in-progress/README.md
+  h_b68f7e1514d4b7 1-7
+skills/vault/README.md
+  h_b68f7e1514d4b7 1-8
+skills/vault/ingest-paper/INGESTION-MODES.md
+  h_b68f7e1514d4b7 1-8
+skills/vault/ingest-paper/PAPER-FORMAT.md
+  h_b68f7e1514d4b7 1-39
+skills/vault/ingest-paper/QUALITY-GATE.md
+  h_b68f7e1514d4b7 1-38
+skills/vault/ingest-paper/QUESTION-FORMAT.md
+  h_b68f7e1514d4b7 1-55
+skills/vault/ingest-paper/SKILL.md
+  h_b68f7e1514d4b7 1-43
+skills/vault/ingest-paper/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/vault/log-class/SKILL.md
+  h_b68f7e1514d4b7 1-30
+skills/vault/log-class/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/workflow/README.md
+  h_b68f7e1514d4b7 1-13
+skills/workflow/handoff/SKILL.md
+  h_b68f7e1514d4b7 1-17
+skills/workflow/handoff/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/workflow/research/SKILL.md
+  h_b68f7e1514d4b7 1-12
+skills/workflow/research/agents/openai.yaml
+  h_b68f7e1514d4b7 1-3
+skills/workflow/retro/SKILL.md
+  h_b68f7e1514d4b7 1-21
+skills/workflow/retro/agents/openai.yaml
+  h_b68f7e1514d4b7 1-5
+skills/workflow/wait-what/SKILL.md
+  h_b68f7e1514d4b7 1-11
+skills/workflow/wait-what/agents/openai.yaml
+  h_b68f7e1514d4b7 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c4f14c12ab646474b3c8e1973caa7b34e9448a80",
+  "prompts": {},
+  "humans": {
+    "h_b68f7e1514d4b7": {
+      "author": "AZhan <7768919+cptbtptpbcptdtptp@users.noreply.github.com>"
+    }
+  }
+}
