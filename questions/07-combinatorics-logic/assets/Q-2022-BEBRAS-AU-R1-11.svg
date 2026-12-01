@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360">
+  <rect x="2" y="2" width="676" height="356" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="340" y="28" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#334155">湖泊引水渠（只能向下流：浇灌全部麦田，不流进石头荒地）</text>
+  <rect x="52" y="42" width="576" height="44" rx="22" fill="#7dd3fc" stroke="#0284c7" stroke-width="2"/>
+  <text x="340" y="70" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#0369a1">湖 泊（水源）</text>
+  <path d="M 128,86 L 128,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 128,126 Q 76,126 76,150 L 76,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 128,174 Q 180,174 180,196 L 180,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 232,86 L 232,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 232,134 Q 180,134 180,162 L 180,196" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 232,134 Q 284,134 284,158 L 284,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 284,184 Q 336,184 336,202 L 336,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 440,86 L 440,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 440,128 Q 388,128 388,154 L 388,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 388,184 Q 336,184 336,202" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 544,86 L 544,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 544,126 Q 596,126 596,150 L 596,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 544,184 Q 492,184 492,204 L 492,245" fill="none" stroke="#7dd3fc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="50" y="245" width="52" height="82" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <line x1="76" y1="262" x2="76" y2="306" stroke="#ffffff" stroke-width="2.5"/>
+  <ellipse cx="70" cy="270" rx="5" ry="2.6" transform="rotate(-35 70 270)" fill="#ffffff"/>
+  <ellipse cx="82" cy="270" rx="5" ry="2.6" transform="rotate(35 82 270)" fill="#ffffff"/>
+  <ellipse cx="70" cy="281" rx="5" ry="2.6" transform="rotate(-35 70 281)" fill="#ffffff"/>
+  <ellipse cx="82" cy="281" rx="5" ry="2.6" transform="rotate(35 82 281)" fill="#ffffff"/>
+  <ellipse cx="70" cy="292" rx="5" ry="2.6" transform="rotate(-35 70 292)" fill="#ffffff"/>
+  <ellipse cx="82" cy="292" rx="5" ry="2.6" transform="rotate(35 82 292)" fill="#ffffff"/>
+  <text x="76" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">1</text>
+  <rect x="102" y="245" width="52" height="82" fill="#8c745c" stroke="#ffffff" stroke-width="1"/>
+  <ellipse cx="120" cy="268" rx="7" ry="4" fill="#574738"/>
+  <ellipse cx="137" cy="286" rx="8" ry="4.5" fill="#574738"/>
+  <ellipse cx="123" cy="304" rx="7" ry="4" fill="#574738"/>
+  <text x="128" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">2</text>
+  <rect x="154" y="245" width="52" height="82" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <line x1="180" y1="262" x2="180" y2="306" stroke="#ffffff" stroke-width="2.5"/>
+  <ellipse cx="174" cy="270" rx="5" ry="2.6" transform="rotate(-35 174 270)" fill="#ffffff"/>
+  <ellipse cx="186" cy="270" rx="5" ry="2.6" transform="rotate(35 186 270)" fill="#ffffff"/>
+  <ellipse cx="174" cy="281" rx="5" ry="2.6" transform="rotate(-35 174 281)" fill="#ffffff"/>
+  <ellipse cx="186" cy="281" rx="5" ry="2.6" transform="rotate(35 186 281)" fill="#ffffff"/>
+  <ellipse cx="174" cy="292" rx="5" ry="2.6" transform="rotate(-35 174 292)" fill="#ffffff"/>
+  <ellipse cx="186" cy="292" rx="5" ry="2.6" transform="rotate(35 186 292)" fill="#ffffff"/>
+  <text x="180" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">3</text>
+  <rect x="206" y="245" width="52" height="82" fill="#fde047" stroke="#ffffff" stroke-width="1"/>
+  <line x1="232" y1="262" x2="232" y2="306" stroke="#ffffff" stroke-width="2.5"/>
+  <ellipse cx="226" cy="270" rx="5" ry="2.6" transform="rotate(-35 226 270)" fill="#ffffff"/>
+  <ellipse cx="238" cy="270" rx="5" ry="2.6" transform="rotate(35 238 270)" fill="#ffffff"/>
+  <ellipse cx="226" cy="281" rx="5" ry="2.6" transform="rotate(-35 226 281)" fill="#ffffff"/>
+  <ellipse cx="238" cy="281" rx="5" ry="2.6" transform="rotate(35 238 281)" fill="#ffffff"/>
+  <ellipse cx="226" cy="292" rx="5" ry="2.6" transform="rotate(-35 226 292)" fill="#ffffff"/>
+  <ellipse cx="238" cy="292" rx="5" ry="2.6" transform="rotate(35 238 292)" fill="#ffffff"/>
+  <text x="232" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">4</text>
+  <rect x="258" y="245" width="52" height="82" fill="#a89078" stroke="#ffffff" stroke-width="1"/>
+  <ellipse cx="276" cy="268" rx="7" ry="4" fill="#574738"/>
+  <ellipse cx="293" cy="286" rx="8" ry="4.5" fill="#574738"/>
+  <ellipse cx="279" cy="304" rx="7" ry="4" fill="#574738"/>
+  <text x="284" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">5</text>
+  <rect x="310" y="245" width="52" height="82" fill="#8c745c" stroke="#ffffff" stroke-width="1"/>
+  <ellipse cx="328" cy="268" rx="7" ry="4" fill="#574738"/>
+  <ellipse cx="345" cy="286" rx="8" ry="4.5" fill="#574738"/>
+  <ellipse cx="331" cy="304" rx="7" ry="4" fill="#574738"/>
+  <text x="336" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">6</text>
+  <rect x="362" y="245" width="52" height="82" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <line x1="388" y1="262" x2="388" y2="306" stroke="#ffffff" stroke-width="2.5"/>
+  <ellipse cx="382" cy="270" rx="5" ry="2.6" transform="rotate(-35 382 270)" fill="#ffffff"/>
+  <ellipse cx="394" cy="270" rx="5" ry="2.6" transform="rotate(35 394 270)" fill="#ffffff"/>
+  <ellipse cx="382" cy="281" rx="5" ry="2.6" transform="rotate(-35 382 281)" fill="#ffffff"/>
+  <ellipse cx="394" cy="281" rx="5" ry="2.6" transform="rotate(35 394 281)" fill="#ffffff"/>
+  <ellipse cx="382" cy="292" rx="5" ry="2.6" transform="rotate(-35 382 292)" fill="#ffffff"/>
+  <ellipse cx="394" cy="292" rx="5" ry="2.6" transform="rotate(35 394 292)" fill="#ffffff"/>
+  <text x="388" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">7</text>
+  <rect x="414" y="245" width="52" height="82" fill="#fde047" stroke="#ffffff" stroke-width="1"/>
+  <line x1="440" y1="262" x2="440" y2="306" stroke="#ffffff" stroke-width="2.5"/>
+  <ellipse cx="434" cy="270" rx="5" ry="2.6" transform="rotate(-35 434 270)" fill="#ffffff"/>
+  <ellipse cx="446" cy="270" rx="5" ry="2.6" transform="rotate(35 446 270)" fill="#ffffff"/>
+  <ellipse cx="434" cy="281" rx="5" ry="2.6" transform="rotate(-35 434 281)" fill="#ffffff"/>
+  <ellipse cx="446" cy="281" rx="5" ry="2.6" transform="rotate(35 446 281)" fill="#ffffff"/>
+  <ellipse cx="434" cy="292" rx="5" ry="2.6" transform="rotate(-35 434 292)" fill="#ffffff"/>
+  <ellipse cx="446" cy="292" rx="5" ry="2.6" transform="rotate(35 446 292)" fill="#ffffff"/>
+  <text x="440" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">8</text>
+  <rect x="466" y="245" width="52" height="82" fill="#a89078" stroke="#ffffff" stroke-width="1"/>
+  <ellipse cx="484" cy="268" rx="7" ry="4" fill="#574738"/>
+  <ellipse cx="501" cy="286" rx="8" ry="4.5" fill="#574738"/>
+  <ellipse cx="487" cy="304" rx="7" ry="4" fill="#574738"/>
+  <text x="492" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">9</text>
+  <rect x="518" y="245" width="52" height="82" fill="#8c745c" stroke="#ffffff" stroke-width="1"/>
+  <ellipse cx="536" cy="268" rx="7" ry="4" fill="#574738"/>
+  <ellipse cx="553" cy="286" rx="8" ry="4.5" fill="#574738"/>
+  <ellipse cx="539" cy="304" rx="7" ry="4" fill="#574738"/>
+  <text x="544" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">10</text>
+  <rect x="570" y="245" width="52" height="82" fill="#facc15" stroke="#ffffff" stroke-width="1"/>
+  <line x1="596" y1="262" x2="596" y2="306" stroke="#ffffff" stroke-width="2.5"/>
+  <ellipse cx="590" cy="270" rx="5" ry="2.6" transform="rotate(-35 590 270)" fill="#ffffff"/>
+  <ellipse cx="602" cy="270" rx="5" ry="2.6" transform="rotate(35 602 270)" fill="#ffffff"/>
+  <ellipse cx="590" cy="281" rx="5" ry="2.6" transform="rotate(-35 590 281)" fill="#ffffff"/>
+  <ellipse cx="602" cy="281" rx="5" ry="2.6" transform="rotate(35 602 281)" fill="#ffffff"/>
+  <ellipse cx="590" cy="292" rx="5" ry="2.6" transform="rotate(-35 590 292)" fill="#ffffff"/>
+  <ellipse cx="602" cy="292" rx="5" ry="2.6" transform="rotate(35 602 292)" fill="#ffffff"/>
+  <text x="596" y="346" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">11</text>
+  <rect x="106" y="95" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="128" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">A</text>
+  <rect x="106" y="143" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="128" y="160" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">B</text>
+  <rect x="210" y="95" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="232" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">C</text>
+  <rect x="418" y="95" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="440" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">D</text>
+  <rect x="366" y="151" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="388" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">E</text>
+  <rect x="262" y="151" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="284" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">F</text>
+  <rect x="158" y="203" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="180" y="220" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">G</text>
+  <rect x="314" y="207" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="336" y="224" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">H</text>
+  <rect x="522" y="95" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="544" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">I</text>
+  <rect x="522" y="151" width="44" height="22" rx="11" fill="#927456" stroke="#ffffff" stroke-width="2"/>
+  <text x="544" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">J</text>
+</svg>

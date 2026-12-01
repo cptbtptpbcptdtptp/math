@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 224" width="580" height="224">
+  <rect x="0" y="0" width="580" height="224" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M 65 86 L 65 144 A 45 10 0 0 0 155 144 L 155 86 Z" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.8"/>
+  <ellipse cx="110" cy="86" rx="45" ry="8" fill="#38bdf8" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="65" y1="44" x2="65" y2="86" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="155" y1="44" x2="155" y2="86" stroke="#0f172a" stroke-width="1.8"/>
+  <ellipse cx="110" cy="44" rx="45" ry="9" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 271.1 86 L 245 144 A 45 10 0 0 0 335 144 L 308.9 86 Z" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.8"/>
+  <ellipse cx="290" cy="86" rx="18.9" ry="5" fill="#38bdf8" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="290" y1="44" x2="271.1" y2="86" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="290" y1="44" x2="308.9" y2="86" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 425 86 L 425 122 C 425 138 438 144 438 144 A 32 8 0 0 0 502 144 C 502 144 515 138 515 122 L 515 86 Z" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.8"/>
+  <ellipse cx="470" cy="86" rx="45" ry="8" fill="#38bdf8" stroke="#0f172a" stroke-width="1.6"/>
+  <path d="M 425 86 L 425 64 C 425 52 438 48 438 44" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 515 86 L 515 64 C 515 52 502 48 502 44" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <ellipse cx="470" cy="44" rx="32" ry="7" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="48" y1="86" x2="532" y2="86" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="65" y1="164" x2="65" y2="178" stroke="#475569" stroke-width="1.5"/>
+  <line x1="155" y1="164" x2="155" y2="178" stroke="#475569" stroke-width="1.5"/>
+  <line x1="65" y1="171" x2="86" y2="171" stroke="#475569" stroke-width="1.5"/>
+  <line x1="134" y1="171" x2="155" y2="171" stroke="#475569" stroke-width="1.5"/>
+  <text x="110" y="172" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#334155" font-family="Arial, sans-serif">10cm</text>
+  <text x="110" y="205" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+  <line x1="245" y1="164" x2="245" y2="178" stroke="#475569" stroke-width="1.5"/>
+  <line x1="335" y1="164" x2="335" y2="178" stroke="#475569" stroke-width="1.5"/>
+  <line x1="245" y1="171" x2="266" y2="171" stroke="#475569" stroke-width="1.5"/>
+  <line x1="314" y1="171" x2="335" y2="171" stroke="#475569" stroke-width="1.5"/>
+  <text x="290" y="172" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#334155" font-family="Arial, sans-serif">10cm</text>
+  <text x="290" y="205" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+  <line x1="425" y1="164" x2="425" y2="178" stroke="#475569" stroke-width="1.5"/>
+  <line x1="515" y1="164" x2="515" y2="178" stroke="#475569" stroke-width="1.5"/>
+  <line x1="425" y1="171" x2="446" y2="171" stroke="#475569" stroke-width="1.5"/>
+  <line x1="494" y1="171" x2="515" y2="171" stroke="#475569" stroke-width="1.5"/>
+  <text x="470" y="172" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="600" fill="#334155" font-family="Arial, sans-serif">10cm</text>
+  <text x="470" y="205" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+</svg>

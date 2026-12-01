@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 130" width="600" height="130">
+  <defs>
+    <radialGradient id="redBall" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ff8a8a"/>
+      <stop offset="35%" stop-color="#ef233c"/>
+      <stop offset="85%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </radialGradient>
+    <linearGradient id="bucketBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="bucketRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+
+    <g id="ball">
+      <circle cx="0" cy="0" r="17" fill="url(#redBall)" stroke="#991b1b" stroke-width="1"/>
+      <ellipse cx="-5" cy="-6" rx="4.5" ry="2.8" transform="rotate(-28 -5 -6)" fill="#ffffff" opacity="0.65"/>
+      <path d="M 6,4 L 7.5,7.5 L 11,9 L 7.5,10.5 L 6,14 L 4.5,10.5 L 1,9 L 4.5,7.5 Z" fill="#ffffff" opacity="0.55" transform="scale(0.65) translate(3,3)"/>
+    </g>
+
+    <g id="bucket">
+      <!-- Bucket trapezoid body -->
+      <path d="M -22,-18 L 22,-18 L 18,32 C 18,36 -18,36 -18,32 Z" fill="url(#bucketBody)" stroke="#0369a1" stroke-width="1.6"/>
+      <!-- Vertical ribs -->
+      <line x1="-12" y1="-12" x2="-10" y2="28" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <line x1="0" y1="-12" x2="0" y2="29" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <line x1="12" y1="-12" x2="10" y2="28" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <!-- Green rim -->
+      <ellipse cx="0" cy="-18" rx="24" ry="7" fill="url(#bucketRim)" stroke="#4d7c0f" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-19" rx="18" ry="4" fill="#ecfccb" stroke="#65a30d" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="130" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 9 identical red balls -->
+  <use href="#ball" x="40" y="68"/>
+  <use href="#ball" x="80" y="68"/>
+  <use href="#ball" x="120" y="68"/>
+  <use href="#ball" x="160" y="68"/>
+  <use href="#ball" x="200" y="68"/>
+  <use href="#ball" x="240" y="68"/>
+  <use href="#ball" x="280" y="68"/>
+  <use href="#ball" x="320" y="68"/>
+  <use href="#ball" x="360" y="68"/>
+
+  <!-- 2 identical buckets -->
+  <use href="#bucket" x="455" y="62"/>
+  <use href="#bucket" x="535" y="62"/>
+</svg>

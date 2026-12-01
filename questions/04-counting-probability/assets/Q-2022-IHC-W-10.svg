@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 212" width="484" height="212">
+  <rect x="2" y="2" width="480" height="208" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <polygon points="92,81 125,114 92,147 59,114" fill="#0284C7" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="158,81 191,114 158,147 125,114" fill="#0284C7" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="125.0" y="176" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#475569" text-anchor="middle">“眼镜”形卡片</text>
+  <rect x="290" y="44" width="46" height="46" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.4"/>
+  <rect x="336" y="44" width="46" height="46" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.4"/>
+  <rect x="290" y="90" width="46" height="46" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.4"/>
+  <rect x="336" y="90" width="46" height="46" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.4"/>
+  <rect x="382" y="90" width="46" height="46" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.4"/>
+  <rect x="336" y="136" width="46" height="46" fill="#F8FAFC" stroke="#0F172A" stroke-width="2.4"/>
+</svg>

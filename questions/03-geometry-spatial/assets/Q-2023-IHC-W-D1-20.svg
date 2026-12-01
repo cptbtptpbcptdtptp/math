@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 236" width="600" height="236">
+  <rect x="1" y="1" width="598" height="234" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <line x1="50" y1="168" x2="550" y2="168" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6,4"/>
+  <line x1="300" y1="36" x2="300" y2="170" stroke="#16A34A" stroke-width="4"/>
+  <line x1="300" y1="42" x2="312" y2="50" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="54" x2="312" y2="62" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="66" x2="312" y2="74" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="78" x2="312" y2="86" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="90" x2="312" y2="98" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="102" x2="312" y2="110" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="114" x2="312" y2="122" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="126" x2="312" y2="134" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="138" x2="312" y2="146" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="150" x2="312" y2="158" stroke="#16A34A" stroke-width="2"/>
+  <line x1="300" y1="162" x2="312" y2="170" stroke="#16A34A" stroke-width="2"/>
+  <text x="300" y="26" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="bold" fill="#15803D">镜子</text>
+  <g transform="translate(120,130)" opacity="1.0">
+    <circle cx="0" cy="-34" r="15" fill="#FED7AA" stroke="#9A3412" stroke-width="2"/>
+    <path d="M-15,-38 Q0,-56 15,-38 Z" fill="#451A03"/>
+    <circle cx="-5" cy="-34" r="2" fill="#1E293B"/><circle cx="5" cy="-34" r="2" fill="#1E293B"/>
+    <rect x="-13" y="-18" width="26" height="32" rx="8" fill="#4ADE80" stroke="#15803D" stroke-width="2"/>
+    <rect x="-11" y="14" width="9" height="22" rx="3" fill="#EA580C"/>
+    <rect x="2" y="14" width="9" height="22" rx="3" fill="#EA580C"/>
+    <text x="0" y="-58" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#1E293B">镜子外的小马虎</text>
+  </g>
+  <g transform="translate(480,130)" opacity="0.55">
+    <circle cx="0" cy="-34" r="15" fill="#FED7AA" stroke="#9A3412" stroke-width="2"/>
+    <path d="M-15,-38 Q0,-56 15,-38 Z" fill="#451A03"/>
+    <circle cx="-5" cy="-34" r="2" fill="#1E293B"/><circle cx="5" cy="-34" r="2" fill="#1E293B"/>
+    <rect x="-13" y="-18" width="26" height="32" rx="8" fill="#4ADE80" stroke="#15803D" stroke-width="2"/>
+    <rect x="-11" y="14" width="9" height="22" rx="3" fill="#EA580C"/>
+    <rect x="2" y="14" width="9" height="22" rx="3" fill="#EA580C"/>
+    <text x="0" y="-58" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#1E293B">镜子里的小马虎</text>
+  </g>
+  <g>
+    <path d="M120,176 L120,186 L202,186 L210,194 L218,186 L300,186 L300,176" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+    <text x="210" y="216" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="bold" fill="#0F172A">原来距离 18 米</text>
+  </g>
+</svg>

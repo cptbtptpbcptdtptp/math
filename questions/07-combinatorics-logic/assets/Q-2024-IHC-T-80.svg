@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 156" width="584" height="156">
+  <rect x="0" y="0" width="584" height="156" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="32" y="30" width="152" height="96" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <polyline points="32,30 108.0,68.0 184,30" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="32" y1="126" x2="80.6" y2="54.0" stroke="#0f172a" stroke-width="2"/>
+  <line x1="184" y1="126" x2="135.4" y2="54.0" stroke="#0f172a" stroke-width="2"/>
+  <text x="108.0" y="47" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">20</text>
+  <text x="51.0" y="78" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">4</text>
+  <text x="164.0" y="78" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">5</text>
+  <text x="108.0" y="98" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">11</text>
+  <rect x="216" y="30" width="152" height="96" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <polyline points="216,30 292.0,68.0 368,30" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="216" y1="126" x2="264.6" y2="54.0" stroke="#0f172a" stroke-width="2"/>
+  <line x1="368" y1="126" x2="319.4" y2="54.0" stroke="#0f172a" stroke-width="2"/>
+  <text x="292.0" y="47" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">39</text>
+  <text x="235.0" y="78" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">9</text>
+  <text x="348.0" y="78" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">16</text>
+  <text x="292.0" y="98" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">14</text>
+  <rect x="400" y="30" width="152" height="96" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <polyline points="400,30 476.0,68.0 552,30" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="400" y1="126" x2="448.6" y2="54.0" stroke="#0f172a" stroke-width="2"/>
+  <line x1="552" y1="126" x2="503.4" y2="54.0" stroke="#0f172a" stroke-width="2"/>
+  <text x="476.0" y="47" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#dc2626" font-family="Arial, sans-serif">?</text>
+  <text x="419.0" y="78" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">7</text>
+  <text x="532.0" y="78" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">8</text>
+  <text x="476.0" y="98" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">9</text>
+</svg>

@@ -10,4 +10,4 @@
 ## Model-invoked
 
 - [`research`](./research/SKILL.md)：派生全新上下文子智能体核查一手权威信源（新课标、赛事章程、升学路径）并落盘带引用的报告。
-- [`handoff`](./handoff/SKILL.md)：半途暂停或长会话跨阶段时自动写入 `profile/session-handoff.md` 无感书签，供下次新窗口自动续接。
+- [`handoff`](./handoff/SKILL.md) 保存未完成进展，按展示时的版本续接或跳过。

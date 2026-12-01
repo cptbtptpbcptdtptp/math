@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 206" width="680" height="206">
+  <rect x="2" y="2" width="676" height="202" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="340" y="30" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">桌上的 4 个盘子（水果：苹果、香蕉 ｜ 蔬菜：西兰花、胡萝卜）</text>
+  <ellipse cx="92" cy="124" rx="68" ry="38" fill="#BFDBFE" stroke="#60A5FA" stroke-width="2"/>
+  <ellipse cx="92" cy="122" rx="54" ry="27" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <path d="M 80 125 Q 94 131 104 113 Q 97 122 80 125 Z" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <text x="92" y="66" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">1 号盘</text>
+  <text x="92" y="182" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">1根香蕉</text>
+  <ellipse cx="257" cy="124" rx="68" ry="38" fill="#BFDBFE" stroke="#60A5FA" stroke-width="2"/>
+  <ellipse cx="257" cy="122" rx="54" ry="27" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <rect x="227.5" y="110" width="7" height="10" rx="2" fill="#86EFAC" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="225" cy="107" r="6" fill="#16A34A"/>
+  <circle cx="237" cy="107" r="6" fill="#16A34A"/>
+  <circle cx="231" cy="102" r="6.5" fill="#15803D"/>
+  <rect x="277.5" y="112" width="7" height="10" rx="2" fill="#86EFAC" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="275" cy="109" r="6" fill="#16A34A"/>
+  <circle cx="287" cy="109" r="6" fill="#16A34A"/>
+  <circle cx="281" cy="104" r="6.5" fill="#15803D"/>
+  <circle cx="243" cy="132" r="9.5" fill="#EF4444" stroke="#991B1B" stroke-width="1.5"/>
+  <path d="M 243 123 L 244 118" stroke="#78350F" stroke-width="2"/>
+  <ellipse cx="248" cy="120" rx="4" ry="2" fill="#22C55E"/>
+  <path d="M 263 135 Q 277 141 287 123 Q 280 132 263 135 Z" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <text x="257" y="66" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">2 号盘</text>
+  <text x="257" y="182" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">2西兰花 1苹果 1香蕉</text>
+  <ellipse cx="422" cy="124" rx="68" ry="38" fill="#BFDBFE" stroke="#60A5FA" stroke-width="2"/>
+  <ellipse cx="422" cy="122" rx="54" ry="27" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <rect x="400.5" y="116" width="7" height="10" rx="2" fill="#86EFAC" stroke="#15803D" stroke-width="1.2"/>
+  <circle cx="398" cy="113" r="6" fill="#16A34A"/>
+  <circle cx="410" cy="113" r="6" fill="#16A34A"/>
+  <circle cx="404" cy="108" r="6.5" fill="#15803D"/>
+  <polygon points="428,132 448,119 452,125" fill="#F97316" stroke="#C2410C" stroke-width="1.4"/>
+  <path d="M 449 121 L 455 116 M 450 123 L 456 121" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+  <text x="422" y="66" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">3 号盘</text>
+  <text x="422" y="182" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">1西兰花 1胡萝卜</text>
+  <ellipse cx="587" cy="124" rx="68" ry="38" fill="#BFDBFE" stroke="#60A5FA" stroke-width="2"/>
+  <ellipse cx="587" cy="122" rx="54" ry="27" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <polygon points="553,132 573,119 577,125" fill="#F97316" stroke="#C2410C" stroke-width="1.4"/>
+  <path d="M 574 121 L 580 116 M 575 123 L 581 121" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="587" cy="110" r="9.5" fill="#EF4444" stroke="#991B1B" stroke-width="1.5"/>
+  <path d="M 587 101 L 588 96" stroke="#78350F" stroke-width="2"/>
+  <ellipse cx="592" cy="98" rx="4" ry="2" fill="#22C55E"/>
+  <path d="M 599 129 Q 613 135 623 117 Q 616 126 599 129 Z" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <text x="587" y="66" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B">4 号盘</text>
+  <text x="587" y="182" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">1胡萝卜 1苹果 1香蕉</text>
+</svg>

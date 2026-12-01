@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 440" width="660" height="440" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="658" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="330" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">草地上的扫地机器人与 8 件垃圾</text>
+  <rect x="80" y="42" width="500" height="318" rx="18" fill="#BEF264" stroke="#84CC16" stroke-width="2"/>
+  <rect x="160" y="197" width="30" height="22" rx="8" fill="#64748B" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="169" cy="207" r="4.5" fill="#5EEAD4" stroke="#0F766E" stroke-width="1.2"/>
+  <circle cx="181" cy="207" r="4.5" fill="#5EEAD4" stroke="#0F766E" stroke-width="1.2"/>
+  <rect x="164" y="219" width="22" height="16" rx="4" fill="#475569"/>
+  <text x="175" y="249" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E293B">机器人</text>
+  <polygon points="226,216 244,216 241,238 229,238" fill="#EA580C" stroke="#9A3412" stroke-width="1.4"/>
+  <ellipse cx="235" cy="216" rx="9" ry="2.8" fill="#FB923C" stroke="#9A3412" stroke-width="1.2"/>
+  <rect x="296" y="216" width="18" height="22" rx="3" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.4"/>
+  <ellipse cx="305" cy="216" rx="9" ry="3" fill="#FCA5A5" stroke="#7F1D1D" stroke-width="1.2"/>
+  <line x1="296" y1="227" x2="314" y2="227" stroke="#FCA5A5" stroke-width="1.5"/>
+  <circle cx="385" cy="227" r="11" fill="#DC2626"/>
+  <circle cx="394" cy="225" r="5.5" fill="#BEF264"/>
+  <path d="M 385 216 Q 388 210 391 211" fill="none" stroke="#78350F" stroke-width="2"/>
+  <ellipse cx="381" cy="213" rx="4" ry="2.2" fill="#15803D"/>
+  <path d="M 448 259 Q 460 263 472 258 L 474 275 Q 460 271 447 276 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="457" y1="262" x2="462" y2="272" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="526" y="176" width="18" height="22" rx="3" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.4"/>
+  <ellipse cx="535" cy="176" rx="9" ry="3" fill="#FCA5A5" stroke="#7F1D1D" stroke-width="1.2"/>
+  <line x1="526" y1="187" x2="544" y2="187" stroke="#FCA5A5" stroke-width="1.5"/>
+  <circle cx="325" cy="112" r="11" fill="#DC2626"/>
+  <circle cx="334" cy="110" r="5.5" fill="#BEF264"/>
+  <path d="M 325 101 Q 328 95 331 96" fill="none" stroke="#78350F" stroke-width="2"/>
+  <ellipse cx="321" cy="98" rx="4" ry="2.2" fill="#15803D"/>
+  <path d="M 218 104 Q 230 108 242 103 L 244 120 Q 230 116 217 121 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="227" y1="107" x2="232" y2="117" stroke="#CBD5E1" stroke-width="1.2"/>
+  <polygon points="226,321 244,321 241,343 229,343" fill="#EA580C" stroke="#9A3412" stroke-width="1.4"/>
+  <ellipse cx="235" cy="321" rx="9" ry="2.8" fill="#FB923C" stroke="#9A3412" stroke-width="1.2"/>
+  <rect x="50" y="376" width="120" height="50" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <circle cx="80" cy="401" r="11" fill="#DC2626"/>
+  <circle cx="89" cy="399" r="5.5" fill="#BEF264"/>
+  <path d="M 80 390 Q 83 384 86 385" fill="none" stroke="#78350F" stroke-width="2"/>
+  <ellipse cx="76" cy="387" rx="4" ry="2.2" fill="#15803D"/>
+  <text x="128" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">(A) 苹果核</text>
+  <rect x="195" y="376" width="120" height="50" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <polygon points="216,390 234,390 231,412 219,412" fill="#EA580C" stroke="#9A3412" stroke-width="1.4"/>
+  <ellipse cx="225" cy="390" rx="9" ry="2.8" fill="#FB923C" stroke="#9A3412" stroke-width="1.2"/>
+  <text x="273" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">(B) 橙色纸杯</text>
+  <rect x="340" y="376" width="120" height="50" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="361" y="390" width="18" height="22" rx="3" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.4"/>
+  <ellipse cx="370" cy="390" rx="9" ry="3" fill="#FCA5A5" stroke="#7F1D1D" stroke-width="1.2"/>
+  <line x1="361" y1="401" x2="379" y2="401" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="418" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">(C) 红褐铁罐</text>
+  <rect x="485" y="376" width="120" height="50" rx="10" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.5"/>
+  <path d="M 503 393 Q 515 397 527 392 L 529 409 Q 515 405 502 410 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="512" y1="396" x2="517" y2="406" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="563" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">(D) 白色纸巾</text>
+</svg>

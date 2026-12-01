@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="698" height="348" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="350" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">排成一排的 11 座高塔（参考水平虚线比高矮）</text>
+  <line x1="42" y1="275" x2="658" y2="275" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="254" x2="658" y2="254" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="233" x2="658" y2="233" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="212" x2="658" y2="212" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="191" x2="658" y2="191" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="170" x2="658" y2="170" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="149" x2="658" y2="149" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="128" x2="658" y2="128" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="107" x2="658" y2="107" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="86" x2="658" y2="86" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="42" y1="65" x2="658" y2="65" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,4"/>
+  <rect x="59" y="254" width="26" height="42" rx="3" fill="#65A30D" stroke="#3F6212" stroke-width="1.5"/>
+  <rect x="68" y="272" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="72" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">1</text>
+  <rect x="115" y="275" width="26" height="21" rx="3" fill="#0EA5E9" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="128" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">2</text>
+  <polygon points="171,296 171,249 184,233 197,249 197,296" fill="#38BDF8" stroke="#0284C7" stroke-width="1.5"/>
+  <rect x="180" y="251" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="180" y="271" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="184" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">3</text>
+  <rect x="227" y="191" width="26" height="105" rx="3" fill="#B45309" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="236" y="209" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="236" y="229" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="236" y="249" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="236" y="269" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="240" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">4</text>
+  <rect x="283" y="212" width="26" height="84" rx="3" fill="#0284C7" stroke="#0369A1" stroke-width="1.5"/>
+  <rect x="292" y="230" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="292" y="250" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="292" y="270" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="296" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">5</text>
+  <rect x="339" y="149" width="26" height="147" rx="3" fill="#F59E0B" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="348" y="167" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="348" y="187" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="348" y="207" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="348" y="227" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="348" y="247" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="348" y="267" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="352" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">6</text>
+  <rect x="395" y="170" width="26" height="126" rx="3" fill="#94A3B8" stroke="#475569" stroke-width="1.5"/>
+  <rect x="404" y="188" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="404" y="208" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="404" y="228" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="404" y="248" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="404" y="268" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="408" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">7</text>
+  <rect x="451" y="128" width="26" height="168" rx="3" fill="#22C55E" stroke="#15803D" stroke-width="1.5"/>
+  <rect x="460" y="146" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="460" y="166" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="460" y="186" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="460" y="206" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="460" y="226" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="460" y="246" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="460" y="266" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="464" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">8</text>
+  <polygon points="507,296 507,123 520,107 533,123 533,296" fill="#06B6D4" stroke="#0E7490" stroke-width="1.5"/>
+  <rect x="516" y="125" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="145" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="165" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="185" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="205" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="225" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="245" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="265" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="516" y="285" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="520" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">9</text>
+  <rect x="563" y="65" width="26" height="231" rx="3" fill="#FBBF24" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="572" y="83" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="103" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="123" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="143" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="163" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="183" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="203" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="223" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="243" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="263" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="572" y="283" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="576" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">10</text>
+  <rect x="619" y="94" width="26" height="202" fill="#64748B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="616" y="86" width="9" height="10" fill="#64748B" stroke="#334155" stroke-width="1.3"/>
+  <rect x="639" y="86" width="9" height="10" fill="#64748B" stroke="#334155" stroke-width="1.3"/>
+  <rect x="628" y="104" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="124" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="144" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="164" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="184" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="204" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="224" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="244" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="264" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="628" y="284" width="8" height="7" rx="1.5" fill="#FFFFFF" opacity="0.75"/>
+  <text x="632" y="318" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">11</text>
+  <rect x="38" y="296" width="624" height="8" rx="4" fill="#A3E635"/>
+  <text x="350" y="338" text-anchor="middle" font-size="12" fill="#475569">规则：如果一座塔左边所有塔都比它矮，且右边所有塔都比它高，就称它“位置正好”。</text>
+</svg>

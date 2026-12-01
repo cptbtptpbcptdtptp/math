@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 236" width="610" height="236">
+  <rect x="1" y="1" width="608" height="234" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <!-- Seesaw 1: 1 dog = 3 rabbits -->
+  <polygon points="155,86 144,108 166,108" fill="#EF4444" stroke="#991B1B" stroke-width="1.4"/>
+  <rect x="35" y="78" width="240" height="8" rx="3" fill="#E6C99E" stroke="#92400E" stroke-width="1.4"/>
+  <g transform="translate(72,78)">
+          <rect x="-24" y="-40" width="48" height="40" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+          <polygon points="-13,-28 -16,-37 -6,-31" fill="#D97706"/>
+          <polygon points="13,-28 16,-37 6,-31" fill="#D97706"/>
+          <circle cx="0" cy="-22" r="11" fill="#F59E0B"/>
+          <circle cx="-4" cy="-24" r="1.6" fill="#0F172A"/>
+          <circle cx="4" cy="-24" r="1.6" fill="#0F172A"/>
+          <ellipse cx="0" cy="-19" rx="2.5" ry="1.8" fill="#1E293B"/>
+          <text x="0" y="-4" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle" font-family="system-ui,sans-serif">小狗</text>
+        </g>
+  <g transform="translate(174,78)">
+          <rect x="-19" y="-38" width="38" height="38" rx="9" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.6"/>
+          <ellipse cx="-5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <ellipse cx="5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <circle cx="0" cy="-21" r="8.5" fill="#FFFFFF" stroke="#9D174D" stroke-width="1.2"/>
+          <circle cx="-3" cy="-22" r="1.4" fill="#0F172A"/>
+          <circle cx="3" cy="-22" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#9D174D" text-anchor="middle" font-family="system-ui,sans-serif">兔子</text>
+        </g>
+  <g transform="translate(216,78)">
+          <rect x="-19" y="-38" width="38" height="38" rx="9" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.6"/>
+          <ellipse cx="-5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <ellipse cx="5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <circle cx="0" cy="-21" r="8.5" fill="#FFFFFF" stroke="#9D174D" stroke-width="1.2"/>
+          <circle cx="-3" cy="-22" r="1.4" fill="#0F172A"/>
+          <circle cx="3" cy="-22" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#9D174D" text-anchor="middle" font-family="system-ui,sans-serif">兔子</text>
+        </g>
+  <g transform="translate(258,78)">
+          <rect x="-19" y="-38" width="38" height="38" rx="9" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.6"/>
+          <ellipse cx="-5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <ellipse cx="5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <circle cx="0" cy="-21" r="8.5" fill="#FFFFFF" stroke="#9D174D" stroke-width="1.2"/>
+          <circle cx="-3" cy="-22" r="1.4" fill="#0F172A"/>
+          <circle cx="3" cy="-22" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#9D174D" text-anchor="middle" font-family="system-ui,sans-serif">兔子</text>
+        </g>
+
+  <!-- Seesaw 2: 1 rabbit = 3 ducks -->
+  <polygon points="455,86 444,108 466,108" fill="#EF4444" stroke="#991B1B" stroke-width="1.4"/>
+  <rect x="335" y="78" width="240" height="8" rx="3" fill="#E6C99E" stroke="#92400E" stroke-width="1.4"/>
+  <g transform="translate(372,78)">
+          <rect x="-19" y="-38" width="38" height="38" rx="9" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.6"/>
+          <ellipse cx="-5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <ellipse cx="5" cy="-31" rx="3" ry="7" fill="#F9A8D4" stroke="#9D174D" stroke-width="1"/>
+          <circle cx="0" cy="-21" r="8.5" fill="#FFFFFF" stroke="#9D174D" stroke-width="1.2"/>
+          <circle cx="-3" cy="-22" r="1.4" fill="#0F172A"/>
+          <circle cx="3" cy="-22" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#9D174D" text-anchor="middle" font-family="system-ui,sans-serif">兔子</text>
+        </g>
+  <g transform="translate(474,78)">
+          <rect x="-18" y="-34" width="36" height="34" rx="8" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1.6"/>
+          <circle cx="0" cy="-21" r="8" fill="#FACC15" stroke="#A16207" stroke-width="1.2"/>
+          <polygon points="7,-22 13,-20 7,-18" fill="#F97316"/>
+          <circle cx="2" cy="-23" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#854D0E" text-anchor="middle" font-family="system-ui,sans-serif">小鸭</text>
+        </g>
+  <g transform="translate(514,78)">
+          <rect x="-18" y="-34" width="36" height="34" rx="8" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1.6"/>
+          <circle cx="0" cy="-21" r="8" fill="#FACC15" stroke="#A16207" stroke-width="1.2"/>
+          <polygon points="7,-22 13,-20 7,-18" fill="#F97316"/>
+          <circle cx="2" cy="-23" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#854D0E" text-anchor="middle" font-family="system-ui,sans-serif">小鸭</text>
+        </g>
+  <g transform="translate(554,78)">
+          <rect x="-18" y="-34" width="36" height="34" rx="8" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1.6"/>
+          <circle cx="0" cy="-21" r="8" fill="#FACC15" stroke="#A16207" stroke-width="1.2"/>
+          <polygon points="7,-22 13,-20 7,-18" fill="#F97316"/>
+          <circle cx="2" cy="-23" r="1.4" fill="#0F172A"/>
+          <text x="0" y="-4" font-size="10.5" font-weight="700" fill="#854D0E" text-anchor="middle" font-family="system-ui,sans-serif">小鸭</text>
+        </g>
+
+  <!-- Seesaw 3: 1 dog = (?) ducks -->
+  <polygon points="305,194 294,216 316,216" fill="#EF4444" stroke="#991B1B" stroke-width="1.4"/>
+  <rect x="185" y="186" width="240" height="8" rx="3" fill="#E6C99E" stroke="#92400E" stroke-width="1.4"/>
+  <g transform="translate(225,186)">
+          <rect x="-24" y="-40" width="48" height="40" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+          <polygon points="-13,-28 -16,-37 -6,-31" fill="#D97706"/>
+          <polygon points="13,-28 16,-37 6,-31" fill="#D97706"/>
+          <circle cx="0" cy="-22" r="11" fill="#F59E0B"/>
+          <circle cx="-4" cy="-24" r="1.6" fill="#0F172A"/>
+          <circle cx="4" cy="-24" r="1.6" fill="#0F172A"/>
+          <ellipse cx="0" cy="-19" rx="2.5" ry="1.8" fill="#1E293B"/>
+          <text x="0" y="-4" font-size="11" font-weight="700" fill="#78350F" text-anchor="middle" font-family="system-ui,sans-serif">小狗</text>
+        </g>
+  <text x="368" y="176" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="system-ui,sans-serif">（　）只小鸭</text>
+</svg>

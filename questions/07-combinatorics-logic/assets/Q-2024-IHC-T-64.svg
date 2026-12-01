@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 206" width="680" height="206">
+  <rect x="0" y="0" width="680" height="206" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="44.0" cy="56.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="88.0,40.0 92.0,50.5 103.2,51.1 94.5,58.1 97.4,68.9 88.0,62.8 78.6,68.9 81.5,58.1 72.8,51.1 84.0,50.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="132.0,40.0 136.0,50.5 147.2,51.1 138.5,58.1 141.4,68.9 132.0,62.8 122.6,68.9 125.5,58.1 116.8,51.1 128.0,50.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="176.0" cy="56.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="220.0" cy="56.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="264.0,40.0 268.0,50.5 279.2,51.1 270.5,58.1 273.4,68.9 264.0,62.8 254.6,68.9 257.5,58.1 248.8,51.1 260.0,50.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="308.0,40.0 312.0,50.5 323.2,51.1 314.5,58.1 317.4,68.9 308.0,62.8 298.6,68.9 301.5,58.1 292.8,51.1 304.0,50.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="352.0" cy="56.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="396.0" cy="56.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="440.0" cy="56.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="484.0,40.0 488.0,50.5 499.2,51.1 490.5,58.1 493.4,68.9 484.0,62.8 474.6,68.9 477.5,58.1 468.8,51.1 480.0,50.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="528.0,40.0 532.0,50.5 543.2,51.1 534.5,58.1 537.4,68.9 528.0,62.8 518.6,68.9 521.5,58.1 512.8,51.1 524.0,50.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="564" y="34" width="90" height="44" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="609" y="57" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="700" fill="#dc2626">？ ？</text>
+  <line x1="28" y1="102" x2="652" y2="102" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="88.0" cy="142.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="128.0,126.0 132.0,136.5 143.2,137.1 134.5,144.1 137.4,154.9 128.0,148.8 118.6,154.9 121.5,144.1 112.8,137.1 124.0,136.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="108" y="184" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+  <polygon points="246.0,126.0 250.0,136.5 261.2,137.1 252.5,144.1 255.4,154.9 246.0,148.8 236.6,154.9 239.5,144.1 230.8,137.1 242.0,136.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="286.0,126.0 290.0,136.5 301.2,137.1 292.5,144.1 295.4,154.9 286.0,148.8 276.6,154.9 279.5,144.1 270.8,137.1 282.0,136.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="266" y="184" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+  <polygon points="404.0,126.0 408.0,136.5 419.2,137.1 410.5,144.1 413.4,154.9 404.0,148.8 394.6,154.9 397.5,144.1 388.8,137.1 400.0,136.5" fill="#f97316" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="444.0" cy="142.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="424" y="184" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+  <circle cx="562.0" cy="142.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="602.0" cy="142.0" r="14.0" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="582" y="184" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">D</text>
+</svg>

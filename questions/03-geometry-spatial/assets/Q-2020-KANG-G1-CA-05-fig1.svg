@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280">
+  <rect x="0.5" y="0.5" width="659" height="279" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <defs>
+    <polygon id="s-diamond" points="0,-19 15,0 0,19 -15,0" fill="#111827"/>
+    <path id="s-heart" d="M0,17 C-14,7 -20,-4 -13,-12 C-8,-18 -2,-15 0,-9 C2,-15 8,-18 13,-12 C20,-4 14,7 0,17 Z" fill="#111827"/>
+    <path id="s-spade" d="M0,-18 C14,-7 20,4 13,11 C8,15 3,13 1,9 L5,18 L-5,18 L-1,9 C-3,13 -8,15 -13,11 C-20,4 -14,-7 0,-18 Z" fill="#111827"/>
+    <g id="s-club" fill="#111827">
+      <circle cx="0" cy="-9" r="7.5"/>
+      <circle cx="-9" cy="4" r="7.5"/>
+      <circle cx="9" cy="4" r="7.5"/>
+      <polygon points="0,3 5,18 -5,18"/>
+    </g>
+    <g id="full-pattern">
+      <rect x="0" y="0" width="192" height="192" fill="#DCEEF2"/>
+      <use href="#s-heart" transform="translate(32, 32)"/>
+      <use href="#s-diamond" transform="translate(96, 32)"/>
+      <use href="#s-spade" transform="translate(160, 32)"/>
+      <use href="#s-club" transform="translate(32, 96)"/>
+      <use href="#s-heart" transform="translate(160, 96)"/>
+      <use href="#s-diamond" transform="translate(32, 160)"/>
+      <use href="#s-spade" transform="translate(96, 160)"/>
+      <use href="#s-club" transform="translate(160, 160)"/>
+      <use href="#s-heart" transform="translate(64, 64)"/>
+      <use href="#s-diamond" transform="translate(128, 64)"/>
+      <use href="#s-club" transform="translate(64, 128)"/>
+      <use href="#s-spade" transform="translate(128, 128)"/>
+      <use href="#s-club" transform="translate(0, 64)"/>
+      <use href="#s-spade" transform="translate(192, 64)"/>
+      <use href="#s-heart" transform="translate(0, 128)"/>
+      <use href="#s-diamond" transform="translate(192, 128)"/>
+      <use href="#s-diamond" transform="translate(64, 0)"/>
+      <use href="#s-club" transform="translate(128, 0)"/>
+      <use href="#s-spade" transform="translate(64, 192)"/>
+      <use href="#s-heart" transform="translate(128, 192)"/>
+    </g>
+    <clipPath id="clip-board"><rect x="0" y="0" width="192" height="192"/></clipPath>
+    <clipPath id="clip-tile"><rect x="0" y="0" width="64" height="64"/></clipPath>
+  </defs>
+  <g transform="translate(432, 46)">
+    <text x="96" y="-14" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">拼图大图</text>
+    <g clip-path="url(#clip-board)"><use href="#full-pattern"/></g>
+    <rect x="64" y="64" width="64" height="64" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+    <text x="96" y="109" font-family="sans-serif" font-size="38" font-weight="bold" fill="#1E293B" text-anchor="middle">?</text>
+    <rect x="0" y="0" width="192" height="192" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+    <path d="M64,0v192 M128,0v192 M0,64h192 M0,128h192" stroke="#1E293B" stroke-width="1.6"/>
+  </g>
+  <text x="206" y="30" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">候选拼图块</text>
+  <g transform="translate(56, 52)">
+    <text x="-32" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(A)</text>
+    <g clip-path="url(#clip-tile)">
+      <rect x="0" y="0" width="64" height="64" fill="#DCEEF2"/>
+      <use href="#s-diamond" transform="translate(0, 0)"/>
+      <use href="#s-heart" transform="translate(64, 0)"/>
+      <use href="#s-club" transform="translate(0, 64)"/>
+      <use href="#s-spade" transform="translate(64, 64)"/>
+    </g>
+    <rect x="0" y="0" width="64" height="64" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(184, 52)">
+    <text x="-32" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(B)</text>
+    <g clip-path="url(#clip-tile)">
+      <rect x="0" y="0" width="64" height="64" fill="#DCEEF2"/>
+      <use href="#s-heart" transform="translate(0, 0)"/>
+      <use href="#s-diamond" transform="translate(64, 0)"/>
+      <use href="#s-spade" transform="translate(0, 64)"/>
+      <use href="#s-club" transform="translate(64, 64)"/>
+    </g>
+    <rect x="0" y="0" width="64" height="64" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(312, 52)">
+    <text x="-32" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(C)</text>
+    <g clip-path="url(#clip-tile)">
+      <rect x="0" y="0" width="64" height="64" fill="#DCEEF2"/>
+      <use href="#s-heart" transform="translate(0, 0)"/>
+      <use href="#s-diamond" transform="translate(64, 0)"/>
+      <use href="#s-club" transform="translate(0, 64)"/>
+      <use href="#s-spade" transform="translate(64, 64)"/>
+    </g>
+    <rect x="0" y="0" width="64" height="64" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(120, 156)">
+    <text x="-32" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(D)</text>
+    <g clip-path="url(#clip-tile)">
+      <rect x="0" y="0" width="64" height="64" fill="#DCEEF2"/>
+      <use href="#s-club" transform="translate(0, 0)"/>
+      <use href="#s-diamond" transform="translate(64, 0)"/>
+      <use href="#s-heart" transform="translate(0, 64)"/>
+      <use href="#s-spade" transform="translate(64, 64)"/>
+    </g>
+    <rect x="0" y="0" width="64" height="64" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(248, 156)">
+    <text x="-32" y="38" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(E)</text>
+    <g clip-path="url(#clip-tile)">
+      <rect x="0" y="0" width="64" height="64" fill="#DCEEF2"/>
+      <use href="#s-heart" transform="translate(0, 0)"/>
+      <use href="#s-club" transform="translate(64, 0)"/>
+      <use href="#s-diamond" transform="translate(0, 64)"/>
+      <use href="#s-diamond" transform="translate(64, 64)"/>
+    </g>
+    <rect x="0" y="0" width="64" height="64" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+  </g>
+</svg>

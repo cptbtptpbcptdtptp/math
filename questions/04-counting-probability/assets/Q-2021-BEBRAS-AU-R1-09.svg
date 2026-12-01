@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 466" width="620" height="466">
+  <rect x="1" y="1" width="618" height="464" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="310" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">一摞 16 个花纹碗（只能从最上面依次拿取）</text>
+<path d="M 144,388 C 146,430 172,442 210,442 C 248,442 274,430 276,388 Z" fill="#C026D3" stroke="#1E293B" stroke-width="1.4"/>
+<ellipse cx="210" cy="388" rx="66" ry="8" fill="#86198F" stroke="#1E293B" stroke-width="1.2"/>
+<polygon points="176.0,407.5 177.6,411.8 182.2,412.0 178.6,414.8 179.8,419.3 176.0,416.7 172.2,419.3 173.4,414.8 169.8,412.0 174.4,411.8" fill="#FFFFFF"/>
+<polygon points="244.0,407.5 245.6,411.8 250.2,412.0 246.6,414.8 247.8,419.3 244.0,416.7 240.2,419.3 241.4,414.8 237.8,412.0 242.4,411.8" fill="#FFFFFF"/>
+<path d="M 144,366 L 150,390 C 180,396 240,396 270,390 L 276,366 Z" fill="#16A34A" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="366" rx="66" ry="8" fill="#14532D" stroke="#1E293B" stroke-width="1.2"/>
+<circle cx="170" cy="382" r="3.2" fill="#FFFFFF"/>
+<circle cx="210" cy="382" r="3.2" fill="#FFFFFF"/>
+<circle cx="250" cy="382" r="3.2" fill="#FFFFFF"/>
+<path d="M 144,344 L 150,368 C 180,374 240,374 270,368 L 276,344 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="344" rx="66" ry="8" fill="#A16207" stroke="#1E293B" stroke-width="1.2"/>
+<circle cx="200" cy="360" r="6.5" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<circle cx="200" cy="360" r="3" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<path d="M 144,322 L 150,346 C 180,352 240,352 270,346 L 276,322 Z" fill="#F97316" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="322" rx="66" ry="8" fill="#C2410C" stroke="#1E293B" stroke-width="1.2"/>
+<path d="M 144,300 L 150,324 C 180,330 240,330 270,324 L 276,300 Z" fill="#C026D3" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="300" rx="66" ry="8" fill="#86198F" stroke="#1E293B" stroke-width="1.2"/>
+<polygon points="176.0,309.5 177.6,313.8 182.2,314.0 178.6,316.8 179.8,321.3 176.0,318.7 172.2,321.3 173.4,316.8 169.8,314.0 174.4,313.8" fill="#FFFFFF"/>
+<polygon points="244.0,309.5 245.6,313.8 250.2,314.0 246.6,316.8 247.8,321.3 244.0,318.7 240.2,321.3 241.4,316.8 237.8,314.0 242.4,313.8" fill="#FFFFFF"/>
+<path d="M 144,278 L 150,302 C 180,308 240,308 270,302 L 276,278 Z" fill="#3730A3" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="278" rx="66" ry="8" fill="#1E1B4B" stroke="#1E293B" stroke-width="1.2"/>
+<polygon points="250.0,287.0 251.1,291.2 254.9,289.1 252.8,292.9 257.0,294.0 252.8,295.1 254.9,298.9 251.1,296.8 250.0,301.0 248.9,296.8 245.1,298.9 247.2,295.1 243.0,294.0 247.2,292.9 245.1,289.1 248.9,291.2" fill="#FFFFFF"/>
+<path d="M 144,256 L 150,280 C 180,286 240,286 270,280 L 276,256 Z" fill="#16A34A" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="256" rx="66" ry="8" fill="#14532D" stroke="#1E293B" stroke-width="1.2"/>
+<circle cx="170" cy="272" r="3.2" fill="#FFFFFF"/>
+<circle cx="210" cy="272" r="3.2" fill="#FFFFFF"/>
+<circle cx="250" cy="272" r="3.2" fill="#FFFFFF"/>
+<path d="M 144,234 L 150,258 C 180,264 240,264 270,258 L 276,234 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="234" rx="66" ry="8" fill="#A16207" stroke="#1E293B" stroke-width="1.2"/>
+<circle cx="200" cy="250" r="6.5" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<circle cx="200" cy="250" r="3" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<path d="M 144,212 L 150,236 C 180,242 240,242 270,236 L 276,212 Z" fill="#16A34A" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="212" rx="66" ry="8" fill="#14532D" stroke="#1E293B" stroke-width="1.2"/>
+<circle cx="170" cy="228" r="3.2" fill="#FFFFFF"/>
+<circle cx="210" cy="228" r="3.2" fill="#FFFFFF"/>
+<circle cx="250" cy="228" r="3.2" fill="#FFFFFF"/>
+<path d="M 144,190 L 150,214 C 180,220 240,220 270,214 L 276,190 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="190" rx="66" ry="8" fill="#A16207" stroke="#1E293B" stroke-width="1.2"/>
+<circle cx="200" cy="206" r="6.5" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<circle cx="200" cy="206" r="3" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<path d="M 144,168 L 150,192 C 180,198 240,198 270,192 L 276,168 Z" fill="#3730A3" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="168" rx="66" ry="8" fill="#1E1B4B" stroke="#1E293B" stroke-width="1.2"/>
+<polygon points="250.0,177.0 251.1,181.2 254.9,179.1 252.8,182.9 257.0,184.0 252.8,185.1 254.9,188.9 251.1,186.8 250.0,191.0 248.9,186.8 245.1,188.9 247.2,185.1 243.0,184.0 247.2,182.9 245.1,179.1 248.9,181.2" fill="#FFFFFF"/>
+<path d="M 144,146 L 150,170 C 180,176 240,176 270,170 L 276,146 Z" fill="#F97316" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="146" rx="66" ry="8" fill="#C2410C" stroke="#1E293B" stroke-width="1.2"/>
+<path d="M 144,124 L 150,148 C 180,154 240,154 270,148 L 276,124 Z" fill="#C026D3" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="124" rx="66" ry="8" fill="#86198F" stroke="#1E293B" stroke-width="1.2"/>
+<polygon points="176.0,133.5 177.6,137.8 182.2,138.0 178.6,140.8 179.8,145.3 176.0,142.7 172.2,145.3 173.4,140.8 169.8,138.0 174.4,137.8" fill="#FFFFFF"/>
+<polygon points="244.0,133.5 245.6,137.8 250.2,138.0 246.6,140.8 247.8,145.3 244.0,142.7 240.2,145.3 241.4,140.8 237.8,138.0 242.4,137.8" fill="#FFFFFF"/>
+<path d="M 144,102 L 150,126 C 180,132 240,132 270,126 L 276,102 Z" fill="#38BDF8" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="102" rx="66" ry="8" fill="#0284C7" stroke="#1E293B" stroke-width="1.2"/>
+<path d="M 144,80 L 150,104 C 180,110 240,110 270,104 L 276,80 Z" fill="#38BDF8" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="80" rx="66" ry="8" fill="#0284C7" stroke="#1E293B" stroke-width="1.2"/>
+<path d="M 144,58 L 150,82 C 180,88 240,88 270,82 L 276,58 Z" fill="#F97316" stroke="#1E293B" stroke-width="1.3"/>
+<ellipse cx="210" cy="58" rx="66" ry="8" fill="#C2410C" stroke="#1E293B" stroke-width="1.2"/>
+<text x="64" y="64" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#DC2626">最上面 →</text>
+<text x="64" y="414" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">最下面 →</text>
+<rect x="330" y="54" width="256" height="330" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="458" y="80" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">6 种不同的碗花纹图例</text>
+<rect x="352" y="98" width="64" height="24" rx="5" fill="#F97316" stroke="#1E293B" stroke-width="1.3"/>
+<text x="432" y="115" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">纯橘色碗</text>
+<rect x="352" y="142" width="64" height="24" rx="5" fill="#38BDF8" stroke="#1E293B" stroke-width="1.3"/>
+<text x="432" y="159" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">纯天蓝色碗</text>
+<rect x="352" y="186" width="64" height="24" rx="5" fill="#C026D3" stroke="#1E293B" stroke-width="1.3"/>
+<polygon points="384.0,192.0 385.5,196.0 389.7,196.1 386.4,198.8 387.5,202.9 384.0,200.5 380.5,202.9 381.6,198.8 378.3,196.1 382.5,196.0" fill="#FFFFFF"/>
+<text x="432" y="203" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">紫红白星碗</text>
+<rect x="352" y="230" width="64" height="24" rx="5" fill="#3730A3" stroke="#1E293B" stroke-width="1.3"/>
+<polygon points="384.0,235.5 385.1,239.4 388.6,237.4 386.6,240.9 390.5,242.0 386.6,243.1 388.6,246.6 385.1,244.6 384.0,248.5 382.9,244.6 379.4,246.6 381.4,243.1 377.5,242.0 381.4,240.9 379.4,237.4 382.9,239.4" fill="#FFFFFF"/>
+<text x="432" y="247" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">深蓝白星芒碗</text>
+<rect x="352" y="274" width="64" height="24" rx="5" fill="#FACC15" stroke="#1E293B" stroke-width="1.3"/>
+<circle cx="384" cy="286" r="6" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<circle cx="384" cy="286" r="2.6" fill="none" stroke="#92400E" stroke-width="1.3"/>
+<text x="432" y="291" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">黄底螺旋碗</text>
+<rect x="352" y="318" width="64" height="24" rx="5" fill="#16A34A" stroke="#1E293B" stroke-width="1.3"/>
+<circle cx="368" cy="330" r="3" fill="#FFFFFF"/>
+<circle cx="384" cy="330" r="3" fill="#FFFFFF"/>
+<circle cx="400" cy="330" r="3" fill="#FFFFFF"/>
+<text x="432" y="335" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B">绿底白点碗</text>
+</svg>

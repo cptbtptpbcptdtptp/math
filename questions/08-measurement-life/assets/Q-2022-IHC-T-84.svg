@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 338" width="476" height="338">
+  <rect x="1" y="1" width="474" height="336" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="28" y="22" width="420" height="294" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+  <line x1="70" y1="22" x2="70" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="112" y1="22" x2="112" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="154" y1="22" x2="154" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="196" y1="22" x2="196" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="238" y1="22" x2="238" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="280" y1="22" x2="280" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="322" y1="22" x2="322" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="364" y1="22" x2="364" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="406" y1="22" x2="406" y2="316" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="28" y1="64" x2="448" y2="64" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="28" y1="106" x2="448" y2="106" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="28" y1="148" x2="448" y2="148" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="28" y1="190" x2="448" y2="190" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="28" y1="232" x2="448" y2="232" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="28" y1="274" x2="448" y2="274" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="70.0" y="37.0" width="173.2" height="12" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="70.0" y1="43.0" x2="243.2" y2="43.0" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="243.2,37.0 263.2,43.0 243.2,49.0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <polygon points="256.2,41.0 263.2,43.0 256.2,45.0" fill="#1e293b"/>
+  <text x="49.0" y="50.56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5号</text>
+  <rect x="300.0" y="79.0" width="148.0" height="12" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="300.0" y1="85.0" x2="448.0" y2="85.0" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="300.0,79.0 280.0,85.0 300.0,91.0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <polygon points="287.0,83.0 280.0,85.0 287.0,87.0" fill="#1e293b"/>
+  <text x="385.0" y="50.56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3号</text>
+  <rect x="85.0" y="190.0" width="12" height="106.0" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="91.0" y1="190.0" x2="91.0" y2="296.0" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="85.0,296.0 91.0,316.0 97.0,296.0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <polygon points="89.0,309.0 91.0,316.0 93.0,309.0" fill="#1e293b"/>
+  <text x="91.0" y="176.56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1号</text>
+  <rect x="169.0" y="84.0" width="12" height="190.0" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="175.0" y1="84.0" x2="175.0" y2="274.0" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="169.0,84.0 175.0,64.0 181.0,84.0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <polygon points="173.0,71.0 175.0,64.0 177.0,71.0" fill="#1e293b"/>
+  <text x="175.0" y="302.56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2号</text>
+  <rect x="253.0" y="84.0" width="12" height="232.0" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="259.0" y1="84.0" x2="259.0" y2="316.0" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="253.0,84.0 259.0,64.0 265.0,84.0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <polygon points="257.0,71.0 259.0,64.0 261.0,71.0" fill="#1e293b"/>
+  <text x="217.0" y="218.56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4号</text>
+  <rect x="337.0" y="169.0" width="12" height="85.0" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3"/>
+  <line x1="343.0" y1="169.0" x2="343.0" y2="254.0" stroke="#93c5fd" stroke-width="2"/>
+  <polygon points="337.0,254.0 343.0,274.0 349.0,254.0" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/>
+  <polygon points="341.0,267.0 343.0,274.0 345.0,267.0" fill="#1e293b"/>
+  <text x="343.0" y="302.56" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6号</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 148" width="540" height="148">
+  <rect x="1" y="1" width="538" height="146" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="64" y="38">第1幅</text>
+    <text x="192" y="38">第2幅</text>
+    <text x="356" y="38">第3幅</text>
+  </g>
+  <line x1="61.8" y1="76.9" x2="40.2" y2="114.1" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="61.8" cy="76.9" rx="5.5" ry="3.4" transform="rotate(120.0,61.8,76.9)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="42.5" y1="118.0" x2="85.5" y2="118.0" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="42.5" cy="118.0" rx="5.5" ry="3.4" transform="rotate(0.0,42.5,118.0)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="87.8" y1="114.1" x2="66.2" y2="76.9" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="87.8" cy="114.1" rx="5.5" ry="3.4" transform="rotate(-120.0,87.8,114.1)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="175.8" y1="76.9" x2="154.2" y2="114.1" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="175.8" cy="76.9" rx="5.5" ry="3.4" transform="rotate(120.0,175.8,76.9)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="156.5" y1="118.0" x2="199.5" y2="118.0" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="156.5" cy="118.0" rx="5.5" ry="3.4" transform="rotate(0.0,156.5,118.0)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="201.8" y1="114.1" x2="180.2" y2="76.9" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="201.8" cy="114.1" rx="5.5" ry="3.4" transform="rotate(-120.0,201.8,114.1)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="182.5" y1="73.0" x2="225.5" y2="73.0" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="182.5" cy="73.0" rx="5.5" ry="3.4" transform="rotate(0.0,182.5,73.0)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="227.8" y1="76.9" x2="206.2" y2="114.1" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="227.8" cy="76.9" rx="5.5" ry="3.4" transform="rotate(120.0,227.8,76.9)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="327.8" y1="76.9" x2="306.2" y2="114.1" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="327.8" cy="76.9" rx="5.5" ry="3.4" transform="rotate(120.0,327.8,76.9)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="308.5" y1="118.0" x2="351.5" y2="118.0" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="308.5" cy="118.0" rx="5.5" ry="3.4" transform="rotate(0.0,308.5,118.0)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="353.8" y1="114.1" x2="332.2" y2="76.9" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="353.8" cy="114.1" rx="5.5" ry="3.4" transform="rotate(-120.0,353.8,114.1)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="334.5" y1="73.0" x2="377.5" y2="73.0" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="334.5" cy="73.0" rx="5.5" ry="3.4" transform="rotate(0.0,334.5,73.0)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="379.8" y1="76.9" x2="358.2" y2="114.1" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="379.8" cy="76.9" rx="5.5" ry="3.4" transform="rotate(120.0,379.8,76.9)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="360.5" y1="118.0" x2="403.5" y2="118.0" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="360.5" cy="118.0" rx="5.5" ry="3.4" transform="rotate(0.0,360.5,118.0)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <line x1="405.8" y1="114.1" x2="384.2" y2="76.9" stroke="#F59E0B" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="405.8" cy="114.1" rx="5.5" ry="3.4" transform="rotate(-120.0,405.8,114.1)" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+  <text x="480" y="96" font-family="PingFang SC, sans-serif" font-size="24" font-weight="700" fill="#475569" text-anchor="middle">……</text>
+</svg>

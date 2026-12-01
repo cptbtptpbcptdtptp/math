@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" width="300" height="250">
+  <rect x="1" y="1" width="298" height="248" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <polygon points="184.0,125.0 167.0,154.4 133.0,154.4 116.0,125.0 133.0,95.6 167.0,95.6" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="235.0,154.4 218.0,183.9 184.0,183.9 167.0,154.4 184.0,125.0 218.0,125.0" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="184.0,183.9 167.0,213.3 133.0,213.3 116.0,183.9 133.0,154.4 167.0,154.4" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="133.0,154.4 116.0,183.9 82.0,183.9 65.0,154.4 82.0,125.0 116.0,125.0" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="133.0,95.6 116.0,125.0 82.0,125.0 65.0,95.6 82.0,66.1 116.0,66.1" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="184.0,66.1 167.0,95.6 133.0,95.6 116.0,66.1 133.0,36.7 167.0,36.7" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="235.0,95.6 218.0,125.0 184.0,125.0 167.0,95.6 184.0,66.1 218.0,66.1" fill="#fde68a" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+</svg>

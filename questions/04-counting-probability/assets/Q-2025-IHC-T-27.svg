@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 268" width="328" height="268">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="324" height="264" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="56" y="26" width="216" height="216" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.6"/>
+  <line x1="164" y1="26" x2="164" y2="242" stroke="#0F172A" stroke-width="2.4"/>
+  <line x1="56" y1="134" x2="272" y2="134" stroke="#0F172A" stroke-width="2.4"/>
+  <line x1="218" y1="26" x2="218" y2="134" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="164" y1="80" x2="272" y2="80" stroke="#0F172A" stroke-width="2.2"/>
+</svg>

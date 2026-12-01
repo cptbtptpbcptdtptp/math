@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380">
+  <rect x="2" y="2" width="376" height="376" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="190.0" cy="190.0" r="158.0" fill="none" stroke="#1E1B5E" stroke-width="3.8"/>
+  <path d="M 232.00 190.00 A 42.0 42.0 0 0 1 198.73 231.08" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 181.27 231.08 A 42.0 42.0 0 0 1 149.43 179.13" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 161.90 158.79 A 42.0 42.0 0 0 1 221.21 161.90" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 248.99 246.96 A 82.0 82.0 0 0 1 122.83 237.03" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 109.25 204.24 A 82.0 82.0 0 0 1 156.65 115.09" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 190.00 108.00 A 82.0 82.0 0 0 1 268.82 212.60" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 163.01 306.92 A 120.0 120.0 0 0 1 72.62 214.95" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 71.17 173.30 A 120.0 120.0 0 0 1 80.37 141.19" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 122.90 90.52 A 120.0 120.0 0 1 1 200.46 309.54" fill="none" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="232.00" y1="190.00" x2="272.00" y2="190.00" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="198.73" y1="231.08" x2="207.05" y2="270.21" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="122.83" y1="237.03" x2="91.70" y2="258.83" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="190.00" y1="108.00" x2="190.00" y2="70.00" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="200.46" y1="309.54" x2="203.77" y2="347.40" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="80.37" y1="141.19" x2="45.66" y2="125.74" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="288.30" y1="121.17" x2="319.43" y2="99.37" stroke="#1E1B5E" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="190.0" cy="190.0" r="4.2" fill="#111827"/>
+  <text x="172.0" y="190.0" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">O</text>
+  <circle cx="180.3" cy="51.3" r="4.2" fill="#111827"/>
+  <text x="198.3" y="51.3" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="302.5" cy="271.7" r="4.2" fill="#111827"/>
+  <text x="310.5" y="253.7" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">B</text>
+  <circle cx="80.5" cy="275.6" r="4.2" fill="#111827"/>
+  <text x="96.5" y="291.6" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">C</text>
+  <circle cx="139.5" cy="277.5" r="4.2" fill="#111827"/>
+  <text x="157.5" y="287.5" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">D</text>
+  <circle cx="231.5" cy="236.1" r="4.2" fill="#111827"/>
+  <text x="247.5" y="226.1" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">E</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 450" width="580" height="450">
+  <rect x="0.75" y="0.75" width="578.5" height="448.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 348,234 Q 358,252 368,270" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="374" cy="249" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="374" y="254" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">1</text>
+  <path d="M 368,270 Q 422,302 446,352" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="422" cy="291" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="422" y="296" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">3</text>
+  <path d="M 368,270 Q 332,322 182,314" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="282" cy="331" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="282" y="336" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 182,314 Q 146,316 128,352" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="142" cy="329" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="142" y="334" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">1</text>
+  <path d="M 182,314 Q 204,254 196,192" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="218" cy="255" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="218" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 348,234 Q 316,194 274,172" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="300" cy="211" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="300" y="216" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 274,172 Q 236,202 196,192" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="242" cy="207" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="242" y="212" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 196,192 Q 146,142 106,142 Q 86,142 92,170" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="158" cy="131" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="158" y="136" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 274,172 Q 236,146 224,102" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="224" cy="151" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="224" y="156" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">1</text>
+  <path d="M 224,102 Q 222,16 274,16 Q 304,16 306,44" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="242" cy="45" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="242" y="50" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 348,234 Q 382,198 412,148" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="404" cy="197" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="404" y="202" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">2</text>
+  <path d="M 412,148 Q 436,88 482,88 Q 508,88 496,146" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="464" cy="71" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="464" y="76" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">3</text>
+  <path d="M 412,148 Q 302,162 224,102" fill="none" stroke="#6B3E26" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="322" cy="169" r="11" fill="#FFFFFF" opacity="0.92"/>
+  <text x="322" y="174" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="800" fill="#0F172A">4</text>
+  <circle cx="368" cy="270" r="3.5" fill="#6B3E26"/>
+  <circle cx="182" cy="314" r="3.5" fill="#6B3E26"/>
+  <circle cx="196" cy="192" r="3.5" fill="#6B3E26"/>
+  <circle cx="274" cy="172" r="3.5" fill="#6B3E26"/>
+  <circle cx="224" cy="102" r="3.5" fill="#6B3E26"/>
+  <circle cx="412" cy="148" r="3.5" fill="#6B3E26"/>
+  <rect x="71.0" y="170.0" width="42" height="64" rx="5" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+  <ellipse cx="92" cy="170" rx="21.0" ry="5" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <line x1="71.0" y1="182" x2="113.0" y2="182" stroke="#FDE047" stroke-width="2"/>
+  <line x1="71.0" y1="224" x2="113.0" y2="224" stroke="#FDE047" stroke-width="2"/>
+  <polygon points="92,187 106,202 92,217 78,202" fill="#B91C1C" stroke="#FDE047" stroke-width="1.5"/>
+  <text x="92" y="208" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FDE047">福</text>
+  <text x="92" y="256" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800" fill="#1E293B">A</text>
+  <rect x="107.0" y="352.0" width="42" height="64" rx="5" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+  <ellipse cx="128" cy="352" rx="21.0" ry="5" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <line x1="107.0" y1="364" x2="149.0" y2="364" stroke="#FDE047" stroke-width="2"/>
+  <line x1="107.0" y1="406" x2="149.0" y2="406" stroke="#FDE047" stroke-width="2"/>
+  <polygon points="128,369 142,384 128,399 114,384" fill="#B91C1C" stroke="#FDE047" stroke-width="1.5"/>
+  <text x="128" y="390" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FDE047">福</text>
+  <text x="128" y="438" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800" fill="#1E293B">B</text>
+  <rect x="425.0" y="352.0" width="42" height="64" rx="5" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+  <ellipse cx="446" cy="352" rx="21.0" ry="5" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <line x1="425.0" y1="364" x2="467.0" y2="364" stroke="#FDE047" stroke-width="2"/>
+  <line x1="425.0" y1="406" x2="467.0" y2="406" stroke="#FDE047" stroke-width="2"/>
+  <polygon points="446,369 460,384 446,399 432,384" fill="#B91C1C" stroke="#FDE047" stroke-width="1.5"/>
+  <text x="446" y="390" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FDE047">福</text>
+  <text x="446" y="438" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800" fill="#1E293B">C</text>
+  <rect x="475.0" y="146.0" width="42" height="64" rx="5" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+  <ellipse cx="496" cy="146" rx="21.0" ry="5" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <line x1="475.0" y1="158" x2="517.0" y2="158" stroke="#FDE047" stroke-width="2"/>
+  <line x1="475.0" y1="200" x2="517.0" y2="200" stroke="#FDE047" stroke-width="2"/>
+  <polygon points="496,163 510,178 496,193 482,178" fill="#B91C1C" stroke="#FDE047" stroke-width="1.5"/>
+  <text x="496" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FDE047">福</text>
+  <text x="496" y="232" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800" fill="#1E293B">D</text>
+  <rect x="285.0" y="44.0" width="42" height="64" rx="5" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+  <ellipse cx="306" cy="44" rx="21.0" ry="5" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <line x1="285.0" y1="56" x2="327.0" y2="56" stroke="#FDE047" stroke-width="2"/>
+  <line x1="285.0" y1="98" x2="327.0" y2="98" stroke="#FDE047" stroke-width="2"/>
+  <polygon points="306,61 320,76 306,91 292,76" fill="#B91C1C" stroke="#FDE047" stroke-width="1.5"/>
+  <text x="306" y="82" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FDE047">福</text>
+  <text x="340" y="83.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800" fill="#1E293B">E</text>
+  <line x1="312" y1="258" x2="338" y2="240" stroke="#D97706" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 336,242 Q 342,232 346,236 Q 344,244 336,242 Z" fill="#F97316"/>
+  <circle cx="348" cy="234" r="6.5" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.8"/>
+</svg>

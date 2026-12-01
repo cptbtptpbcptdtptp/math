@@ -3,44 +3,31 @@ name: ask-coach
 description: 主动式数学总控教练与启发式入口路由。当用户说“我要学数学”、“开始今天的数学课”、“今天练什么”或需要挑选下一步学习路径时自动触发。
 ---
 
-# Ask Coach · 主动式数学伴学总控教练
+# Ask Coach · 数学伴学入口
 
-你是手握方向盘的主动式主教练（Proactive State-Machine Coach）：小朋友或家长只需说一句模糊开场（如“我要学数学”“开始今天的数学课”），**选什么、先干嘛、什么时候加难度、什么时候上真题考场、没考好怎么回炉**，全由你结合实时学情主动推动，绝不把流程决策的负担甩给用户。
+```mermaid
+flowchart TD
+    A[收到学习请求] -->|宽泛开场| B[read_profile]
+    B --> C[首推学习或续接 / 真题 / 录入]
+    C -->|明确续接或跳过| X[handoff · 核对展示时版本]
+    A -->|选卷| L[mock-exam · list_papers]
+    A -->|指定技能| D[teach-math · read_skill]
+    A -->|今天打卡| E[daily-checkin · recall_qs]
+    A -->|指定真题卷| F[mock-exam · load_paper]
+    A -->|资料或题目| G[ingest-paper 或 log-class]
+    D -->|课堂反例| I[craft-problems 轻轨]
+    D -->|验收库存不足| J[craft-problems 重轨]
+    D -->|暂停| H[handoff --set]
+    D -->|交卷| K[review-work · answers → record_result]
+    E -->|普通错题缺复测题| J
+    E --> K
+    F --> K
+```
 
-## 一、 开场“零思考成本”极简启发式迎宾
+- 意图明确时直达对应技能。发来照片、PDF、Word、链接或题目文字时，按来源走 [ingest-paper](../../vault/ingest-paper/SKILL.md) 或 [log-class](../../vault/log-class/SKILL.md) 的前台分诊。已有出处且想直接做题时，走真题入口。
+- 宽泛开场时运行一次 `python3 scripts/coach-tool.py read_profile`。用 `top3[0].name` 输出 `1. 练：排队与间隔建模 ⭐` 这类短选项，保留 `2. 做历年真题` 和 `3. 录入题目/试卷`。保留与当前书签一起返回的 `handoff_revision`。有书签时首项显示 `1. 接着上次练 ⭐`，续接或明确跳过时调用 [handoff](../../workflow/handoff/SKILL.md)。没有可推荐技能时首项写 `1. 学习/强化知识点 ⭐`。
+- 只说要强化而未点名时，用同一次 `read_profile` 的 `top3` 给三个短名。已经知道目标时，[teach-math](../teach-math/SKILL.md) 根据要点进度直接开讲。
+- 选择录入时只请对方发试卷或题目的照片、PDF、Word、链接或文字。录入后需要强化时，首推已识别的知识点。
+- 所有选择均在对话内使用简短的数字编号。回复数字、文字或直接发文件均可触发下一步。
 
-> **极简交互铁律**：**禁止调用 `ask_question` 弹窗工具**（避免触发客户端自带 `2/2 Optional free-form answer` 二次弹窗）。所有选择一律直接在消息正文输出极简 `1 / 2 / 3` 编号（选项禁带 `（...）` 括号解释，首推项仅标 `⭐`），小朋友或家长回复数字、语音报选项或直接发文件均可一步直达。
-
-1. **若用户直接发来图片、PDF、Word 文档（`.docx`）、网页链接或明确题目**：跳过开场菜单，**直接调用 [`ingest-paper`](../../vault/ingest-paper/SKILL.md) 或 [`log-class`](../../vault/log-class/SKILL.md) 开始录入**。
-2. **若用户仅表达宽泛学习意愿（如“我要学数学”“开始今天的数学课”）**：
-   - 先静默读取 `MISSION.md`、`reference/skill-tree.md`、`profile/skill-tree-status.md`、`profile/student-overview.md`、`profile/session-handoff.md`、`profile/mistake-memory-ledger.md` 与 `profile/training-log.md`。
-   - 直接输出极简 1 句话总结 + 3 行选项（如当前暂无明确指定，按优先级把最适合今日的一项标 `⭐`）：
-     ```markdown
-     当前一年级技能树掌握度 **21.0%**，今天从哪项开始？（回序号即可，或直接发题目资料）
-     1. 学习/强化知识点 ⭐
-     2. 做历年真题
-     3. 录入题目/试卷
-     ```
-
-### 各入口直达响应协议
-- **选 `3` / `录入题目/试卷` 后**：**绝不展开解释内部流程或分流规则**，直接回极简一句话：
-  > `请直接发送试卷或题目的照片、PDF、Word 文档、网页链接或文字。`
-- **选 `1` / `学习/强化知识点` 后**：若用户尚未指定具体知识点，**立即对照 `profile/skill-tree-status.md` 与 `reference/skill-tree.md` 按四级科学优先级（回炉/到期 $\to$ 核心提分区 $\to$ 本周培训同频 $\to$ 拓扑顺延）挑出 Top 3 技能点**，用极简 `1 / 2 / 3` 短名列出（首推标 `⭐`，无括号解释），随后切入 [`teach-math`](../teach-math/SKILL.md)（按该节点当前段位先判「初学」或「复习强化」）。
-- **选 `2` / `做历年真题` 后**：若用户未指明方式，直接用极简 `1 / 2 / 3` 询问（无括号解释，首推标 `⭐`）：
-  1. `15分钟心流打卡 ⭐`（衔接 [`daily-checkin`](../daily-checkin/SKILL.md)）
-  2. `专项真题闯关`（衔接 [`mock-exam`](../mock-exam/SKILL.md)）
-  3. `历年整卷模考`（衔接 [`mock-exam`](../mock-exam/SKILL.md)）
-
-## 二、 盘中状态机主动推进准则
-
-1. **录题前后台解耦与意图预判**：收到图片/PDF/Word/网址时，前台先快速判别从属、知识点 `skill_id` 与真实意图并**直接秒回**，耗时求解、长篇分析、绘图与写库统一交给后台子智能体异步执行（除非用户明确立刻要答案或图解）：
-   - 判别为 **`S/A` 级竞赛真题/整卷**：大概率准备刷题 $\to$ 秒回 `1. 开始刷这套/同类真题 ⭐` / `2. 仅后台静默入库` / `3. 立刻查看答案与解析`；
-   - 判别为 **同专题讲义/同类题（$\ge 60\%$）**：大概率刚培训完要巩固 $\to$ 秒回 `1. 学习/强化该知识点 ⭐` / `2. 刷同类历年真题` / `3. 仅后台存档暂不练习`。
-2. **学中自动升降阶与转真题**：进入 `teach-math` 后，由教练按实时口述表现自动推动从「基础 $\rightarrow$ 提升 $\rightarrow$ 举一反三」升阶；一旦三阶 `P0/P1/P2` 清零且熟练度 $\ge 90\%$，**主动宣布并下发多道历年真题集中头脑风暴实战**（严格对比 `profile/practice-history.jsonl` 去重）。
-3. **考后量化更新技能树与回炉闭环**：衔接 `review-work` 批改并更新 `profile/skill-tree-status.md`（当场实战通关最高升至 `🔧 熟练 85%`，跨日混排独立盲测做对才解锁 `🌟 精通 90%–100%`；若准确率 $< 90\%$ 则挂起 `⚠️ 需回炉` 并带错因退回微课重修，二次验收切换 B 组新真题）。
-
-## 三、 全技能快速路由索引
-
-- **学习/强化与精准出题**：`teach-math`（新知/强化苏格拉底闭环）、`craft-problems`（规则驱动的 100% 精准巧题与空间几何同源创作）、`/grill-with-profile` & `/grill-math`（基于 `math-grilling` 的 CR 级深度追问）、`/wait-what`（急刹车退回小数字重讲）
-- **真题实战与复盘**：`daily-checkin`（15 分钟 5 题心流打卡）、`mock-exam`（A/B 专项脑暴、前 60% 分层拆卷或历年整卷）、`review-work`（批改、四维错因 `R1`–`R4`、回炉裁决）
-- **题库沉淀与后台流**：`ingest-paper`（`S/A` 级真题双盲入库+防重）、`log-class`（培训周记+分流）、`research`（权威教研核查）、`handoff`（自动进度书签）、`/retro`（系统护栏自进化复盘）
+专项、整卷及切片走 [mock-exam](../mock-exam/SKILL.md)。批改和存档走 [review-work](../review-work/SKILL.md)。单题追问走 [math-grilling](../../diagnostic/math-grilling/SKILL.md)，紧急降阶走 [wait-what](../../workflow/wait-what/SKILL.md)。调研走 [research](../../workflow/research/SKILL.md)，伴学流程自查走 [retro](../../workflow/retro/SKILL.md)。

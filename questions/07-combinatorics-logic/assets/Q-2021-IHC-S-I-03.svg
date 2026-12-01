@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 456" width="600" height="456" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif">
+  <rect x="1" y="1" width="598" height="454" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="300.0" cy="56.0" r="27" fill="#FFFFFF" stroke="#FACC15" stroke-width="2.6"/>
+  <path d="M 380.33,65.39 A 27.00,27.00 0 1,1 380.33,118.07 A 27.00,27.00 0 0,0 380.33,65.39 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M 410.39,153.62 A 27.00,27.00 0 1,1 410.39,202.38 A 27.00,27.00 0 0,0 410.39,153.62 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="386.3" y="280.3" text-anchor="middle" font-size="46" font-weight="700" fill="#0F172A">?</text>
+  <circle cx="300.0" cy="300.0" r="27" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2"/>
+  <path d="M 230.47,285.45 A 27.00,27.00 0 1,1 230.47,243.08 A 27.00,27.00 0 0,0 230.47,285.45 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M 189.61,202.38 A 27.00,27.00 0 1,1 189.61,153.62 A 27.00,27.00 0 0,0 189.61,202.38 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M 219.67,118.07 A 27.00,27.00 0 1,1 219.67,65.39 A 27.00,27.00 0 0,0 219.67,118.07 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="36" y1="342" x2="564" y2="342" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <circle cx="85" cy="390" r="25" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2"/>
+  <path d="M 207.50,409.62 A 25.00,25.00 0 1,1 207.50,370.38 A 25.00,25.00 0 0,0 207.50,409.62 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M 284.50,370.38 A 25.00,25.00 0 1,1 284.50,409.62 A 25.00,25.00 0 0,0 284.50,370.38 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M 392.50,370.38 A 25.00,25.00 0 1,1 392.50,409.62 A 25.00,25.00 0 0,0 392.50,370.38 Z" fill="#FFFFFF" stroke="#FACC15" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 530.50,409.62 A 25.00,25.00 0 1,1 530.50,370.38 A 25.00,25.00 0 0,0 530.50,409.62 Z" fill="#FFFFFF" stroke="#FACC15" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="85" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">A.</text>
+  <text x="192" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">B.</text>
+  <text x="300" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">C.</text>
+  <text x="408" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">D.</text>
+  <text x="515" y="436" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">E.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180" width="700" height="180">
+  <defs>
+    <radialGradient id="coinGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="696" height="176" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="82" cy="82" r="50" fill="url(#coinGold)" stroke="#92400E" stroke-width="3"/>
+  <circle cx="82" cy="82" r="42" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <g transform="translate(82.0,56.0) rotate(0.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(97.3,61.0) rotate(36.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(106.7,74.0) rotate(72.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(106.7,90.0) rotate(108.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(97.3,103.0) rotate(144.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(82.0,108.0) rotate(180.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(66.7,103.0) rotate(216.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(57.3,90.0) rotate(252.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(57.3,74.0) rotate(288.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(66.7,61.0) rotate(324.0) scale(0.72)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="82" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">10元</text>
+  <circle cx="216" cy="82" r="50" fill="url(#coinGold)" stroke="#92400E" stroke-width="3"/>
+  <circle cx="216" cy="82" r="42" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <g transform="translate(216.0,56.0) rotate(0.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(234.4,63.6) rotate(45.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(242.0,82.0) rotate(90.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(234.4,100.4) rotate(135.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(216.0,108.0) rotate(180.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(197.6,100.4) rotate(225.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(190.0,82.0) rotate(270.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(197.6,63.6) rotate(315.0) scale(0.78)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="216" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">8元</text>
+  <circle cx="350" cy="82" r="50" fill="url(#coinGold)" stroke="#92400E" stroke-width="3"/>
+  <circle cx="350" cy="82" r="42" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <g transform="translate(350.0,60.0) rotate(0.0) scale(0.92)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(372.0,82.0) rotate(90.0) scale(0.92)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(350.0,104.0) rotate(180.0) scale(0.92)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(328.0,82.0) rotate(270.0) scale(0.92)"><path d="M -5 -7 Q 0 -10 5 -7 L 0 12 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -8 L -3 -15 M 0 -8 L 3 -15" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="350" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">4元</text>
+  <circle cx="484" cy="82" r="50" fill="url(#coinGold)" stroke="#92400E" stroke-width="3"/>
+  <circle cx="484" cy="82" r="42" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <g transform="translate(469,82) rotate(20)"><path d="M -6 -8 Q 0 -11 6 -8 L 0 14 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -9 L -4 -17 M 0 -9 L 4 -17" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <g transform="translate(499,82) rotate(20)"><path d="M -6 -8 Q 0 -11 6 -8 L 0 14 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.2"/><path d="M 0 -9 L -4 -17 M 0 -9 L 4 -17" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="484" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">2元</text>
+  <circle cx="618" cy="82" r="50" fill="url(#coinGold)" stroke="#92400E" stroke-width="3"/>
+  <circle cx="618" cy="82" r="42" fill="none" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <g transform="translate(618,82)"><path d="M -8 -10 Q 0 -14 8 -10 L 0 18 Z" fill="#EA580C" stroke="#9A3412" stroke-width="1.5"/><path d="M 0 -12 L -5 -22 M 0 -12 L 0 -24 M 0 -12 L 5 -22" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round"/></g>
+  <text x="618" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="20" font-weight="700" fill="#1E293B">1元</text>
+</svg>

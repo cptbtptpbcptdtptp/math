@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 326" width="724" height="326">
+  <rect x="1" y="1" width="722" height="324" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="360" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">海狸美容院：每位美容师都能做全部 3 项服务</text>
+<rect x="26" y="48" width="212" height="160" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.8"/>
+<rect x="26" y="48" width="212" height="36" rx="8" fill="#0284C7"/>
+<text x="95" y="71" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">服务项目</text>
+<text x="195" y="71" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">耗时</text>
+<rect x="27" y="84" width="210" height="40" fill="#ECFDF5"/>
+<line x1="26" y1="84" x2="238" y2="84" stroke="#CBD5E1" stroke-width="1"/>
+<text x="95" y="109" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">毛发蓬松</text>
+<text x="195" y="109" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0369A1">5 分钟</text>
+<rect x="27" y="124" width="210" height="40" fill="#FFFFFF"/>
+<line x1="26" y1="124" x2="238" y2="124" stroke="#CBD5E1" stroke-width="1"/>
+<text x="95" y="149" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">修磨牙齿</text>
+<text x="195" y="149" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0369A1">8 分钟</text>
+<rect x="27" y="164" width="210" height="40" fill="#ECFDF5"/>
+<line x1="26" y1="164" x2="238" y2="164" stroke="#CBD5E1" stroke-width="1"/>
+<text x="95" y="189" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">尾巴抛光</text>
+<text x="195" y="189" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0369A1">15 分钟</text>
+<rect x="26" y="224" width="212" height="82" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+<text x="132" y="252" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#92400E">等候区：小海狸奥比 (Obi)</text>
+<text x="132" y="278" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B45309">想做：尾巴抛光</text>
+<text x="132" y="297" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#78350F">（谁先做完就立刻接待下一位）</text>
+<rect x="264" y="48" width="204" height="120" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<rect x="280" y="62" width="172" height="30" rx="15" fill="#2563EB"/>
+<text x="366" y="82" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">伊琳娜 (Irina)</text>
+<text x="366" y="122" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">正在做：修磨牙齿</text>
+<text x="366" y="148" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">刚刚同时开始工作</text>
+<rect x="494" y="48" width="204" height="120" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.8"/>
+<rect x="510" y="62" width="172" height="30" rx="15" fill="#16A34A"/>
+<text x="596" y="82" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">祖里 (Zuri)</text>
+<text x="596" y="122" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">正在做：毛发蓬松</text>
+<text x="596" y="148" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">刚刚同时开始工作</text>
+<rect x="264" y="186" width="204" height="120" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+<rect x="280" y="200" width="172" height="30" rx="15" fill="#DC2626"/>
+<text x="366" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">阿贾尼 (Ajani)</text>
+<text x="366" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">正在做：尾巴抛光</text>
+<text x="366" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">刚刚同时开始工作</text>
+<rect x="494" y="186" width="204" height="120" rx="12" fill="#FAF5FF" stroke="#9333EA" stroke-width="1.8"/>
+<rect x="510" y="200" width="172" height="30" rx="15" fill="#9333EA"/>
+<text x="596" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">皮娅 (Pia)</text>
+<text x="596" y="260" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">正在做：修磨牙齿</text>
+<text x="596" y="286" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">刚刚同时开始工作</text>
+</svg>

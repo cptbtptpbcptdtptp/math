@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 235" width="340" height="235">
+  <rect x="1" y="1" width="338" height="233" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g font-size="30" font-weight="700" text-anchor="middle" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+    <text x="252" y="56">数</text>
+    <text x="192" y="102">数</text>
+    <text x="252" y="102">学</text>
+    <text x="72" y="148" fill="#2563eb">+</text>
+    <text x="132" y="148">学</text>
+    <text x="192" y="148">数</text>
+    <text x="252" y="148">学</text>
+  </g>
+  <line x1="56" y1="166" x2="284" y2="166" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+  <g font-size="30" font-weight="700" text-anchor="middle" fill="#0f172a" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+    <text x="132" y="208">爱</text>
+    <text x="192" y="208">数</text>
+    <text x="252" y="208">学</text>
+  </g>
+</svg>

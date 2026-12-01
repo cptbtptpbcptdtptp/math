@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 175" width="680" height="175" style="font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;">
+  <rect x="2" y="2" width="676" height="171" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <polygon points="95,53 113,73 104,73 104,121 123,121 123,112 141,130 123,148 123,139 67,139 67,148 49,130 67,112 67,121 86,121 86,73 77,73" fill="#4A7BC7" stroke="#2C5282" stroke-width="2" stroke-linejoin="round"/>
+  <text x="95" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B">7</text>
+  <text x="39" y="137" text-anchor="end" font-size="22" font-weight="700" fill="#1E293B">3</text>
+  <text x="151" y="137" text-anchor="start" font-size="22" font-weight="700" fill="#1E293B">4</text>
+  <polygon points="260,53 278,73 269,73 269,121 288,121 288,112 306,130 288,148 288,139 232,139 232,148 214,130 232,112 232,121 251,121 251,73 242,73" fill="#4A7BC7" stroke="#2C5282" stroke-width="2" stroke-linejoin="round"/>
+  <text x="260" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B">11</text>
+  <text x="204" y="137" text-anchor="end" font-size="22" font-weight="700" fill="#1E293B">4</text>
+  <text x="316" y="137" text-anchor="start" font-size="22" font-weight="700" fill="#1E293B">7</text>
+  <polygon points="425,53 443,73 434,73 434,121 453,121 453,112 471,130 453,148 453,139 397,139 397,148 379,130 397,112 397,121 416,121 416,73 407,73" fill="#4A7BC7" stroke="#2C5282" stroke-width="2" stroke-linejoin="round"/>
+  <text x="425" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B">15</text>
+  <text x="369" y="137" text-anchor="end" font-size="22" font-weight="700" fill="#1E293B">5</text>
+  <text x="481" y="137" text-anchor="start" font-size="22" font-weight="700" fill="#1E293B">10</text>
+  <polygon points="590,53 608,73 599,73 599,121 618,121 618,112 636,130 618,148 618,139 562,139 562,148 544,130 562,112 562,121 581,121 581,73 572,73" fill="#4A7BC7" stroke="#2C5282" stroke-width="2" stroke-linejoin="round"/>
+  <text x="590" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B">19</text>
+  <text x="534" y="137" text-anchor="end" font-size="22" font-weight="700" fill="#1E293B">6</text>
+  <text x="646" y="137" text-anchor="start" font-size="22" font-weight="700" fill="#DC2626">?</text>
+</svg>

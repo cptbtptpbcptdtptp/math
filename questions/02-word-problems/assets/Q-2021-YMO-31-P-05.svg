@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 152" width="460" height="152">
+  <rect x="1" y="1" width="458" height="150" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#1E293B">
+    <text x="24" y="54">第一行：</text>
+    <text x="24" y="114">第二行：</text>
+  </g>
+  <g transform="translate(118,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(166,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(214,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(262,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(310,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(358,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(406,48)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(118,108)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(166,108)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(214,108)">
+    <path d="M 0,-13 C -7,-16 -15,-10 -15,-1 C -15,9 -8,16 -2,15 C -1,15 0,14 0,14 C 0,14 1,15 2,15 C 8,16 15,9 15,-1 C 15,-10 7,-16 0,-13 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="1.6"/>
+    <ellipse cx="-5.5" cy="-4.5" rx="3" ry="5" transform="rotate(-18,-5.5,-4.5)" fill="#FCA5A5" opacity="0.6"/>
+    <path d="M 0,-13 C 0,-17 2,-20 4,-21" fill="none" stroke="#78350F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 1,-16 C 6,-20 11,-18 11,-14 C 7,-12 3,-13 1,-16 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  </g>
+</svg>

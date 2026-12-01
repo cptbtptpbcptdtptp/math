@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="716" height="216" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="13" y="18" width="104" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="58,72 72,72 65,84" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="59" y1="72" x2="71" y2="72" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="65" y="51" text-anchor="middle" font-size="15" font-weight="600" fill="#0F172A">我9岁。</text>
+  <circle cx="41" cy="134" r="10" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+  <circle cx="89" cy="134" r="10" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+  <circle cx="65" cy="134" r="24" fill="#FFEDD5" stroke="#F97316" stroke-width="2.2"/>
+  <circle cx="57" cy="130" r="2.6" fill="#1E293B"/>
+  <circle cx="73" cy="130" r="2.6" fill="#1E293B"/>
+  <ellipse cx="65" cy="138" rx="4" ry="2.8" fill="#1E293B"/>
+  <path d="M 60 144 Q 65 148 70 144" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="65" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">小猴</text>
+  <rect x="130" y="18" width="104" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="175,72 189,72 182,84" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="176" y1="72" x2="188" y2="72" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="182" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">我比猪弟弟</text>
+  <text x="182" y="61" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">大2岁。</text>
+  <polygon points="160,118 170,104 178,114" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/>
+  <polygon points="204,118 194,104 186,114" fill="#FCE7F3" stroke="#EC4899" stroke-width="2"/>
+  <circle cx="182" cy="134" r="24" fill="#FCE7F3" stroke="#EC4899" stroke-width="2.2"/>
+  <circle cx="174" cy="130" r="2.6" fill="#1E293B"/>
+  <circle cx="190" cy="130" r="2.6" fill="#1E293B"/>
+  <ellipse cx="182" cy="140" rx="8" ry="5.5" fill="#FBCFE8" stroke="#EC4899" stroke-width="1.4"/>
+  <circle cx="179" cy="140" r="1.4" fill="#EC4899"/>
+  <circle cx="185" cy="140" r="1.4" fill="#EC4899"/>
+  <text x="182" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">猪哥哥</text>
+  <rect x="247" y="18" width="104" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="292,72 306,72 299,84" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="293" y1="72" x2="305" y2="72" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="299" y="51" text-anchor="middle" font-size="15" font-weight="600" fill="#0F172A">我28岁。</text>
+  <polygon points="277,118 287,104 295,114" fill="#FDF2F8" stroke="#F472B6" stroke-width="2"/>
+  <polygon points="321,118 311,104 303,114" fill="#FDF2F8" stroke="#F472B6" stroke-width="2"/>
+  <circle cx="299" cy="134" r="24" fill="#FDF2F8" stroke="#F472B6" stroke-width="2.2"/>
+  <circle cx="291" cy="130" r="2.6" fill="#1E293B"/>
+  <circle cx="307" cy="130" r="2.6" fill="#1E293B"/>
+  <ellipse cx="299" cy="140" rx="8" ry="5.5" fill="#FBCFE8" stroke="#F472B6" stroke-width="1.4"/>
+  <circle cx="296" cy="140" r="1.4" fill="#F472B6"/>
+  <circle cx="302" cy="140" r="1.4" fill="#F472B6"/>
+  <text x="299" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">猪弟弟</text>
+  <rect x="364" y="18" width="104" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="409,72 423,72 416,84" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="410" y1="72" x2="422" y2="72" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="416" y="51" text-anchor="middle" font-size="15" font-weight="600" fill="#0F172A">我47岁。</text>
+  <ellipse cx="391" cy="136" rx="13" ry="18" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+  <ellipse cx="441" cy="136" rx="13" ry="18" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="416" cy="134" r="24" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2.2"/>
+  <circle cx="408" cy="130" r="2.6" fill="#1E293B"/>
+  <circle cx="424" cy="130" r="2.6" fill="#1E293B"/>
+  <path d="M 416 138 Q 416 153 425 150" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+  <text x="416" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">大象</text>
+  <rect x="481" y="18" width="104" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="526,72 540,72 533,84" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="527" y1="72" x2="539" y2="72" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="533" y="41" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">我比狗姐姐</text>
+  <text x="533" y="61" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">小3岁。</text>
+  <polygon points="513,120 517,100 529,114" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="553,120 549,100 537,114" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="533" cy="134" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.2"/>
+  <circle cx="525" cy="130" r="2.6" fill="#1E293B"/>
+  <circle cx="541" cy="130" r="2.6" fill="#1E293B"/>
+  <ellipse cx="533" cy="138" rx="4" ry="2.8" fill="#1E293B"/>
+  <path d="M 528 144 Q 533 148 538 144" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="533" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">狗妹妹</text>
+  <rect x="598" y="18" width="104" height="54" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <polygon points="643,72 657,72 650,84" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+  <line x1="644" y1="72" x2="656" y2="72" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="650" y="51" text-anchor="middle" font-size="15" font-weight="600" fill="#0F172A">我35岁。</text>
+  <polygon points="630,120 634,100 646,114" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <polygon points="670,120 666,100 654,114" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <circle cx="650" cy="134" r="24" fill="#FEF3C7" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="642" cy="130" r="2.6" fill="#1E293B"/>
+  <circle cx="658" cy="130" r="2.6" fill="#1E293B"/>
+  <ellipse cx="650" cy="138" rx="4" ry="2.8" fill="#1E293B"/>
+  <path d="M 645 144 Q 650 148 655 144" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="650" y="192" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">狗姐姐</text>
+</svg>

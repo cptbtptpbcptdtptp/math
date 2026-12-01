@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 220" width="470" height="220" style="font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;">
+  <rect x="2" y="2" width="466" height="216" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <!-- River background -->
+  <path d="M195,20 C190,65 140,80 135,120 C130,155 100,170 95,200 L185,200 C190,170 220,155 225,120 C230,80 280,65 285,20 Z" fill="#BAE6FD" stroke="#38BDF8" stroke-width="2"/>
+  <!-- Water ripples -->
+  <path d="M210,55 Q225,48 240,55 M168,112 Q183,105 198,112 M135,168 Q150,161 165,168" fill="none" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+  <!-- Bank labels -->
+  <text x="80" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#334155">左岸</text>
+  <text x="190" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#0369A1">小</text>
+  <text x="174" y="138" text-anchor="middle" font-size="18" font-weight="700" fill="#0369A1">河</text>
+  <text x="275" y="175" text-anchor="middle" font-size="20" font-weight="700" fill="#334155">右岸</text>
+  <!-- Cute Frog on Right Bank -->
+  <g transform="translate(362,126)">
+    <!-- Back legs -->
+    <ellipse cx="-26" cy="24" rx="16" ry="10" transform="rotate(-20 -26 24)" fill="#22C55E" stroke="#15803D" stroke-width="2.2"/>
+    <ellipse cx="26" cy="24" rx="16" ry="10" transform="rotate(20 26 24)" fill="#22C55E" stroke="#15803D" stroke-width="2.2"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="14" rx="28" ry="24" fill="#4ADE80" stroke="#15803D" stroke-width="2.2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="18" rx="18" ry="15" fill="#DCFCE7"/>
+    <!-- Head -->
+    <ellipse cx="0" cy="-14" rx="24" ry="17" fill="#4ADE80" stroke="#15803D" stroke-width="2.2"/>
+    <!-- Eye bumps -->
+    <circle cx="-13" cy="-28" r="9.5" fill="#4ADE80" stroke="#15803D" stroke-width="2"/>
+    <circle cx="13" cy="-28" r="9.5" fill="#4ADE80" stroke="#15803D" stroke-width="2"/>
+    <circle cx="-13" cy="-28" r="5.5" fill="#FFFFFF"/>
+    <circle cx="13" cy="-28" r="5.5" fill="#FFFFFF"/>
+    <circle cx="-12" cy="-28" r="2.8" fill="#0F172A"/>
+    <circle cx="12" cy="-28" r="2.8" fill="#0F172A"/>
+    <!-- Smile -->
+    <path d="M-12,-10 Q0,-2 12,-10" fill="none" stroke="#14532D" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Front feet -->
+    <path d="M-14,18 L-16,36 M14,18 L16,36" stroke="#15803D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-23,37 L-16,36 L-10,38 M10,38 L16,36 L23,37" fill="none" stroke="#15803D" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

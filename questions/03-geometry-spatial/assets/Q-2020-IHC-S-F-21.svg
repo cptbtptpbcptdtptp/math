@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="540" height="320">
+  <rect x="1" y="1" width="538" height="318" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="150" y="48" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#334155">1 个小长方形：</text>
+  <rect x="284" y="22" width="68" height="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="66,290 66,256 100,256 100,222 134,222 134,188 168,188 168,154 202,154 202,120 236,120 236,86 304,86 304,120 338,120 338,154 372,154 372,188 406,188 406,222 440,222 440,256 474,256 474,290 406,290 406,256 372,256 372,222 338,222 338,188 304,188 304,154 236,154 236,188 202,188 202,222 168,222 168,256 134,256 134,290" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="miter"/>
+</svg>

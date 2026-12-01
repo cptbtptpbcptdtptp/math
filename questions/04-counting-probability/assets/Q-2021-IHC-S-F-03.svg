@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="578" height="188" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="64" y="22" width="72" height="36" rx="18" fill="#FDE68A" stroke="#D97706" stroke-width="1.8"/>
+  <text x="100" y="46" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">小猫</text>
+  <rect x="70" y="82" width="60" height="60" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="189" y="22" width="72" height="36" rx="18" fill="#E2E8F0" stroke="#334155" stroke-width="1.8"/>
+  <text x="225" y="46" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">熊猫</text>
+  <rect x="195" y="82" width="60" height="60" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="314" y="22" width="72" height="36" rx="18" fill="#FBCFE8" stroke="#DB2777" stroke-width="1.8"/>
+  <text x="350" y="46" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">小猪</text>
+  <rect x="320" y="82" width="60" height="60" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="439" y="22" width="72" height="36" rx="18" fill="#FED7AA" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="475" y="46" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">小猴</text>
+  <rect x="445" y="82" width="60" height="60" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <text x="162.5" y="123" text-anchor="middle" font-size="34" font-weight="700" fill="#0F172A">＋</text>
+  <text x="287.5" y="123" text-anchor="middle" font-size="34" font-weight="700" fill="#0F172A">－</text>
+  <text x="412.5" y="123" text-anchor="middle" font-size="34" font-weight="700" fill="#0F172A">＝</text>
+  <text x="290" y="172" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">可选数字：2，4，7，9（互不相同）</text>
+</svg>

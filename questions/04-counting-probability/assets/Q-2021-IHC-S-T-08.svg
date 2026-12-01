@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 246" width="620" height="246">
+  <rect x="1" y="1" width="618" height="244" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="28" y="34" width="64" height="44" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="60" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">小鸡</text>
+  <rect x="108" y="34" width="224" height="44" rx="10" fill="#FFFBEB" stroke="#94A3B8" stroke-width="1.5"/>
+  <polygon points="108,50 98,56 108,62" fill="#FFFBEB" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="108" y1="51" x2="108" y2="61" stroke="#FFFBEB" stroke-width="2.5"/>
+  <text x="122" y="62" font-size="16" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">我不想住 3 楼。</text>
+  <rect x="28" y="104" width="64" height="44" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="132" text-anchor="middle" font-size="17" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">小羊</text>
+  <rect x="108" y="104" width="224" height="44" rx="10" fill="#FFFBEB" stroke="#94A3B8" stroke-width="1.5"/>
+  <polygon points="108,120 98,126 108,132" fill="#FFFBEB" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="108" y1="121" x2="108" y2="131" stroke="#FFFBEB" stroke-width="2.5"/>
+  <text x="122" y="132" font-size="16" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">我想和小狗在同一楼层。</text>
+  <rect x="28" y="174" width="64" height="44" rx="10" fill="#FFEDD5" stroke="#C2410C" stroke-width="2"/>
+  <text x="60" y="202" text-anchor="middle" font-size="17" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">小狗</text>
+  <rect x="108" y="174" width="224" height="44" rx="10" fill="#FFFBEB" stroke="#94A3B8" stroke-width="1.5"/>
+  <polygon points="108,190 98,196 108,202" fill="#FFFBEB" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="108" y1="191" x2="108" y2="201" stroke="#FFFBEB" stroke-width="2.5"/>
+  <text x="122" y="202" font-size="16" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">我想住在小鸡正下方。</text>
+  <rect x="368" y="30" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="405" y="68" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">301</text>
+  <rect x="442" y="30" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="479" y="68" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">302</text>
+  <rect x="516" y="30" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="553" y="68" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">303</text>
+  <rect x="368" y="92" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="405" y="130" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">201</text>
+  <rect x="442" y="92" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="479" y="130" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">202</text>
+  <rect x="516" y="92" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="553" y="130" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">203</text>
+  <rect x="368" y="154" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="405" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">101</text>
+  <rect x="442" y="154" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="479" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">102</text>
+  <rect x="516" y="154" width="74" height="62" fill="#F8FAFC" stroke="#334155" stroke-width="1.8"/>
+  <text x="553" y="192" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">103</text>
+</svg>

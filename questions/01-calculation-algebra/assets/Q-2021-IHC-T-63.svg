@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 608 158" width="608" height="158">
+  <rect x="1" y="1" width="606" height="156" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 72,86 Q 68,102 48,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 72,86 Q 76,102 96,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="72" cy="58" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="72" y="66" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E293B">10</text>
+  <ellipse cx="47" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="47" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1E293B">6</text>
+  <ellipse cx="97" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="97" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1E293B">4</text>
+  <path d="M 188,86 Q 184,102 164,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 188,86 Q 192,102 212,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="188" cy="58" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="188" y="66" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E293B">9</text>
+  <ellipse cx="163" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="163" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1E293B">7</text>
+  <ellipse cx="213" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="213" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1E293B">2</text>
+  <path d="M 304,86 Q 300,102 280,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 304,86 Q 308,102 328,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="304" cy="58" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="304" y="66" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E293B">8</text>
+  <ellipse cx="279" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="279" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1E293B">5</text>
+  <ellipse cx="329" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="329" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#DC2626">A</text>
+  <path d="M 420,86 Q 416,102 396,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 420,86 Q 424,102 444,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="420" cy="58" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="420" y="66" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E293B">9</text>
+  <ellipse cx="395" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="395" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#DC2626">B</text>
+  <ellipse cx="445" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="445" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#1E293B">3</text>
+  <path d="M 536,86 Q 532,102 512,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 536,86 Q 540,102 560,112" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <circle cx="536" cy="58" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="536" y="66" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E293B">7</text>
+  <ellipse cx="511" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="511" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#DC2626">C</text>
+  <ellipse cx="561" cy="122" rx="23" ry="15" fill="#EFF6FF" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="561" y="128" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#DC2626">D</text>
+</svg>

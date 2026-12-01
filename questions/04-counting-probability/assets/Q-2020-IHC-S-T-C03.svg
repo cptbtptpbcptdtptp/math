@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 225" width="660" height="225">
+  <rect x="0.75" y="0.75" width="658.5" height="223.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="275" y="42" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1E293B">目标形状：</text>
+  <path d="M 290,22 L 332,22 L 332,31 L 420,31 L 420,43 L 332,43 L 332,52 L 290,52 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="36" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="64" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="92" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="120" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="148" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="176" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="204" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="232" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="260" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="288" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="316" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="344" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="372" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="400" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="428" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="456" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="484" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="512" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="540" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="568" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="596" y="74" width="28" height="126" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="56.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="84.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="140.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="168.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="196.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="252.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="280.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="336.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="364.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="392.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="448.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="476.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="532.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="560.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="588.0" y="74" width="16" height="76" fill="#0F172A"/>
+  <rect x="36" y="74" width="588" height="126" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+</svg>

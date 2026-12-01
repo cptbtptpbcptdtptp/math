@@ -1,12 +1,14 @@
 # Coaching Skills · 苏格拉底伴学与真题实战桶
 
-管理对话流原生的章节启发精通（苏格拉底语音问答 + 全程内嵌视觉示意 + CR 查漏补缺）、日常心流真题打卡、集中真题脑暴模考、批改复盘与回炉裁决。
+管理对话流原生的章节启发精通（苏格拉底一问一答 + 全程内嵌视觉示意 + CR 查漏补缺）、日常心流真题打卡、集中真题脑暴模考、批改复盘与回炉裁决。
 
 ## Model-invoked
 
-- [`ask-coach`](./ask-coach/SKILL.md)：主动式数学伴学总控教练，禁用二次弹窗，读档后直接以极简 `1 / 2 / 3` 纯文本抛出入口，按录题材料秒判「真题首推刷题 vs 同类题首推巩固」，并与技能树联动统筹推进。
-- [`daily-checkin`](./daily-checkin/SKILL.md)：基于技能树段位、记忆账本与全量已做去重池，在对话流一次性下发 5 道 75%～85% 心流区异卷真题发起 15 分钟脑暴打卡（跨日盲测解锁精通）。
-- [`teach-math`](./teach-math/SKILL.md)：按技能树推荐 Top 3 并先判「初学 vs 复习强化」，走苏格拉底语音问答 × 全程内嵌视觉示意 × `P0/P1/P2` 靶向清零（达 $\ge 90\%$ 主动推入多题真题实战，量化更新技能树与回炉闭环）。
-- [`mock-exam`](./mock-exam/SKILL.md)：在对话流一次性下发专项梯度真题组（支持 A/B 组池隔离与去重）、分层拆卷或历年整卷进行闭卷实战。
-- [`review-work`](./review-work/SKILL.md)：支持话筒口述思路或照片批改，执行四维错因复盘、整理双层错题集、更新技能树进度并裁决 $\ge 90\%$ 通关或回炉重修。
-- [`craft-problems`](./craft-problems/SKILL.md)：规则驱动的精准数学巧题创作与变式技能（不写死出题器，随 LLM 升级持续变强），通过 Python 唯一解/分层校验、2D·3D 几何同源 `.svg` 导出与独立双盲验题确保 100% 精准。
+- [`ask-coach`](./ask-coach/SKILL.md) 按意图直达，宽泛开场一次读档给单层入口。
+- [`daily-checkin`](./daily-checkin/SKILL.md) 一次召回 3+1+1 未见题，按到期错题绑定合格异卷题。
+- [`teach-math`](./teach-math/SKILL.md) 定位首个未过的要点，零工具对话追问，再以闭卷题验收。
+- [`mock-exam`](./mock-exam/SKILL.md) 恢复原卷槽位、前 60% 切片及计分，按状态筛选卷单，长卷按槽位分段读取。
+- [`review-work`](./review-work/SKILL.md) 对证据判卷，记录可重放回执，并按错题 ID 绑定校内首错复测。
+- [`craft-problems`](./craft-problems/SKILL.md) 轻轨即时反例，重轨校验并登记正式变式。
+
+统一入口为 `python3 scripts/coach-tool.py`。课堂作答证据由教练收集，已做去重、异卷资格和判卷存档由 CLI 执行。

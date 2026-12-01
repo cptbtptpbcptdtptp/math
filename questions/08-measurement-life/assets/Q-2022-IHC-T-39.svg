@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 575 180" width="575" height="180">
+  <rect x="1" y="1" width="573" height="178" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g>
+    <!-- Handle -->
+    <path d="M110,50 C132,50 132,98 110,104" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+    <path d="M110,50 C132,50 132,98 110,104" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+    <!-- Water fill -->
+    <path d="M52,92.4 L108,92.4 L112,124 C112,136 48,136 48,124 Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.2"/>
+    <ellipse cx="80" cy="92.4" rx="28" ry="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+    <!-- Pitcher glass outline -->
+    <path d="M48,34 L56,42 L48,124 C48,138 112,138 112,124 L104,42 L108,34" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="80" cy="34" rx="28" ry="5" fill="none" stroke="#334155" stroke-width="1.8"/>
+    <text x="80" y="162" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="system-ui,sans-serif">A</text>
+  </g>
+  <g>
+    <!-- Handle -->
+    <path d="M245,50 C267,50 267,98 245,104" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+    <path d="M245,50 C267,50 267,98 245,104" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+    <!-- Water fill -->
+    <path d="M187,53.4 L243,53.4 L247,124 C247,136 183,136 183,124 Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.2"/>
+    <ellipse cx="215" cy="53.4" rx="28" ry="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+    <!-- Pitcher glass outline -->
+    <path d="M183,34 L191,42 L183,124 C183,138 247,138 247,124 L239,42 L243,34" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="215" cy="34" rx="28" ry="5" fill="none" stroke="#334155" stroke-width="1.8"/>
+    <text x="215" y="162" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="system-ui,sans-serif">B</text>
+  </g>
+  <g>
+    <!-- Handle -->
+    <path d="M380,50 C402,50 402,98 380,104" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+    <path d="M380,50 C402,50 402,98 380,104" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+    <!-- Water fill -->
+    <path d="M322,69.0 L378,69.0 L382,124 C382,136 318,136 318,124 Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.2"/>
+    <ellipse cx="350" cy="69.0" rx="28" ry="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+    <!-- Pitcher glass outline -->
+    <path d="M318,34 L326,42 L318,124 C318,138 382,138 382,124 L374,42 L378,34" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="350" cy="34" rx="28" ry="5" fill="none" stroke="#334155" stroke-width="1.8"/>
+    <text x="350" y="162" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="system-ui,sans-serif">C</text>
+  </g>
+  <g>
+    <!-- Handle -->
+    <path d="M515,50 C537,50 537,98 515,104" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+    <path d="M515,50 C537,50 537,98 515,104" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+    <!-- Water fill -->
+    <path d="M457,108.0 L513,108.0 L517,124 C517,136 453,136 453,124 Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.2"/>
+    <ellipse cx="485" cy="108.0" rx="28" ry="6" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.2"/>
+    <!-- Pitcher glass outline -->
+    <path d="M453,34 L461,42 L453,124 C453,138 517,138 517,124 L509,42 L513,34" fill="none" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="485" cy="34" rx="28" ry="5" fill="none" stroke="#334155" stroke-width="1.8"/>
+    <text x="485" y="162" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="system-ui,sans-serif">D</text>
+  </g>
+</svg>

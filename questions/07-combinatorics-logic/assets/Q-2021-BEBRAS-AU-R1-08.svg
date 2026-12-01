@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 256" width="700" height="256">
+  <rect x="1" y="1" width="698" height="254" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="350" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">5 份编号礼物（请根据线索配对送礼的朋友）</text>
+<rect x="46" y="94" width="72" height="68" rx="4" fill="#FDE047" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="54" y="94" width="7" height="68" fill="#B91C1C"/>
+<rect x="68" y="94" width="7" height="68" fill="#B91C1C"/>
+<rect x="82" y="94" width="7" height="68" fill="#B91C1C"/>
+<rect x="96" y="94" width="7" height="68" fill="#B91C1C"/>
+<rect x="110" y="94" width="7" height="68" fill="#B91C1C"/>
+<rect x="46" y="94" width="72" height="68" rx="4" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+<text x="82" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">1 号礼物</text>
+<path d="M 216,93 C 200,77 194,95 216,93 C 238,95 232,77 216,93 Z" fill="#FB923C" stroke="#C2410C" stroke-width="1.6"/><circle cx="216" cy="93" r="3.5" fill="#EA580C" stroke="#9A3412" stroke-width="1"/>
+<rect x="180" y="94" width="72" height="68" rx="4" fill="#3B82F6" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="210" y="94" width="12" height="68" fill="#F97316"/>
+<rect x="180" y="122" width="72" height="12" fill="#F97316"/>
+<polygon points="196.0,101.5 197.9,106.5 203.1,106.7 199.0,110.0 200.4,115.1 196.0,112.2 191.6,115.1 193.0,110.0 188.9,106.7 194.1,106.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="0.8"/>
+<polygon points="236.0,101.5 237.9,106.5 243.1,106.7 239.0,110.0 240.4,115.1 236.0,112.2 231.6,115.1 233.0,110.0 228.9,106.7 234.1,106.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="0.8"/>
+<polygon points="196.0,139.5 197.9,144.5 203.1,144.7 199.0,148.0 200.4,153.1 196.0,150.2 191.6,153.1 193.0,148.0 188.9,144.7 194.1,144.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="0.8"/>
+<polygon points="236.0,139.5 237.9,144.5 243.1,144.7 239.0,148.0 240.4,153.1 236.0,150.2 231.6,153.1 233.0,148.0 228.9,144.7 234.1,144.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="0.8"/>
+<rect x="180" y="94" width="72" height="68" rx="4" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+<text x="216" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">2 号礼物</text>
+<path d="M 350,93 C 334,77 328,95 350,93 C 372,95 366,77 350,93 Z" fill="#FB923C" stroke="#C2410C" stroke-width="1.6"/><circle cx="350" cy="93" r="3.5" fill="#EA580C" stroke="#9A3412" stroke-width="1"/>
+<rect x="314" y="94" width="72" height="68" rx="4" fill="#14B8A6" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="322" y="94" width="7" height="68" fill="#065F46"/>
+<rect x="336" y="94" width="7" height="68" fill="#065F46"/>
+<rect x="364" y="94" width="7" height="68" fill="#065F46"/>
+<rect x="374" y="94" width="7" height="68" fill="#065F46"/>
+<rect x="343" y="94" width="14" height="68" fill="#F97316"/>
+<rect x="314" y="94" width="72" height="68" rx="4" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+<text x="350" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">3 号礼物</text>
+<path d="M 486,129 C 470,113 464,131 486,129 C 508,131 502,113 486,129 Z" fill="#FB923C" stroke="#C2410C" stroke-width="1.6"/><circle cx="486" cy="129" r="3.5" fill="#EA580C" stroke="#9A3412" stroke-width="1"/>
+<rect x="440" y="130" width="92" height="32" rx="4" fill="#2DD4BF" stroke="#1E293B" stroke-width="1.8"/>
+<path d="M 442,139 Q 446,133 450,139 T 458,139 Q 462,133 466,139 T 474,139 Q 478,133 482,139 T 490,139 Q 494,133 498,139 T 506,139 Q 510,133 514,139 T 522,139" fill="none" stroke="#0F766E" stroke-width="2.4"/>
+<path d="M 442,151 Q 446,145 450,151 T 458,151 Q 462,145 466,151 T 474,151 Q 478,145 482,151 T 490,151 Q 494,145 498,151 T 506,151 Q 510,145 514,151 T 522,151" fill="none" stroke="#0F766E" stroke-width="2.4"/>
+<text x="486" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">4 号礼物</text>
+<rect x="576" y="130" width="92" height="32" rx="4" fill="#FB923C" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="576.0" y="130" width="15.33" height="16" fill="#B91C1C"/>
+<rect x="606.7" y="130" width="15.33" height="16" fill="#B91C1C"/>
+<rect x="637.3" y="130" width="15.33" height="16" fill="#B91C1C"/>
+<rect x="591.3" y="146" width="15.33" height="16" fill="#B91C1C"/>
+<rect x="622.0" y="146" width="15.33" height="16" fill="#B91C1C"/>
+<rect x="652.6" y="146" width="15.33" height="16" fill="#B91C1C"/>
+<rect x="576" y="130" width="92" height="32" rx="4" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+<text x="622" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">5 号礼物</text>
+<rect x="24" y="206" width="122" height="32" rx="16" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="85" y="227" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">爱娃 (Ava)</text>
+<rect x="157" y="206" width="122" height="32" rx="16" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="218" y="227" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">布莉安娜 (Brianna)</text>
+<rect x="290" y="206" width="122" height="32" rx="16" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="351" y="227" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">克洛伊 (Chloe)</text>
+<rect x="423" y="206" width="122" height="32" rx="16" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="484" y="227" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">丹尼尔 (Daniel)</text>
+<rect x="556" y="206" width="122" height="32" rx="16" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.4"/>
+<text x="617" y="227" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1E3A8A">伊森 (Ethan)</text>
+</svg>

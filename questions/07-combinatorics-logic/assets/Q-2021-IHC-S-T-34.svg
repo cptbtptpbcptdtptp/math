@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 268" width="340" height="268">
+  <rect x="0" y="0" width="340" height="268" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="42" y="26" width="256" height="216" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <rect x="42" y="26" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="74.0" y="62.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">8</text>
+  <rect x="106" y="26" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="138.0" y="62.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">2</text>
+  <rect x="170" y="26" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="202.0" y="62.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">5</text>
+  <rect x="234" y="26" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="266.0" y="62.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">11</text>
+  <rect x="42" y="80" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="74.0" y="116.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">7</text>
+  <rect x="106" y="80" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="138.0" y="116.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">4</text>
+  <rect x="170" y="80" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="202.0" y="116.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">9</text>
+  <rect x="234" y="80" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="266.0" y="116.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">12</text>
+  <rect x="42" y="134" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="74.0" y="170.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">6</text>
+  <rect x="106" y="134" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="138.0" y="170.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">3</text>
+  <rect x="170" y="134" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="202.0" y="170.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">7</text>
+  <rect x="234" y="134" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="266.0" y="170.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">10</text>
+  <rect x="42" y="188" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="74.0" y="224.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">5</text>
+  <rect x="106" y="188" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="138.0" y="224.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563EB">1</text>
+  <rect x="170" y="188" width="64" height="54" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="202.0" y="224.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">7</text>
+  <rect x="234" y="188" width="64" height="54" fill="#EFF6FF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="266.0" y="224.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#DC2626">?</text>
+</svg>

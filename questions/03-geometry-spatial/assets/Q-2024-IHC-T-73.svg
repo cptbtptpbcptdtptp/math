@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 266" width="700" height="266">
+  <rect x="0" y="0" width="700" height="266" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <mask id="crescentMask">
+      <rect x="0" y="0" width="100" height="100" fill="white"/>
+      <circle cx="34" cy="34" r="37" fill="black"/>
+    </mask>
+    <clipPath id="clipTL"><path d="M 0 0 L 50 0 L 50 16 A 9 9 0 1 1 50 34 L 50 50 L 34 50 A 9 9 0 1 0 16 50 L 0 50 Z"/></clipPath>
+    <clipPath id="clipTR"><path d="M 50 0 L 100 0 L 100 50 L 84 50 A 9 9 0 1 1 66 50 L 50 50 L 50 34 A 9 9 0 1 0 50 16 Z"/></clipPath>
+    <clipPath id="clipBL"><path d="M 0 50 L 16 50 A 9 9 0 1 1 34 50 L 50 50 L 50 66 A 9 9 0 1 1 50 84 L 50 100 L 0 100 Z"/></clipPath>
+    <clipPath id="clipBR"><path d="M 50 50 L 66 50 A 9 9 0 1 0 84 50 L 100 50 L 100 100 L 50 100 L 50 84 A 9 9 0 1 0 50 66 Z"/></clipPath>
+  </defs>
+  <g transform="translate(140.0, 28.0) scale(1.15)">
+    <g clip-path="url(#clipTL)">
+      <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+      <circle cx="50" cy="50" r="40" fill="#fde047" mask="url(#crescentMask)"/>
+    </g>
+    <path d="M 0 0 L 50 0 L 50 16 A 9 9 0 1 1 50 34 L 50 50 L 34 50 A 9 9 0 1 0 16 50 L 0 50 Z" fill="none" stroke="#0369a1" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(202.5, -29.5) scale(1.15)">
+    <g clip-path="url(#clipBR)">
+      <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+      <circle cx="50" cy="50" r="40" fill="#fde047" mask="url(#crescentMask)"/>
+    </g>
+    <path d="M 50 50 L 66 50 A 9 9 0 1 0 84 50 L 100 50 L 100 100 L 50 100 L 50 84 A 9 9 0 1 0 50 66 Z" fill="none" stroke="#0369a1" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(380.0, -29.5) scale(1.15)">
+    <g clip-path="url(#clipBL)">
+      <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+      <circle cx="50" cy="50" r="40" fill="#fde047" mask="url(#crescentMask)"/>
+    </g>
+    <path d="M 0 50 L 16 50 A 9 9 0 1 1 34 50 L 50 50 L 50 66 A 9 9 0 1 1 50 84 L 50 100 L 0 100 Z" fill="none" stroke="#0369a1" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(442.5, 28.0) scale(1.15)">
+    <g clip-path="url(#clipTR)">
+      <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+      <circle cx="50" cy="50" r="40" fill="#fde047" mask="url(#crescentMask)"/>
+    </g>
+    <path d="M 50 0 L 100 0 L 100 50 L 84 50 A 9 9 0 1 1 66 50 L 50 50 L 50 34 A 9 9 0 1 0 50 16 Z" fill="none" stroke="#0369a1" stroke-width="1.2"/>
+  </g>
+  <line x1="30" y1="112" x2="670" y2="112" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(46, 130) scale(0.88)">
+    <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+    <path d="M 22 78 A 40 40 0 0 0 78 22 Z" fill="#fde047"/>
+  </g>
+  <text x="90" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+  <g transform="translate(176, 130) scale(0.88)">
+    <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+    <circle cx="50" cy="50" r="40" fill="#fde047" mask="url(#crescentMask)"/>
+  </g>
+  <text x="220" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+  <g transform="translate(306, 130) scale(0.88)">
+    <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+    <circle cx="50" cy="50" r="40" fill="#fde047"/>
+  </g>
+  <text x="350" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+  <g transform="translate(436, 130) scale(0.88)">
+    <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+    <path d="M 22 78 A 50 50 0 0 1 78 22 A 50 50 0 0 1 22 78 Z" fill="#fde047"/>
+  </g>
+  <text x="480" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">D</text>
+  <g transform="translate(566, 130) scale(0.88)">
+    <rect x="0" y="0" width="100" height="100" fill="#0284c7"/>
+    <path d="M 10 82 A 40 46 0 0 1 90 82 A 42 36 0 0 0 10 82 Z" fill="#fde047"/>
+  </g>
+  <text x="610" y="245" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">E</text>
+</svg>

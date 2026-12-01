@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220">
+  <rect x="2" y="2" width="596" height="216" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="150" y="54" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="end">两张卡片：</text>
+  <circle cx="178" cy="48" r="12" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="202" cy="48" r="12" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <text x="234" y="54" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle">和</text>
+  <circle cx="266" cy="60" r="12" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="290" cy="60" r="12" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="314" cy="60" r="12" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="290" cy="36" r="12" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <line x1="24" y1="84" x2="576" y2="84" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <circle cx="54.0" cy="160.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="77.0" cy="160.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="100.0" cy="160.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="77.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="100.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="100.0" cy="114.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <text x="77.0" y="206" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">A</text>
+  <circle cx="162.0" cy="161.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="185.0" cy="161.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="208.0" cy="161.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="185.0" cy="138.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="208.0" cy="138.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="231.0" cy="138.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <text x="196.5" y="206" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">B</text>
+  <circle cx="317.0" cy="171.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="317.0" cy="148.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="317.0" cy="125.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="317.0" cy="102.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="294.0" cy="125.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="340.0" cy="125.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <text x="317.0" y="206" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">C</text>
+  <circle cx="404.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="404.0" cy="114.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="427.0" cy="160.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="427.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="427.0" cy="114.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="450.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <text x="427.0" y="206" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">D</text>
+  <circle cx="529.0" cy="160.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="529.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="552.0" cy="137.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="506.0" cy="114.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="529.0" cy="114.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="552.0" cy="114.0" r="11.5" fill="#64dd17" stroke="#1b5e20" stroke-width="2"/>
+  <text x="529.0" y="206" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">E</text>
+</svg>

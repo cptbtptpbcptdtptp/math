@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 266" width="244" height="266">
+  <rect x="1" y="1" width="242" height="264" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="112" y="48" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#DC2626">数</text>
+  <text x="164" y="48" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">0</text>
+  <text x="68"  y="92" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">−</text>
+  <text x="112" y="92" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">2</text>
+  <text x="164" y="92" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#2563EB">学</text>
+  <line x1="48" y1="106" x2="196" y2="106" stroke="#1E293B" stroke-width="2.6"/>
+  <text x="112" y="144" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">5</text>
+  <text x="164" y="144" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#2563EB">学</text>
+  <text x="68"  y="188" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">+</text>
+  <text x="112" y="188" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#16A34A">好</text>
+  <text x="164" y="188" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">1</text>
+  <line x1="48" y1="202" x2="196" y2="202" stroke="#1E293B" stroke-width="2.6"/>
+  <text x="112" y="240" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">7</text>
+  <text x="164" y="240" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#1E293B">6</text>
+</svg>

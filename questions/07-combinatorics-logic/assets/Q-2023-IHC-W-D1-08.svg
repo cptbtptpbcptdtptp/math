@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" width="480" height="390">
+  <rect x="1" y="1" width="478" height="388" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(342,76) rotate(128.23)">
+    <rect x="0" y="-13.5" width="300.1" height="27" rx="3" fill="#B48342" stroke="#785322" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="300.1" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="300.1,-13.5 336.1,0 300.1,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="323.1,-5.0 336.1,0 323.1,5.0" fill="#B48342" stroke="#785322" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-128.23)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#1E293B">7</text>
+    </g>
+  </g>
+  <g transform="translate(114,118) rotate(54.14)">
+    <rect x="0" y="-13.5" width="257.6" height="27" rx="3" fill="#8B2282" stroke="#581C57" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="257.6" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="257.6,-13.5 293.6,0 257.6,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="280.6,-5.0 293.6,0 280.6,5.0" fill="#8B2282" stroke="#581C57" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-54.14)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF">3</text>
+    </g>
+  </g>
+  <g transform="translate(76,166) rotate(16.76)">
+    <rect x="0" y="-13.5" width="310.7" height="27" rx="3" fill="#65A30D" stroke="#3F6212" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="310.7" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="310.7,-13.5 346.7,0 310.7,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="333.7,-5.0 346.7,0 333.7,5.0" fill="#65A30D" stroke="#3F6212" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-16.76)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#1E293B">6</text>
+    </g>
+  </g>
+  <g transform="translate(284,54) rotate(98.29)">
+    <rect x="0" y="-13.5" width="269.2" height="27" rx="3" fill="#DC2626" stroke="#991B1B" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="269.2" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="269.2,-13.5 305.2,0 269.2,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="292.2,-5.0 305.2,0 292.2,5.0" fill="#DC2626" stroke="#991B1B" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-98.29)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF">2</text>
+    </g>
+  </g>
+  <g transform="translate(210,46) rotate(70.27)">
+    <rect x="0" y="-13.5" width="272.1" height="27" rx="3" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="272.1" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="272.1,-13.5 308.1,0 272.1,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="295.1,-5.0 308.1,0 295.1,5.0" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-70.27)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF">4</text>
+    </g>
+  </g>
+  <g transform="translate(398,116) rotate(153.43)">
+    <rect x="0" y="-13.5" width="286.0" height="27" rx="3" fill="#0284C7" stroke="#0369A1" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="286.0" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="286.0,-13.5 322.0,0 286.0,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="309.0,-5.0 322.0,0 309.0,5.0" fill="#0284C7" stroke="#0369A1" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-153.43)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF">5</text>
+    </g>
+  </g>
+  <g transform="translate(152,74) rotate(47.31)">
+    <rect x="0" y="-13.5" width="279.6" height="27" rx="3" fill="#FACC15" stroke="#CA8A04" stroke-width="2"/>
+    <rect x="0" y="-4.5" width="279.6" height="9.0" fill="#FFFFFF" opacity="0.18"/>
+    <polygon points="279.6,-13.5 315.6,0 279.6,13.5" fill="#FDE68A" stroke="#92400E" stroke-width="1.6"/>
+    <polygon points="302.6,-5.0 315.6,0 302.6,5.0" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
+    <g transform="translate(26,0) rotate(-47.31)">
+      <text x="0" y="7" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#1E293B">1</text>
+    </g>
+  </g>
+</svg>

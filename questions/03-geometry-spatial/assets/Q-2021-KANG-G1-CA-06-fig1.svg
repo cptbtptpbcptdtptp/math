@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 265" width="760" height="265">
+  <rect x="4" y="4" width="752" height="257" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M 332,26 L 358,20 Q 380,34 402,20 L 428,26 L 456,58 L 434,76 L 422,64 L 422,146 L 338,146 L 338,64 L 326,76 L 304,58 Z" fill="#fff1f2" stroke="#db2777" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M 358,20 Q 380,38 402,20" fill="none" stroke="#db2777" stroke-width="2.2"/>
+  <g transform="translate(347,86) scale(0.92,0.92)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(369,86) scale(0.92,0.92)"><ellipse cx="0" cy="0" rx="8.5" ry="13.5" fill="none" stroke="#0f172a" stroke-width="3.6"/></g>
+  <g transform="translate(391,86) scale(0.92,0.92)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(412,86) scale(0.92,0.92)"><path d="M -6,-7 L 2,-13.5 L 2,13.5 M -5,13.5 L 8,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <line x1="28" y1="164" x2="732" y2="164" stroke="#f1f5f9" stroke-width="1.5"/>
+  <g transform="translate(46,206) scale(-0.95,0.95)"><path d="M -6,-7 L 2,-13.5 L 2,13.5 M -5,13.5 L 8,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(70,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(94,206) scale(0.95,0.95)"><ellipse cx="0" cy="0" rx="8.5" ry="13.5" fill="none" stroke="#0f172a" stroke-width="3.6"/></g>
+  <g transform="translate(118,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="82" y="248" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(A)</text>
+  <g transform="translate(195,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(219,206) scale(0.95,0.95)"><ellipse cx="0" cy="0" rx="8.5" ry="13.5" fill="none" stroke="#0f172a" stroke-width="3.6"/></g>
+  <g transform="translate(243,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(267,206) scale(-0.95,0.95)"><path d="M -6,-7 L 2,-13.5 L 2,13.5 M -5,13.5 L 8,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="231" y="248" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(B)</text>
+  <g transform="translate(344,206) scale(0.95,0.95)"><ellipse cx="0" cy="0" rx="8.5" ry="13.5" fill="none" stroke="#0f172a" stroke-width="3.6"/></g>
+  <g transform="translate(368,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(392,206) scale(-0.95,0.95)"><path d="M -6,-7 L 2,-13.5 L 2,13.5 M -5,13.5 L 8,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(416,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="380" y="248" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(C)</text>
+  <g transform="translate(493,206) scale(0.95,0.95)"><path d="M -6,-7 L 2,-13.5 L 2,13.5 M -5,13.5 L 8,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(517,206) scale(0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(541,206) scale(0.95,0.95)"><ellipse cx="0" cy="0" rx="8.5" ry="13.5" fill="none" stroke="#0f172a" stroke-width="3.6"/></g>
+  <g transform="translate(565,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="529" y="248" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(D)</text>
+  <g transform="translate(642,206) scale(-0.95,0.95)"><path d="M -6,-7 L 2,-13.5 L 2,13.5 M -5,13.5 L 8,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(666,206) scale(-0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(690,206) scale(0.95,0.95)"><ellipse cx="0" cy="0" rx="8.5" ry="13.5" fill="none" stroke="#0f172a" stroke-width="3.6"/></g>
+  <g transform="translate(714,206) scale(0.95,0.95)"><path d="M -8,-7 C -8,-14 8,-14 8,-6 C 8,1 -4,7 -8,13.5 L 9,13.5" fill="none" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="678" y="248" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(E)</text>
+</svg>

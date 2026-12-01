@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 336" width="360" height="336">
+  <rect x="0" y="0" width="360" height="336" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="180" cy="168" r="110" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="6,5"/>
+  <path d="M 156,154 A 28,28 0 1 1 204,154" fill="none" stroke="#0284C7" stroke-width="2.8" stroke-linecap="round"/>
+  <polygon points="206,159 197,150 209,148" fill="#0284C7"/>
+  <text x="180" y="174" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#0369A1">顺时针</text>
+  <text x="180" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">共 12 人</text>
+  <circle cx="180.0" cy="58.0" r="18" fill="#F43F5E" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="180.0" cy="56.5" r="11" fill="#FEF3C7"/>
+  <circle cx="176.5" cy="55.0" r="1.4" fill="#1E293B"/>
+  <circle cx="183.5" cy="55.0" r="1.4" fill="#1E293B"/>
+  <path d="M 176.5,60.0 Q 180.0,63.5 183.5,60.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="235.0" cy="72.7" r="18" fill="#F97316" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="235.0" cy="71.2" r="11" fill="#FEF3C7"/>
+  <circle cx="231.5" cy="69.7" r="1.4" fill="#1E293B"/>
+  <circle cx="238.5" cy="69.7" r="1.4" fill="#1E293B"/>
+  <path d="M 231.5,74.7 Q 235.0,78.2 238.5,74.7" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="275.3" cy="113.0" r="18" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="275.3" cy="111.5" r="11" fill="#FEF3C7"/>
+  <circle cx="271.8" cy="110.0" r="1.4" fill="#1E293B"/>
+  <circle cx="278.8" cy="110.0" r="1.4" fill="#1E293B"/>
+  <path d="M 271.8,115.0 Q 275.3,118.5 278.8,115.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="290.0" cy="168.0" r="18" fill="#84CC16" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="290.0" cy="166.5" r="11" fill="#FEF3C7"/>
+  <circle cx="286.5" cy="165.0" r="1.4" fill="#1E293B"/>
+  <circle cx="293.5" cy="165.0" r="1.4" fill="#1E293B"/>
+  <path d="M 286.5,170.0 Q 290.0,173.5 293.5,170.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="275.3" cy="223.0" r="18" fill="#10B981" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="275.3" cy="221.5" r="11" fill="#FEF3C7"/>
+  <circle cx="271.8" cy="220.0" r="1.4" fill="#1E293B"/>
+  <circle cx="278.8" cy="220.0" r="1.4" fill="#1E293B"/>
+  <path d="M 271.8,225.0 Q 275.3,228.5 278.8,225.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="235.0" cy="263.3" r="18" fill="#06B6D4" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="235.0" cy="261.8" r="11" fill="#FEF3C7"/>
+  <circle cx="231.5" cy="260.3" r="1.4" fill="#1E293B"/>
+  <circle cx="238.5" cy="260.3" r="1.4" fill="#1E293B"/>
+  <path d="M 231.5,265.3 Q 235.0,268.8 238.5,265.3" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="180.0" cy="278.0" r="18" fill="#3B82F6" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="180.0" cy="276.5" r="11" fill="#FEF3C7"/>
+  <circle cx="176.5" cy="275.0" r="1.4" fill="#1E293B"/>
+  <circle cx="183.5" cy="275.0" r="1.4" fill="#1E293B"/>
+  <path d="M 176.5,280.0 Q 180.0,283.5 183.5,280.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="125.0" cy="263.3" r="18" fill="#6366F1" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="125.0" cy="261.8" r="11" fill="#FEF3C7"/>
+  <circle cx="121.5" cy="260.3" r="1.4" fill="#1E293B"/>
+  <circle cx="128.5" cy="260.3" r="1.4" fill="#1E293B"/>
+  <path d="M 121.5,265.3 Q 125.0,268.8 128.5,265.3" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="84.7" cy="223.0" r="18" fill="#8B5CF6" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="84.7" cy="221.5" r="11" fill="#FEF3C7"/>
+  <circle cx="81.2" cy="220.0" r="1.4" fill="#1E293B"/>
+  <circle cx="88.2" cy="220.0" r="1.4" fill="#1E293B"/>
+  <path d="M 81.2,225.0 Q 84.7,228.5 88.2,225.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="70.0" cy="168.0" r="18" fill="#D946EF" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="70.0" cy="166.5" r="11" fill="#FEF3C7"/>
+  <circle cx="66.5" cy="165.0" r="1.4" fill="#1E293B"/>
+  <circle cx="73.5" cy="165.0" r="1.4" fill="#1E293B"/>
+  <path d="M 66.5,170.0 Q 70.0,173.5 73.5,170.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="84.7" cy="113.0" r="18" fill="#EC4899" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="84.7" cy="111.5" r="11" fill="#FEF3C7"/>
+  <circle cx="81.2" cy="110.0" r="1.4" fill="#1E293B"/>
+  <circle cx="88.2" cy="110.0" r="1.4" fill="#1E293B"/>
+  <path d="M 81.2,115.0 Q 84.7,118.5 88.2,115.0" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="125.0" cy="72.7" r="18" fill="#14B8A6" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="125.0" cy="71.2" r="11" fill="#FEF3C7"/>
+  <circle cx="121.5" cy="69.7" r="1.4" fill="#1E293B"/>
+  <circle cx="128.5" cy="69.7" r="1.4" fill="#1E293B"/>
+  <path d="M 121.5,74.7 Q 125.0,78.2 128.5,74.7" fill="none" stroke="#1E293B" stroke-width="1.3" stroke-linecap="round"/>
+</svg>

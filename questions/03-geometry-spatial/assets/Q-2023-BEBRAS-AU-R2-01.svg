@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 274" width="700" height="274">
+  <rect x="2" y="2" width="696" height="270" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="350" y="30" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">伊瓜苏瀑布之旅（按顺时针方向观察，最后到达瀑布）</text>
+  <circle cx="94" cy="134" r="52" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="94" cy="134" r="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.8"/>
+  <path d="M 88 129 A 8 8 0 1 1 87 138" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="85,135 91,139 84,142" fill="#D97706"/>
+  <rect x="43.0" y="74.2" width="48" height="26" rx="13" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="67.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">瀑布</text>
+  <rect x="97.0" y="74.2" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="121.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <rect x="124.0" y="121.0" width="48" height="26" rx="13" fill="#F3E8FF" stroke="#7E22CE" stroke-width="1.6"/>
+  <text x="148.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7E22CE">浣熊</text>
+  <rect x="97.0" y="167.8" width="48" height="26" rx="13" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="121.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">巨嘴鸟</text>
+  <rect x="43.0" y="167.8" width="48" height="26" rx="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="67.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">蚂蚁</text>
+  <rect x="16.0" y="121.0" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="40.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <text x="94" y="226" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#B45309">(A)</text>
+  <circle cx="264" cy="134" r="52" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="264" cy="134" r="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.8"/>
+  <path d="M 258 129 A 8 8 0 1 1 257 138" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="255,135 261,139 254,142" fill="#D97706"/>
+  <rect x="213.0" y="74.2" width="48" height="26" rx="13" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="237.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">瀑布</text>
+  <rect x="267.0" y="74.2" width="48" height="26" rx="13" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="291.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">巨嘴鸟</text>
+  <rect x="294.0" y="121.0" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="318.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <rect x="267.0" y="167.8" width="48" height="26" rx="13" fill="#F3E8FF" stroke="#7E22CE" stroke-width="1.6"/>
+  <text x="291.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7E22CE">浣熊</text>
+  <rect x="213.0" y="167.8" width="48" height="26" rx="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="237.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">蚂蚁</text>
+  <rect x="186.0" y="121.0" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="210.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <text x="264" y="226" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#B45309">(B)</text>
+  <circle cx="434" cy="134" r="52" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="434" cy="134" r="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.8"/>
+  <path d="M 428 129 A 8 8 0 1 1 427 138" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="425,135 431,139 424,142" fill="#D97706"/>
+  <rect x="383.0" y="74.2" width="48" height="26" rx="13" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="407.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">瀑布</text>
+  <rect x="437.0" y="74.2" width="48" height="26" rx="13" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="461.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">巨嘴鸟</text>
+  <rect x="464.0" y="121.0" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="488.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <rect x="437.0" y="167.8" width="48" height="26" rx="13" fill="#F3E8FF" stroke="#7E22CE" stroke-width="1.6"/>
+  <text x="461.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7E22CE">浣熊</text>
+  <rect x="383.0" y="167.8" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="407.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <rect x="356.0" y="121.0" width="48" height="26" rx="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="380.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">蚂蚁</text>
+  <text x="434" y="226" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#B45309">(C)</text>
+  <circle cx="604" cy="134" r="52" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="604" cy="134" r="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.8"/>
+  <path d="M 598 129 A 8 8 0 1 1 597 138" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="595,135 601,139 594,142" fill="#D97706"/>
+  <rect x="553.0" y="74.2" width="48" height="26" rx="13" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.6"/>
+  <text x="577.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8">瀑布</text>
+  <rect x="607.0" y="74.2" width="48" height="26" rx="13" fill="#F3E8FF" stroke="#7E22CE" stroke-width="1.6"/>
+  <text x="631.0" y="91.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7E22CE">浣熊</text>
+  <rect x="634.0" y="121.0" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="658.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <rect x="607.0" y="167.8" width="48" height="26" rx="13" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="631.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">巨嘴鸟</text>
+  <rect x="553.0" y="167.8" width="48" height="26" rx="13" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.6"/>
+  <text x="577.0" y="185.3" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">猴子</text>
+  <rect x="526.0" y="121.0" width="48" height="26" rx="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="550.0" y="138.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">蚂蚁</text>
+  <text x="604" y="226" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#B45309">(D)</text>
+  <text x="350" y="256" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#475569">看到的顺序：巨嘴鸟 → 猴子 → 浣熊 → 猴子 → 蚂蚁 → 瀑布</text>
+</svg>

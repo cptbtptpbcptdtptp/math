@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 174" width="700" height="174">
+  <rect x="2" y="2" width="696" height="170" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(82,78)" stroke="#451A03" stroke-width="4" stroke-linecap="round"><line x1="-42" y1="0" x2="42" y2="0"/><line x1="-26" y1="-34" x2="26" y2="34"/><line x1="26" y1="-34" x2="-26" y2="34"/></g>
+  <g transform="translate(216,78)" stroke="#451A03" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><polyline points="-44,-36 -22,36 0,-36 22,36 44,-36"/></g>
+  <g transform="translate(352,78)" stroke="#451A03" stroke-width="4" stroke-linecap="round"><line x1="0" y1="-36" x2="-28" y2="36"/><line x1="0" y1="-36" x2="28" y2="36"/><line x1="-42" y1="0" x2="42" y2="0"/></g>
+  <g transform="translate(486,78)" stroke="#451A03" stroke-width="4" stroke-linecap="round"><line x1="12" y1="-36" x2="-28" y2="36"/><line x1="-12" y1="-36" x2="28" y2="36"/><line x1="-42" y1="22" x2="42" y2="22"/></g>
+  <g transform="translate(620,78)" stroke="#451A03" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="0,-36 -40,34 40,34"/></g>
+  <text x="82" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">A</text>
+  <text x="216" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">B</text>
+  <text x="352" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">C</text>
+  <text x="486" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">D</text>
+  <text x="620" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">E</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 195" width="360" height="195">
+  <rect x="0.5" y="0.5" width="359" height="194" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="43.0" y="27.0" width="30" height="30" rx="2" fill="#f59e0b" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="96" y="50" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">+</text>
+  <polygon points="134.0,26.0 151.0,56.0 117.0,56.0" fill="#f59e0b" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="176" y="50" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">=</text>
+  <text x="214" y="50" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">6</text>
+  <polygon points="58.0,82.0 75.0,112.0 41.0,112.0" fill="#f59e0b" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="96" y="106" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">+</text>
+  <polygon points="134.0,81.0 138.4,91.9 150.2,92.7 141.1,100.3 144.0,111.8 134.0,105.5 124.0,111.8 126.9,100.3 117.8,92.7 129.6,91.9" fill="#f59e0b" stroke="#1e293b" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="172" y="106" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">+</text>
+  <polygon points="210.0,81.0 214.4,91.9 226.2,92.7 217.1,100.3 220.0,111.8 210.0,105.5 200.0,111.8 202.9,100.3 193.8,92.7 205.6,91.9" fill="#f59e0b" stroke="#1e293b" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="252" y="106" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">=</text>
+  <text x="290" y="106" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">7</text>
+  <polygon points="58.0,137.0 62.4,147.9 74.2,148.7 65.1,156.3 68.0,167.8 58.0,161.5 48.0,167.8 50.9,156.3 41.8,148.7 53.6,147.9" fill="#f59e0b" stroke="#1e293b" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="96" y="162" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">+</text>
+  <rect x="119.0" y="139.0" width="30" height="30" rx="2" fill="#f59e0b" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="172" y="162" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">+</text>
+  <rect x="195.0" y="139.0" width="30" height="30" rx="2" fill="#f59e0b" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="252" y="162" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">=</text>
+  <text x="294" y="162" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">13</text>
+</svg>

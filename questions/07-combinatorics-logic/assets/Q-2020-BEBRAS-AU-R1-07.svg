@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="718" height="518" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+  </defs>
+  <text x="360" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">太空航线图（火箭 R 与 飞碟 S）</text>
+  <rect x="175" y="36" width="370" height="30" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="195" y="42" width="22" height="18" rx="5" fill="#F97316"/>
+  <text x="206" y="55" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <text x="224" y="56" font-size="12.5" font-weight="600" fill="#1E293B">= 火箭（橙标）</text>
+  <rect x="355" y="42" width="22" height="18" rx="9" fill="#06B6D4"/>
+  <text x="366" y="55" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="384" y="56" font-size="12.5" font-weight="600" fill="#1E293B">= 飞碟（青标）</text>
+  <rect x="30" y="76" width="660" height="300" rx="16" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <path d="M 134.1 119.4 Q 300.0 74.0 467.7 111.8" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="249" y="79" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="260" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 134.9 123.6 Q 300.0 108.0 467.0 116.6" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="209" y="101" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="220" y="114" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 268.1 154.1 Q 232.0 174.0 228.1 208.2" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="231" y="165" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="242" y="178" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 314.3 136.2 Q 390.0 118.0 467.0 118.0" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="381" y="117" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="392" y="130" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 473.5 130.7 Q 365.0 195.0 251.9 228.1" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="365" y="165" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="376" y="178" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 478.2 136.5 Q 392.0 232.0 253.0 235.3" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="373" y="205" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="384" y="218" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 246.1 222.7 Q 282.0 200.0 286.2 169.7" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="263" y="187" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="274" y="200" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 200.1 233.6 Q 98.0 224.0 106.6 153.8" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="101" y="203" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="112" y="216" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 111.5 293.2 Q 145.0 255.0 197.8 242.5" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="139" y="256" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="150" y="269" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 117.6 322.8 Q 185.0 355.0 267.4 340.8" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="177" y="335" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="188" y="348" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 272.3 325.4 Q 205.0 294.0 122.6 307.5" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="191" y="295" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="202" y="308" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 319.5 341.0 Q 540.0 386.0 616.3 250.4" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="429" y="351" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="440" y="364" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 621.3 202.6 Q 600.0 145.0 522.1 125.0" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="577" y="149" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="588" y="162" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <path d="M 615.3 246.2 Q 582.0 292.0 521.1 315.8" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="561" y="273" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="572" y="286" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 471.3 318.0 Q 395.0 292.0 320.6 324.7" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="393" y="293" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="404" y="306" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <path d="M 470.4 330.7 Q 395.0 345.0 322.9 338.5" fill="none" stroke="#818CF8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="393" y="327" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="404" y="340" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <circle cx="110" cy="126" r="21" fill="#67E8F9" stroke="#0891B2" stroke-width="2"/>
+  <text x="110" y="130" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">天王星</text>
+  <circle cx="290" cy="142" r="21" fill="#EA580C" stroke="#9A3412" stroke-width="2"/>
+  <text x="290" y="146" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">火星</text>
+  <circle cx="495" cy="118" r="21" fill="#3B82F6" stroke="#16A34A" stroke-width="2"/>
+  <path d="M 485 106 Q 493 116 483 128 Q 477 118 485 106 Z" fill="#22C55E"/>
+  <path d="M 500 108 Q 509 114 504 128 Q 497 120 500 108 Z" fill="#22C55E"/>
+  <text x="495" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">地球</text>
+  <ellipse cx="225" cy="236" rx="34" ry="11" fill="none" stroke="#F59E0B" stroke-width="4" transform="rotate(-12 225 236)"/>
+  <circle cx="225" cy="236" r="21" fill="#D97706" stroke="#92400E" stroke-width="2"/>
+  <text x="225" y="240" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">土星</text>
+  <circle cx="95" cy="312" r="21" fill="#0284C7" stroke="#0369A1" stroke-width="2"/>
+  <text x="95" y="316" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">海王星</text>
+  <circle cx="295" cy="336" r="21" fill="#FB923C" stroke="#C2410C" stroke-width="2"/>
+  <text x="295" y="340" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">木星</text>
+  <circle cx="495" cy="326" r="21" fill="#D6D3D1" stroke="#A8A29E" stroke-width="2"/>
+  <text x="495" y="330" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">金星</text>
+  <circle cx="630" cy="226" r="21" fill="#94A3B8" stroke="#64748B" stroke-width="2"/>
+  <text x="630" y="230" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" paint-order="stroke">水星</text>
+  <rect x="44" y="394" width="308" height="44" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="68" y="421" text-anchor="middle" font-size="14" font-weight="800" fill="#0F172A">(A)</text>
+  <rect x="99" y="407" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="110" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="134" y="421" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="147" y="407" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="158" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="182" y="421" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="195" y="407" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="206" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <rect x="368" y="394" width="308" height="44" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="392" y="421" text-anchor="middle" font-size="14" font-weight="800" fill="#0F172A">(B)</text>
+  <rect x="423" y="407" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="434" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <text x="458" y="421" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="471" y="407" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="482" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="506" y="421" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="519" y="407" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="530" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <text x="554" y="421" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="567" y="407" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="578" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <rect x="44" y="450" width="308" height="44" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="68" y="477" text-anchor="middle" font-size="14" font-weight="800" fill="#0F172A">(C)</text>
+  <rect x="99" y="463" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="110" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <text x="134" y="477" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="147" y="463" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="158" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="182" y="477" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="195" y="463" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="206" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="230" y="477" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="243" y="463" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="254" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+  <text x="278" y="477" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="291" y="463" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="302" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <rect x="368" y="450" width="308" height="44" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.6"/>
+  <text x="392" y="477" text-anchor="middle" font-size="14" font-weight="800" fill="#0F172A">(D)</text>
+  <rect x="423" y="463" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="434" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <text x="458" y="477" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="471" y="463" width="22" height="18" rx="4" fill="#F97316" stroke="#FFF" stroke-width="1"/>
+  <text x="482" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">R</text>
+  <text x="506" y="477" text-anchor="middle" font-size="13" fill="#64748B">→</text>
+  <rect x="519" y="463" width="22" height="18" rx="9" fill="#06B6D4" stroke="#FFF" stroke-width="1"/>
+  <text x="530" y="476" text-anchor="middle" font-size="11" font-weight="800" fill="#FFF">S</text>
+</svg>

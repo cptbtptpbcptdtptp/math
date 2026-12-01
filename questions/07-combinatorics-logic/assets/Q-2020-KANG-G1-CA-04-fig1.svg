@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260">
+  <rect x="0.5" y="0.5" width="679" height="259" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <defs>
+    <g id="an-mouse">
+      <path d="M12,6 Q22,6 24,14" fill="none" stroke="#92400E" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="0" cy="4" rx="13" ry="8" fill="#A16207" stroke="#451A03" stroke-width="1.6"/>
+      <circle cx="-11" cy="-2" r="5" fill="#CA8A04" stroke="#451A03" stroke-width="1.4"/>
+      <circle cx="-7" cy="-3" r="5" fill="#A16207" stroke="#451A03" stroke-width="1.4"/>
+      <circle cx="-13" cy="4" r="1.4" fill="#111"/>
+      <circle cx="-16" cy="6" r="1.6" fill="#F43F5E"/>
+    </g>
+    <g id="an-snail">
+      <path d="M-15,10 Q-2,12 12,10 Q15,10 15,6 Q12,3 6,5 L-8,6 Q-14,5 -15,10 Z" fill="#FDE68A" stroke="#78350F" stroke-width="1.5"/>
+      <circle cx="0" cy="1" r="9.5" fill="#C084FC" stroke="#581C87" stroke-width="1.6"/>
+      <path d="M0,1 m-4,0 a4,4 0 1,0 8,0 a2.2,2.2 0 1,0 -4.4,0" fill="none" stroke="#581C87" stroke-width="1.4"/>
+      <line x1="-11" y1="6" x2="-15" y2="0" stroke="#78350F" stroke-width="1.4"/>
+      <line x1="-9" y1="6" x2="-11" y2="-1" stroke="#78350F" stroke-width="1.4"/>
+    </g>
+    <g id="an-bird">
+      <path d="M8,4 L18,9 L11,11 Z" fill="#EAB308" stroke="#854D0E" stroke-width="1.4"/>
+      <ellipse cx="0" cy="3" rx="10" ry="8" transform="rotate(15)" fill="#FACC15" stroke="#854D0E" stroke-width="1.6"/>
+      <circle cx="-7" cy="-6" r="6" fill="#FDE047" stroke="#854D0E" stroke-width="1.6"/>
+      <polygon points="-13,-6 -19,-4 -13,-2" fill="#EA580C"/>
+      <circle cx="-9" cy="-7" r="1.4" fill="#111"/>
+      <path d="M-2,11 L-3,15 M3,11 L4,15" stroke="#854D0E" stroke-width="1.5"/>
+    </g>
+    <g id="an-frog">
+      <ellipse cx="0" cy="5" rx="12" ry="8" fill="#4ADE80" stroke="#14532D" stroke-width="1.6"/>
+      <circle cx="-6" cy="-4" r="4.5" fill="#4ADE80" stroke="#14532D" stroke-width="1.5"/>
+      <circle cx="5" cy="-4" r="4.5" fill="#4ADE80" stroke="#14532D" stroke-width="1.5"/>
+      <circle cx="-6" cy="-4.5" r="1.8" fill="#111"/>
+      <circle cx="5" cy="-4.5" r="1.8" fill="#111"/>
+      <path d="M-6,5 Q0,9 6,5" fill="none" stroke="#14532D" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M-11,11 L-15,13 M11,11 L15,13" stroke="#14532D" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <text x="340" y="26" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">魔术师拉出的动物顺序（每 5 只一循环）</text>
+  <g transform="translate(52, 72)">
+    <use href="#an-mouse" transform="translate(0, 0)"/>
+    <use href="#an-snail" transform="translate(54, 0)"/>
+    <use href="#an-bird" transform="translate(108, 0)"/>
+    <use href="#an-bird" transform="translate(162, 0)"/>
+    <use href="#an-frog" transform="translate(216, 0)"/>
+    <use href="#an-mouse" transform="translate(274, 0)"/>
+    <use href="#an-snail" transform="translate(328, 0)"/>
+    <use href="#an-bird" transform="translate(382, 0)"/>
+    <use href="#an-bird" transform="translate(436, 0)"/>
+    <use href="#an-frog" transform="translate(490, 0)"/>
+    <use href="#an-mouse" transform="translate(548, 0)"/>
+    <text x="588" y="8" font-family="sans-serif" font-size="22" font-weight="bold" fill="#94A3B8">? ?</text>
+  </g>
+  <line x1="36" y1="116" x2="644" y2="116" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <g transform="translate(76, 158)">
+    <text x="-34" y="8" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(A)</text>
+    <rect x="-4" y="-22" width="114" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <use href="#an-frog" transform="translate(26, 0)"/>
+    <use href="#an-mouse" transform="translate(80, 0)"/>
+  </g>
+  <g transform="translate(284, 158)">
+    <text x="-34" y="8" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(B)</text>
+    <rect x="-4" y="-22" width="114" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <use href="#an-bird" transform="translate(28, 0)"/>
+    <use href="#an-bird" transform="translate(80, 0)"/>
+  </g>
+  <g transform="translate(492, 158)">
+    <text x="-34" y="8" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(C)</text>
+    <rect x="-4" y="-22" width="114" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <use href="#an-bird" transform="translate(28, 0)"/>
+    <use href="#an-frog" transform="translate(80, 0)"/>
+  </g>
+  <g transform="translate(174, 222)">
+    <text x="-34" y="8" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(D)</text>
+    <rect x="-4" y="-22" width="114" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <use href="#an-mouse" transform="translate(26, 0)"/>
+    <use href="#an-snail" transform="translate(82, 0)"/>
+  </g>
+  <g transform="translate(394, 222)">
+    <text x="-34" y="8" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(E)</text>
+    <rect x="-4" y="-22" width="114" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <use href="#an-snail" transform="translate(26, 0)"/>
+    <use href="#an-bird" transform="translate(82, 0)"/>
+  </g>
+</svg>

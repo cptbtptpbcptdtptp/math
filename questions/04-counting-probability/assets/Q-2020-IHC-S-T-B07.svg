@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" width="340" height="310">
+  <rect x="0.75" y="0.75" width="338.5" height="308.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="164" y="244" width="12" height="36" fill="#64748B" stroke="#1E293B" stroke-width="2"/>
+  <ellipse cx="170" cy="280" rx="34" ry="11" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 170,140 L 170.0,248.0 A 108,108 0 0,1 170.0,32.0 Z" fill="#38BDF8" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 170,140 L 170.0,32.0 A 108,108 0 0,1 270.1,99.5 Z" fill="#FDE047" stroke="#1E293B" stroke-width="2"/>
+  <path d="M 170,140 L 270.1,99.5 A 108,108 0 0,1 170.0,248.0 Z" fill="#FB923C" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="170" cy="140" r="108" fill="none" stroke="#0F172A" stroke-width="5"/>
+  <g transform="translate(118,142) rotate(-42)">
+    <rect x="-24" y="-7" width="48" height="14" fill="#FEF3C7" stroke="#1E293B" stroke-width="2"/>
+    <circle cx="-24" cy="-7" r="7.5" fill="#FEF3C7" stroke="#1E293B" stroke-width="2"/>
+    <circle cx="-24" cy="7" r="7.5" fill="#FEF3C7" stroke="#1E293B" stroke-width="2"/>
+    <circle cx="24" cy="-7" r="7.5" fill="#FEF3C7" stroke="#1E293B" stroke-width="2"/>
+    <circle cx="24" cy="7" r="7.5" fill="#FEF3C7" stroke="#1E293B" stroke-width="2"/>
+    <rect x="-22" y="-5.5" width="44" height="11" fill="#FEF3C7"/>
+  </g>
+  <g transform="translate(212,92)">
+    <ellipse cx="4" cy="0" rx="20" ry="12" fill="#BAE6FD" stroke="#1E293B" stroke-width="2"/>
+    <polygon points="-14,0 -26,-11 -26,11" fill="#7DD3FC" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="13" cy="-3" r="2.5" fill="#0F172A"/>
+    <path d="M 1, -10 Q 5,0 1,10" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(220,178) rotate(22)">
+    <line x1="0" y1="10" x2="0" y2="34" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="0" y1="10" x2="0" y2="34" stroke="#1E293B" stroke-width="1.5"/>
+    <circle cx="0" cy="-2" r="15" fill="#F472B6" stroke="#1E293B" stroke-width="2"/>
+    <ellipse cx="0" cy="-2" rx="16" ry="4.5" fill="#FBCFE8" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+  <line x1="170" y1="140" x2="170" y2="102" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="170,94 164,107 176,107" fill="#DC2626"/>
+  <circle cx="170" cy="140" r="6" fill="#1E293B"/>
+</svg>

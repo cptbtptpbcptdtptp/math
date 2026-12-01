@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 175" width="720" height="175">
+  <rect x="0" y="0" width="720" height="175" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <path id="cloud" d="M24,62 C10,62 2,52 5,40 C2,28 12,18 24,20 C30,8 48,6 58,15 C68,6 88,9 92,22 C106,22 114,34 109,46 C113,58 102,68 90,65 C84,74 66,76 56,69 C46,76 30,74 24,62 Z" fill="#f8fbff" stroke="#5b8cc4" stroke-width="2"/>
+  </defs>
+  <g transform="translate(22, 32)">
+    <use href="#cloud"/>
+    <text x="27" y="47" font-family="sans-serif" font-size="18" font-weight="bold" fill="#d9480f">6</text>
+    <text x="53" y="33" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1e3a8a">1</text>
+    <text x="56" y="61" font-family="sans-serif" font-size="18" font-weight="bold" fill="#c92a2a">7</text>
+    <text x="81" y="42" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b8a3e">8</text>
+    <text x="57" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+  <g transform="translate(160, 32)">
+    <use href="#cloud"/>
+    <text x="27" y="47" font-family="sans-serif" font-size="18" font-weight="bold" fill="#d9480f">5</text>
+    <text x="53" y="33" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b8a3e">2</text>
+    <text x="56" y="61" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6741d9">9</text>
+    <text x="81" y="42" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1e3a8a">3</text>
+    <text x="57" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+  <g transform="translate(298, 32)">
+    <use href="#cloud"/>
+    <text x="27" y="47" font-family="sans-serif" font-size="18" font-weight="bold" fill="#c92a2a">6</text>
+    <text x="53" y="33" font-family="sans-serif" font-size="18" font-weight="bold" fill="#d9480f">2</text>
+    <text x="56" y="61" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6741d9">7</text>
+    <text x="81" y="42" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b8a3e">4</text>
+    <text x="57" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+  <g transform="translate(436, 32)">
+    <use href="#cloud"/>
+    <text x="27" y="47" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6741d9">1</text>
+    <text x="53" y="33" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1e3a8a">3</text>
+    <text x="56" y="61" font-family="sans-serif" font-size="18" font-weight="bold" fill="#c92a2a">5</text>
+    <text x="81" y="42" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b8a3e">2</text>
+    <text x="57" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+  <g transform="translate(574, 32)">
+    <use href="#cloud"/>
+    <text x="19" y="48" font-family="sans-serif" font-size="17" font-weight="bold" fill="#0b7285">10</text>
+    <text x="54" y="33" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b8a3e">8</text>
+    <text x="56" y="61" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6741d9">7</text>
+    <text x="82" y="43" font-family="sans-serif" font-size="18" font-weight="bold" fill="#c92a2a">9</text>
+    <text x="57" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

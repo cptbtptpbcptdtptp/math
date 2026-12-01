@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 366" width="470" height="366">
+  <rect x="1" y="1" width="468" height="364" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="140,26 52,78 228,78" fill="#f48fb1" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="140" y1="78" x2="140" y2="290" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="64,88 64,112 90,112" fill="#ec008c" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="98,88 98,112 124,112" fill="#ec008c" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="156,88 156,112 182,112" fill="#ec008c" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="190,88 190,112 216,112" fill="#ec008c" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="264" cy="102" r="28" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 245,99 Q 252,108 261,100" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 158,176 Q 192,216 238,196" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 284,172 Q 354,205 362,148" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="264,130 208,300 288,300" fill="#bae6fd" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="264,130 288,300 318,300" fill="#ecfccb" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="244,310 210,340 244,340" fill="#fbcfe8" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="272,310 272,340 306,340" fill="#fbcfe8" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="344" y1="138" x2="392" y2="166" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="392,166 430,198 392,230 354,198" fill="#fef9c3" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="392" y1="166" x2="392" y2="230" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="354" y1="198" x2="430" y2="198" stroke="#0f172a" stroke-width="1.8"/>
+</svg>

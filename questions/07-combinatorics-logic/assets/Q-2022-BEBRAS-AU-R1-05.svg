@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" width="700" height="236">
+  <rect x="2" y="2" width="696" height="232" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="350" y="30" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#334155">10 瓶橙汁（每瓶共 8 格刻度，看清左右紧邻的瓶子！）</text>
+  <text x="57" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">1</text>
+  <rect x="47" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="34" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="37" y="197" width="40" height="14" rx="6" fill="#fb923c"/>
+  <line x1="40" y1="197" x2="52" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="183" x2="52" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="169" x2="52" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="155" x2="52" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="141" x2="52" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="127" x2="52" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="113" x2="52" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="99" x2="52" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="121" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">2</text>
+  <rect x="111" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="98" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="101" y="99" width="40" height="112" rx="6" fill="#fb923c"/>
+  <line x1="104" y1="197" x2="116" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="183" x2="116" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="169" x2="116" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="155" x2="116" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="141" x2="116" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="127" x2="116" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="113" x2="116" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="99" x2="116" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="185" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">3</text>
+  <rect x="175" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="162" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="165" y="183" width="40" height="28" rx="6" fill="#fb923c"/>
+  <line x1="168" y1="197" x2="180" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="183" x2="180" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="169" x2="180" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="155" x2="180" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="141" x2="180" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="127" x2="180" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="113" x2="180" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="168" y1="99" x2="180" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="249" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">4</text>
+  <rect x="239" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="226" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="229" y="169" width="40" height="42" rx="6" fill="#fb923c"/>
+  <line x1="232" y1="197" x2="244" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="183" x2="244" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="169" x2="244" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="155" x2="244" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="141" x2="244" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="127" x2="244" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="113" x2="244" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="232" y1="99" x2="244" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="313" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">5</text>
+  <rect x="303" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="290" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="293" y="155" width="40" height="56" rx="6" fill="#fb923c"/>
+  <line x1="296" y1="197" x2="308" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="183" x2="308" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="169" x2="308" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="155" x2="308" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="141" x2="308" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="127" x2="308" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="113" x2="308" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="296" y1="99" x2="308" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="377" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">6</text>
+  <rect x="367" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="354" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="357" y="183" width="40" height="28" rx="6" fill="#fb923c"/>
+  <line x1="360" y1="197" x2="372" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="183" x2="372" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="169" x2="372" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="155" x2="372" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="141" x2="372" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="127" x2="372" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="113" x2="372" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="360" y1="99" x2="372" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="441" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">7</text>
+  <rect x="431" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="418" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="421" y="127" width="40" height="84" rx="6" fill="#fb923c"/>
+  <line x1="424" y1="197" x2="436" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="183" x2="436" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="169" x2="436" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="155" x2="436" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="141" x2="436" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="127" x2="436" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="113" x2="436" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="424" y1="99" x2="436" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="505" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">8</text>
+  <rect x="495" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="482" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="485" y="113" width="40" height="98" rx="6" fill="#fb923c"/>
+  <line x1="488" y1="197" x2="500" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="183" x2="500" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="169" x2="500" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="155" x2="500" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="141" x2="500" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="127" x2="500" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="113" x2="500" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="488" y1="99" x2="500" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="569" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">9</text>
+  <rect x="559" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="546" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="549" y="169" width="40" height="42" rx="6" fill="#fb923c"/>
+  <line x1="552" y1="197" x2="564" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="183" x2="564" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="169" x2="564" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="155" x2="564" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="141" x2="564" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="127" x2="564" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="113" x2="564" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="552" y1="99" x2="564" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="633" y="62" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">10</text>
+  <rect x="623" y="70" width="20" height="16" rx="4" fill="#cffafe" stroke="#67e8f9" stroke-width="2"/>
+  <rect x="610" y="86" width="46" height="128" rx="12" fill="#cffafe" stroke="#67e8f9" stroke-width="2.5"/>
+  <rect x="613" y="99" width="40" height="112" rx="6" fill="#fb923c"/>
+  <line x1="616" y1="197" x2="628" y2="197" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="183" x2="628" y2="183" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="169" x2="628" y2="169" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="155" x2="628" y2="155" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="141" x2="628" y2="141" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="127" x2="628" y2="127" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="113" x2="628" y2="113" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="616" y1="99" x2="628" y2="99" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+  <rect x="1" y="1" width="678" height="308" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="340" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">海狸镇图书馆（借书从顶拿，还书放回最顶上）</text>
+<text x="190" y="56" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#DC2626">↓ 书堆最上面（周一初始顺序）</text>
+<rect x="34" y="68" width="312" height="38" rx="6" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="34" y="68" width="16" height="38" rx="4" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/>
+<text x="198" y="92" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">《夏洛的网》 (Charlotte's Web)</text>
+<rect x="34" y="112" width="312" height="38" rx="6" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="34" y="112" width="16" height="38" rx="4" fill="#38BDF8" stroke="#1E293B" stroke-width="1.5"/>
+<text x="198" y="136" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">《好奇的乔治》 (Curious George)</text>
+<rect x="34" y="156" width="312" height="38" rx="6" fill="#DCFCE7" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="34" y="156" width="16" height="38" rx="4" fill="#4ADE80" stroke="#1E293B" stroke-width="1.5"/>
+<text x="198" y="180" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">《狗狗快跑》 (Go, Dog, Go!)</text>
+<rect x="34" y="200" width="312" height="38" rx="6" fill="#ECFCCB" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="34" y="200" width="16" height="38" rx="4" fill="#A3E635" stroke="#1E293B" stroke-width="1.5"/>
+<text x="198" y="224" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">《霍比特人》 (The Hobbit)</text>
+<rect x="34" y="244" width="312" height="38" rx="6" fill="#CCFBF1" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="34" y="244" width="16" height="38" rx="4" fill="#14B8A6" stroke="#1E293B" stroke-width="1.5"/>
+<text x="198" y="268" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">《穿袜子的狐狸》 (Fox in Socks)</text>
+<rect x="380" y="52" width="268" height="238" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+<rect x="380" y="52" width="268" height="36" rx="8" fill="#1E293B"/>
+<text x="514" y="75" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">本周借还登记簿（按时间顺序）</text>
+<text x="396" y="114" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">1.</text>
+<text x="418" y="114" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">阿尔巴 (Alba)</text>
+<text x="530" y="114" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#2563EB">借书</text>
+<text x="396" y="143" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">2.</text>
+<text x="418" y="143" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">菲利克斯 (Felix)</text>
+<text x="530" y="143" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#2563EB">借书</text>
+<text x="396" y="172" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">3.</text>
+<text x="418" y="172" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">阿尔巴 (Alba)</text>
+<text x="530" y="172" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#16A34A">还书</text>
+<text x="396" y="201" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">4.</text>
+<text x="418" y="201" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">玛塔 (Marta)</text>
+<text x="530" y="201" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#2563EB">借书</text>
+<text x="396" y="230" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">5.</text>
+<text x="418" y="230" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">菲利克斯 (Felix)</text>
+<text x="530" y="230" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#16A34A">还书</text>
+<text x="396" y="259" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#475569">6.</text>
+<text x="418" y="259" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">卡托 (Cato)</text>
+<text x="530" y="259" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#DC2626">借书 → 借到哪本？</text>
+</svg>

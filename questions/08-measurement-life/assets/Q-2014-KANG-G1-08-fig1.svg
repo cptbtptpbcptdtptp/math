@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 344" width="600" height="344">
+  <rect x="1" y="1" width="598" height="342" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <marker id="arr-blk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <g id="ic-bee">
+      <ellipse cx="0" cy="-7" rx="5" ry="3.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+      <ellipse cx="4" cy="-7" rx="5" ry="3.5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+      <ellipse cx="0" cy="2" rx="10" ry="7" fill="#facc15" stroke="#1e293b" stroke-width="1.3"/>
+      <line x1="-3" y1="-4.5" x2="-3" y2="8.5" stroke="#1e293b" stroke-width="2.2"/>
+      <line x1="3" y1="-4.5" x2="3" y2="8.5" stroke="#1e293b" stroke-width="2.2"/>
+      <circle cx="-6" cy="1" r="1.3" fill="#1e293b"/>
+    </g>
+    <g id="ic-ladybird">
+      <circle cx="0" cy="-9" r="4" fill="#1e293b"/>
+      <ellipse cx="0" cy="2" rx="9" ry="10" fill="#ef4444" stroke="#1e293b" stroke-width="1.3"/>
+      <line x1="0" y1="-8" x2="0" y2="12" stroke="#1e293b" stroke-width="1.2"/>
+      <circle cx="-4" cy="0" r="1.6" fill="#1e293b"/><circle cx="-4" cy="6" r="1.6" fill="#1e293b"/>
+      <circle cx="4" cy="0" r="1.6" fill="#1e293b"/><circle cx="4" cy="6" r="1.6" fill="#1e293b"/>
+    </g>
+    <g id="ic-butterfly">
+      <ellipse cx="-6" cy="-4" rx="7" ry="5.5" fill="#fb923c" stroke="#9a3412" stroke-width="1.2"/>
+      <ellipse cx="6" cy="-4" rx="7" ry="5.5" fill="#fb923c" stroke="#9a3412" stroke-width="1.2"/>
+      <ellipse cx="-5" cy="5" rx="5.5" ry="4.5" fill="#facc15" stroke="#9a3412" stroke-width="1.2"/>
+      <ellipse cx="5" cy="5" rx="5.5" ry="4.5" fill="#facc15" stroke="#9a3412" stroke-width="1.2"/>
+      <ellipse cx="0" cy="1" rx="2" ry="8" fill="#1e293b"/>
+    </g>
+    <g id="ic-lion">
+      <circle cx="0" cy="0" r="10.5" fill="#b45309" stroke="#78350f" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="7" fill="#fbbf24"/>
+      <circle cx="-2.5" cy="-1.5" r="1.3" fill="#1e293b"/><circle cx="2.5" cy="-1.5" r="1.3" fill="#1e293b"/>
+      <polygon points="-2,1 2,1 0,3.5" fill="#78350f"/>
+    </g>
+    <g id="ic-frog">
+      <circle cx="-5" cy="-7" r="3.5" fill="#4ade80" stroke="#166534" stroke-width="1.2"/>
+      <circle cx="5" cy="-7" r="3.5" fill="#4ade80" stroke="#166534" stroke-width="1.2"/>
+      <circle cx="-5" cy="-7" r="1.3" fill="#111"/><circle cx="5" cy="-7" r="1.3" fill="#111"/>
+      <ellipse cx="0" cy="2" rx="10" ry="7.5" fill="#4ade80" stroke="#166534" stroke-width="1.3"/>
+      <path d="M-5,4 Q0,8 5,4" fill="none" stroke="#166534" stroke-width="1.3"/>
+    </g>
+    <g id="ic-caterpillar">
+      <circle cx="-8" cy="4" r="4.5" fill="#22c55e" stroke="#14532d" stroke-width="1.2"/>
+      <circle cx="-2" cy="5" r="4.5" fill="#4ade80" stroke="#14532d" stroke-width="1.2"/>
+      <circle cx="4" cy="3" r="4.5" fill="#22c55e" stroke="#14532d" stroke-width="1.2"/>
+      <circle cx="8" cy="-3" r="5" fill="#4ade80" stroke="#14532d" stroke-width="1.2"/>
+      <circle cx="9.5" cy="-4" r="1.2" fill="#111"/>
+    </g>
+    <g id="ic-ant-home">
+      <polygon points="-13,-3 0,-14 13,-3" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+      <rect x="-10" y="-3" width="20" height="14" fill="none" stroke="#b91c1c" stroke-width="1.4"/>
+      <circle cx="0" cy="-1" r="3" fill="#7f1d1d"/>
+      <circle cx="0" cy="4" r="2.8" fill="#7f1d1d"/>
+      <circle cx="0" cy="8.5" r="3.2" fill="#7f1d1d"/>
+    </g>
+  </defs>
+  <rect x="26" y="28" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="28" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="28" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="28" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="28" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="28" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="28" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="28" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="64" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="64" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="64" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="64" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="64" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="64" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="64" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="64" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="100" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="100" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="100" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="100" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="100" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="100" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="100" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="100" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="136" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="136" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="136" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="136" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="136" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="136" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="136" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="136" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="172" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="172" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="172" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="172" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="172" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="172" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="172" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="172" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="208" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="208" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="208" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="208" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="208" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="208" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="208" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="208" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="244" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="244" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="244" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="244" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="244" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="244" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="244" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="244" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="26" y="280" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="62" y="280" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="98" y="280" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="134" y="280" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="280" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="206" y="280" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="242" y="280" width="36" height="36" fill="#ffffff" stroke="#475569" stroke-width="1.2"/>
+  <rect x="278" y="280" width="36" height="36" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <line x1="50.0" y1="226.0" x2="144.0" y2="226.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-blk)"/>
+  <line x1="152.0" y1="220.0" x2="152.0" y2="126.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-blk)"/>
+  <line x1="158.0" y1="118.0" x2="252.0" y2="118.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-blk)"/>
+  <line x1="260.0" y1="112.0" x2="260.0" y2="90.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-blk)"/>
+  <use href="#ic-ant-home" transform="translate(44.0, 226.0)"/>
+  <use href="#ic-bee" transform="translate(80.0, 46.0)"/>
+  <use href="#ic-ladybird" transform="translate(260.0, 82.0)"/>
+  <use href="#ic-butterfly" transform="translate(296.0, 118.0)"/>
+  <use href="#ic-lion" transform="translate(188.0, 190.0)"/>
+  <use href="#ic-frog" transform="translate(260.0, 226.0)"/>
+  <use href="#ic-caterpillar" transform="translate(152.0, 262.0)"/>
+  <rect x="342" y="28" width="234" height="288" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="459" y="56" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">图例与选项</text>
+  <use href="#ic-ant-home" transform="translate(382, 84) scale(0.9)"/>
+  <text x="406" y="89" font-family="sans-serif" font-size="13" fill="#475569">蚂蚁的家（起点）</text>
+  <line x1="360" y1="108" x2="558" y2="108" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="366" y="141" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">(A)</text>
+  <use href="#ic-butterfly" transform="translate(422, 136) scale(0.95)"/>
+  <text x="454" y="141" font-family="sans-serif" font-size="14" fill="#334155">蝴蝶</text>
+  <text x="366" y="179" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">(B)</text>
+  <use href="#ic-bee" transform="translate(422, 174) scale(0.95)"/>
+  <text x="454" y="179" font-family="sans-serif" font-size="14" fill="#334155">蜜蜂</text>
+  <text x="366" y="217" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">(C)</text>
+  <use href="#ic-caterpillar" transform="translate(422, 212) scale(0.95)"/>
+  <text x="454" y="217" font-family="sans-serif" font-size="14" fill="#334155">毛毛虫</text>
+  <text x="366" y="255" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">(D)</text>
+  <use href="#ic-lion" transform="translate(422, 250) scale(0.95)"/>
+  <text x="454" y="255" font-family="sans-serif" font-size="14" fill="#334155">狮子</text>
+  <text x="366" y="293" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">(E)</text>
+  <use href="#ic-frog" transform="translate(422, 288) scale(0.95)"/>
+  <text x="454" y="293" font-family="sans-serif" font-size="14" fill="#334155">青蛙</text>
+</svg>

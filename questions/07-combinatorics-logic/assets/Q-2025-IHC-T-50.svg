@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 204" width="260" height="204">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="256" height="200" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="130" cy="95" r="70" fill="#FBCFE8" stroke="#0F172A" stroke-width="2.4"/>
+  <text x="130" y="186" text-anchor="middle" font-size="14" fill="#475569">在圆片上画 3 条直线</text>
+</svg>

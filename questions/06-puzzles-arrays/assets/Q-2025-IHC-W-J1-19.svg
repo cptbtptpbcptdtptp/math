@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 232" width="310" height="232">
+  <rect x="1" y="1" width="308" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="115" y="25" width="34" height="32" rx="4" fill="#fef3c7" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="132" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="bold" fill="#0f172a">B</text>
+  <text x="186" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">0</text>
+  <text x="240" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">8</text>
+  <text x="132" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">7</text>
+  <text x="186" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">9</text>
+  <rect x="223" y="71" width="34" height="32" rx="4" fill="#fef3c7" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="240" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="bold" fill="#0f172a">D</text>
+  <text x="78" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">+</text>
+  <text x="132" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">3</text>
+  <rect x="169" y="117" width="34" height="32" rx="4" fill="#fef3c7" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="186" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="bold" fill="#0f172a">C</text>
+  <text x="240" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">6</text>
+  <line x1="50" y1="164" x2="268" y2="164" stroke="#0f172a" stroke-width="2.4"/>
+  <rect x="61" y="177" width="34" height="32" rx="4" fill="#fef3c7" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="78" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="bold" fill="#0f172a">A</text>
+  <text x="132" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">3</text>
+  <text x="186" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">4</text>
+  <text x="240" y="202" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#0f172a">1</text>
+</svg>

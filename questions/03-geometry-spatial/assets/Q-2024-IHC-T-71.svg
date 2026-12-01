@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <rect x="0" y="0" width="460" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="66" y="26" width="82" height="82" fill="#fde68a" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="101" y="56" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#334155" font-family="PingFang SC, sans-serif">小鼠</text>
+  <text x="140" y="92" text-anchor="end" dominant-baseline="central" font-size="24" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+  <rect x="66" y="108" width="82" height="82" fill="#fed7aa" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="101" y="138" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#334155" font-family="PingFang SC, sans-serif">小牛</text>
+  <text x="140" y="174" text-anchor="end" dominant-baseline="central" font-size="24" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+  <rect x="148" y="108" width="82" height="82" fill="#fbcfe8" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="183" y="138" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#334155" font-family="PingFang SC, sans-serif">小羊</text>
+  <text x="222" y="174" text-anchor="end" dominant-baseline="central" font-size="24" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+  <rect x="230" y="108" width="82" height="82" fill="#fecdd3" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="265" y="138" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#334155" font-family="PingFang SC, sans-serif">小猪</text>
+  <text x="304" y="174" text-anchor="end" dominant-baseline="central" font-size="24" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">D</text>
+  <rect x="312" y="108" width="82" height="82" fill="#fed7aa" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="347" y="138" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#334155" font-family="PingFang SC, sans-serif">松鼠</text>
+  <text x="386" y="174" text-anchor="end" dominant-baseline="central" font-size="24" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">E</text>
+  <rect x="230" y="190" width="82" height="82" fill="#e0e7ff" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="265" y="220" text-anchor="middle" dominant-baseline="central" font-size="18" font-weight="600" fill="#334155" font-family="PingFang SC, sans-serif">小兔</text>
+  <text x="304" y="256" text-anchor="end" dominant-baseline="central" font-size="24" font-weight="800" fill="#0f172a" font-family="Arial, sans-serif">F</text>
+</svg>

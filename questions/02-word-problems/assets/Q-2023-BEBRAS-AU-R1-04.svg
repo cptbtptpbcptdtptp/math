@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 272" width="640" height="272">
+  <rect x="2" y="2" width="636" height="268" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="320" y="32" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">糖果筒装填问题（只能从最上面放进和取出）</text>
+  <rect x="28" y="54" width="356" height="196" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="206" y="82" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">小布想按下面顺序依次吃掉 5 颗糖：</text>
+  <polygon points="64,121 77,144 51,144" fill="#22C55E" stroke="#15803D" stroke-width="1.8"/>
+  <text x="64" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">① 绿三角</text>
+  <text x="99" y="139" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#94A3B8">→</text>
+  <polygon points="135.0,120.5 138.5,129.1 147.8,129.8 140.7,135.9 142.9,144.9 135.0,140.0 127.1,144.9 129.3,135.9 122.2,129.8 131.5,129.1" fill="#2DD4BF" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="135" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">② 青星</text>
+  <text x="170" y="139" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#94A3B8">→</text>
+  <rect x="195" y="123" width="22" height="22" rx="3" fill="#FACC15" stroke="#A16207" stroke-width="1.8"/>
+  <text x="206" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">③ 黄方</text>
+  <text x="241" y="139" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#94A3B8">→</text>
+  <circle cx="277" cy="134" r="12" fill="#EF4444" stroke="#991B1B" stroke-width="1.8"/>
+  <circle cx="277" cy="134" r="5" fill="#7F1D1D"/>
+  <text x="277" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">④ 红圈</text>
+  <text x="312" y="139" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#94A3B8">→</text>
+  <polygon points="348.0,121.5 359.9,130.1 355.3,144.1 340.7,144.1 336.1,130.1" fill="#7C3AED" stroke="#4C1D95" stroke-width="1.8"/>
+  <text x="348" y="170" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">⑤ 紫五边形</text>
+  <text x="206" y="206" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#475569">（第 1 颗最先吃，第 5 颗最后吃）</text>
+  <text x="206" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0369A1">规则：糖果筒细长，后放进去的糖会压在先放的上面！</text>
+  <rect x="396" y="54" width="228" height="196" rx="10" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.5"/>
+  <rect x="408" y="70" width="28" height="16" rx="3" transform="rotate(-22 422 78)" fill="#881337" stroke="#4C0519" stroke-width="1.4"/>
+  <path d="M 440 86 L 440 230 Q 440 238 448 238 L 484 238 Q 492 238 492 230 L 492 86" fill="#F472B6" fill-opacity="0.28" stroke="#BE185D" stroke-width="3"/>
+  <circle cx="466" cy="104" r="4.5" fill="#BE185D" fill-opacity="0.45"/>
+  <circle cx="466" cy="132" r="4.5" fill="#BE185D" fill-opacity="0.45"/>
+  <circle cx="466" cy="160" r="4.5" fill="#BE185D" fill-opacity="0.45"/>
+  <circle cx="466" cy="188" r="4.5" fill="#BE185D" fill-opacity="0.45"/>
+  <circle cx="466" cy="216" r="4.5" fill="#BE185D" fill-opacity="0.45"/>
+  <text x="502" y="106" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9F1239">← 筒口（最先倒出）</text>
+  <text x="502" y="224" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9F1239">← 筒底（最先放入）</text>
+</svg>

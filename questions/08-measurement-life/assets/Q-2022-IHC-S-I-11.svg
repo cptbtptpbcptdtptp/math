@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 396" width="590" height="396">
+  <rect x="2" y="2" width="586" height="392" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 95.0,234.0 L 271.0,234.0 L 271.0,318.0 L 183.0,318.0 L 183.0,150.0 L 315.0,150.0 L 315.0,108.0 L 139.0,108.0 L 139.0,360.0 L 359.0,360.0 L 359.0,192.0 L 491.0,192.0 L 491.0,276.0 L 403.0,276.0 L 403.0,339.0 L 535.0,339.0 L 535.0,234.0 L 447.0,234.0 L 447.0,66.0" fill="none" stroke="#1E293B" stroke-width="18" stroke-linejoin="miter" stroke-linecap="square"/>
+  <path d="M 95.0,234.0 L 271.0,234.0 L 271.0,318.0 L 183.0,318.0 L 183.0,150.0 L 315.0,150.0 L 315.0,108.0 L 139.0,108.0 L 139.0,360.0 L 359.0,360.0 L 359.0,192.0 L 491.0,192.0 L 491.0,276.0 L 403.0,276.0 L 403.0,339.0 L 535.0,339.0 L 535.0,234.0 L 447.0,234.0 L 447.0,66.0" fill="none" stroke="#FEF9C3" stroke-width="13" stroke-linejoin="miter" stroke-linecap="square"/>
+  <path d="M 163.2,234.0 L 202.8,234.0" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="butt"/>
+  <path d="M 163.2,234.0 L 202.8,234.0" fill="none" stroke="#FEF9C3" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M 139.0,215.1 L 139.0,252.9" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="butt"/>
+  <path d="M 139.0,215.1 L 139.0,252.9" fill="none" stroke="#FEF9C3" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M 427.2,192.0 L 466.8,192.0" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="butt"/>
+  <path d="M 427.2,192.0 L 466.8,192.0" fill="none" stroke="#FEF9C3" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M 491.0,215.1 L 491.0,252.9" fill="none" stroke="#1E293B" stroke-width="18" stroke-linecap="butt"/>
+  <path d="M 491.0,215.1 L 491.0,252.9" fill="none" stroke="#FEF9C3" stroke-width="13" stroke-linecap="butt"/>
+  <line x1="86" y1="225" x2="86" y2="243" stroke="#FFFFFF" stroke-width="5"/>
+  <line x1="438" y1="57" x2="456" y2="57" stroke="#FFFFFF" stroke-width="5"/>
+  <text x="48" y="222" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#1E293B">入口</text>
+  <line x1="36" y1="234" x2="72" y2="234" stroke="#1E293B" stroke-width="2.6"/>
+  <polygon points="78,234 67,228 67,240" fill="#1E293B"/>
+  <text x="489" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#1E293B">出口</text>
+  <line x1="447" y1="54" x2="447" y2="24" stroke="#1E293B" stroke-width="2.6"/>
+  <polygon points="447,18 441,29 453,29" fill="#1E293B"/>
+</svg>

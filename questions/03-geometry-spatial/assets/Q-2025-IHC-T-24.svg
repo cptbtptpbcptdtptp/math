@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" width="500" height="260">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="496" height="256" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="24" y="20" width="452" height="220" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.4"/>
+  <rect x="52" y="96" width="38" height="38" transform="rotate(45 71 115)" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <rect x="190" y="34" width="28" height="28" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <rect x="404" y="182" width="36" height="36" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="50,36 86,36 68,68" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="104,90 124,56 144,90" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="48,184 48,220 120,220" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="222,190 222,212 260,212" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="282,222 302,188 322,222" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="338,162 374,162 356,196" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <rect x="108" y="136" width="16" height="38" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <rect x="148" y="136" width="16" height="78" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <rect x="308" y="48" width="44" height="16" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <rect x="372" y="42" width="66" height="24" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="250" cy="102" r="27" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="274" cy="164" r="12" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="348" cy="110" r="10" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="422" cy="126" r="22" fill="#FBCFE8" stroke="#1E293B" stroke-width="2"/>
+</svg>

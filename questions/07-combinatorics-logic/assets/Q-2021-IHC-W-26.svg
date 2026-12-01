@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 304" width="340" height="304">
+  <rect x="2" y="2" width="336" height="300" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40.0" y="22.0" width="161.2" height="260.0" fill="#FB923C" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="40.0" y="87.0" width="96.2" height="130.0" fill="#22C55E" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="92.0" y="146.8" width="208.0" height="135.2" fill="#2563EB" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="136.2" y="146.8" width="163.8" height="104.0" fill="#FDE047" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="201.2" y="22.0" width="98.8" height="169.0" fill="#EF4444" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="261.0" y="22.0" width="39.0" height="62.4" fill="#F472B6" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="40.0" y="22.0" width="260.0" height="260.0" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+  <circle cx="112.8" cy="55.8" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="112.8" y="61.3" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">①</text>
+  <circle cx="66.0" cy="250.8" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="66.0" y="256.3" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">①</text>
+  <circle cx="68.6" cy="118.2" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="68.6" y="123.7" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">②</text>
+  <circle cx="112.8" cy="245.6" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="112.8" y="251.1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">③</text>
+  <circle cx="196.0" cy="214.4" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="196.0" y="219.9" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">④</text>
+  <circle cx="237.6" cy="115.6" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="237.6" y="121.1" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">⑤</text>
+  <circle cx="280.5" cy="55.8" r="12" fill="#FFFFFF" fill-opacity="0.88" stroke="#0F172A" stroke-width="1.4"/>
+  <text x="280.5" y="61.3" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">⑥</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" width="280" height="210">
+  <rect x="1" y="1" width="278" height="208" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="32" font-weight="600" fill="#0F172A" text-anchor="middle">
+    <text x="108" y="64">我</text>
+    <text x="156" y="64">爱</text>
+    <text x="204" y="64">4</text>
+    <text x="64" y="114">−</text>
+    <text x="156" y="114">学</text>
+    <text x="204" y="114">数</text>
+    <text x="204" y="172">学</text>
+  </g>
+  <line x1="48" y1="130" x2="232" y2="130" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

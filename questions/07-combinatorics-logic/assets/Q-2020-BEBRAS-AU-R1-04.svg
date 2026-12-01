@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="678" height="378" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="340" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">天气海狸的烟雾信号密码表与收到的信号</text>
+  <rect x="32" y="48" width="416" height="306" rx="10" fill="#F8FAFC" stroke="#0369A1" stroke-width="1.8"/>
+  <rect x="32" y="48" width="416" height="38" rx="10" fill="#0369A1"/>
+  <rect x="32" y="74" width="416" height="12" fill="#0369A1"/>
+  <text x="84" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">雷暴</text>
+  <rect x="42" y="96" width="84" height="248" rx="10" fill="#60A5FA"/>
+  <path d="M 56 137 L 112 137 C 119 137 119 123 108 122 C 106 111 90 108 82 114 C 74 108 60 113 60 123 C 50 124 50 137 56 137 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 56 184 L 112 184 C 119 184 119 170 108 169 C 106 158 90 155 82 161 C 74 155 60 160 60 170 C 50 171 50 184 56 184 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 56 231 L 112 231 C 119 231 119 217 108 216 C 106 205 90 202 82 208 C 74 202 60 207 60 217 C 50 218 50 231 56 231 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 56 278 L 112 278 C 119 278 119 264 108 263 C 106 252 90 249 82 255 C 74 249 60 254 60 264 C 50 265 50 278 56 278 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 56 325 L 112 325 C 119 325 119 311 108 310 C 106 299 90 296 82 302 C 74 296 60 301 60 311 C 50 312 50 325 56 325 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="136" y1="48" x2="136" y2="354" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="188" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">小雨</text>
+  <rect x="146" y="96" width="84" height="248" rx="10" fill="#60A5FA"/>
+  <path d="M 160 137 L 216 137 C 223 137 223 123 212 122 C 210 111 194 108 186 114 C 178 108 164 113 164 123 C 154 124 154 137 160 137 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 175 179 L 201 179 C 205 179 205 171 199 170 C 198 164 189 163 186 167 C 182 164 176 167 176 172 C 171 172 171 179 175 179 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 160 231 L 216 231 C 223 231 223 217 212 216 C 210 205 194 202 186 208 C 178 202 164 207 164 217 C 154 218 154 231 160 231 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 175 273 L 201 273 C 205 273 205 265 199 264 C 198 258 189 257 186 261 C 182 258 176 261 176 266 C 171 266 171 273 175 273 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 175 320 L 201 320 C 205 320 205 312 199 311 C 198 305 189 304 186 308 C 182 305 176 308 176 313 C 171 313 171 320 175 320 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="240" y1="48" x2="240" y2="354" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="292" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">多云</text>
+  <rect x="250" y="96" width="84" height="248" rx="10" fill="#60A5FA"/>
+  <path d="M 279 132 L 305 132 C 309 132 309 124 303 123 C 302 117 293 116 290 120 C 286 117 280 120 280 125 C 275 125 275 132 279 132 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 264 184 L 320 184 C 327 184 327 170 316 169 C 314 158 298 155 290 161 C 282 155 268 160 268 170 C 258 171 258 184 264 184 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 279 226 L 305 226 C 309 226 309 218 303 217 C 302 211 293 210 290 214 C 286 211 280 214 280 219 C 275 219 275 226 279 226 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 264 278 L 320 278 C 327 278 327 264 316 263 C 314 252 298 249 290 255 C 282 249 268 254 268 264 C 258 265 258 278 264 278 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 279 320 L 305 320 C 309 320 309 312 303 311 C 302 305 293 304 290 308 C 286 305 280 308 280 313 C 275 313 275 320 279 320 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="344" y1="48" x2="344" y2="354" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="396" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">晴天</text>
+  <rect x="354" y="96" width="84" height="248" rx="10" fill="#60A5FA"/>
+  <path d="M 383 132 L 409 132 C 413 132 413 124 407 123 C 406 117 397 116 394 120 C 390 117 384 120 384 125 C 379 125 379 132 383 132 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 383 179 L 409 179 C 413 179 413 171 407 170 C 406 164 397 163 394 167 C 390 164 384 167 384 172 C 379 172 379 179 383 179 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 383 226 L 409 226 C 413 226 413 218 407 217 C 406 211 397 210 394 214 C 390 211 384 214 384 219 C 379 219 379 226 383 226 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 383 273 L 409 273 C 413 273 413 265 407 264 C 406 258 397 257 394 261 C 390 258 384 261 384 266 C 379 266 379 273 383 273 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 368 325 L 424 325 C 431 325 431 311 420 310 C 418 299 402 296 394 302 C 386 296 372 301 372 311 C 362 312 362 325 368 325 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <rect x="492" y="48" width="156" height="306" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="570" y="73" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">收到的信号</text>
+  <text x="570" y="91" text-anchor="middle" font-size="11.5" fill="#B45309">（恰好错发了 1 朵云）</text>
+  <rect x="516" y="102" width="108" height="240" rx="10" fill="#3B82F6"/>
+  <path d="M 557 136 L 583 136 C 587 136 587 128 581 127 C 580 121 571 120 568 124 C 564 121 558 124 558 129 C 553 129 553 136 557 136 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 542 187 L 598 187 C 605 187 605 173 594 172 C 592 161 576 158 568 164 C 560 158 546 163 546 173 C 536 174 536 187 542 187 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 542 233 L 598 233 C 605 233 605 219 594 218 C 592 207 576 204 568 210 C 560 204 546 209 546 219 C 536 220 536 233 542 233 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 542 279 L 598 279 C 605 279 605 265 594 264 C 592 253 576 250 568 256 C 560 250 546 255 546 265 C 536 266 536 279 542 279 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 557 320 L 583 320 C 587 320 587 312 581 311 C 580 305 571 304 568 308 C 564 305 558 308 558 313 C 553 313 553 320 557 320 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+</svg>

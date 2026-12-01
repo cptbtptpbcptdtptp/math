@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270">
+  <rect x="2" y="2" width="756" height="266" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="278" y="54" text-anchor="end" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">掉落的碎片：</text>
+  <polygon points="333.1,26.0 337.6,49.6 329.3,51.3 335.5,69.8 306.2,64.8 318.0,48.7 305.7,45.8" fill="#115e59" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="329.1,21.0 333.6,44.6 325.3,46.3 331.5,64.8 302.2,59.8 314.0,43.7 301.7,40.8" fill="#14b8a6" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="30" y1="84" x2="730" y2="84" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <ellipse cx="38" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="134" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="86" cy="210" rx="34" ry="11" fill="#115e59"/>
+  <path d="M 48 124 C 32 156 38 198 54 208 Q 86 218 118 208 C 134 198 140 156 124 124 Z" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6"/>
+  <path d="M 86 124 L 124 124 C 140 156 134 198 118 208 Q 102 213 86 213 Z" fill="#0d9488" opacity="0.35"/>
+  <ellipse cx="86" cy="124" rx="38" ry="13" fill="#134e4a" stroke="#0f766e" stroke-width="1.6"/>
+  <polygon points="78.0,149.0 102.0,164.0 94.0,185.0 85.0,175.0 85.0,188.0 73.0,191.0 78.0,179.0 67.0,167.0" fill="#0f172a"/>
+  <text x="86" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">A</text>
+  <ellipse cx="184" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="280" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="232" cy="210" rx="34" ry="11" fill="#115e59"/>
+  <path d="M 194 124 C 178 156 184 198 200 208 Q 232 218 264 208 C 280 198 286 156 270 124 Z" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6"/>
+  <path d="M 232 124 L 270 124 C 286 156 280 198 264 208 Q 248 213 232 213 Z" fill="#0d9488" opacity="0.35"/>
+  <ellipse cx="232" cy="124" rx="38" ry="13" fill="#134e4a" stroke="#0f766e" stroke-width="1.6"/>
+  <polygon points="246.7,186.3 225.2,178.8 227.7,171.2 209.5,167.4 227.6,145.7 235.2,163.1 243.4,154.3" fill="#0f172a"/>
+  <text x="232" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">B</text>
+  <ellipse cx="332" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="428" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="380" cy="210" rx="34" ry="11" fill="#115e59"/>
+  <path d="M 342 124 C 326 156 332 198 348 208 Q 380 218 412 208 C 428 198 434 156 418 124 Z" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6"/>
+  <path d="M 380 124 L 418 124 C 434 156 428 198 412 208 Q 396 213 380 213 Z" fill="#0d9488" opacity="0.35"/>
+  <ellipse cx="380" cy="124" rx="38" ry="13" fill="#134e4a" stroke="#0f766e" stroke-width="1.6"/>
+  <polygon points="367.0,152.0 377.0,163.0 396.0,161.0 390.0,174.0 399.0,177.0 391.0,192.0 363.0,174.0 375.0,171.0 365.0,165.0" fill="#0f172a"/>
+  <text x="380" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">C</text>
+  <ellipse cx="480" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="576" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="528" cy="210" rx="34" ry="11" fill="#115e59"/>
+  <path d="M 490 124 C 474 156 480 198 496 208 Q 528 218 560 208 C 576 198 582 156 566 124 Z" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6"/>
+  <path d="M 528 124 L 566 124 C 582 156 576 198 560 208 Q 544 213 528 213 Z" fill="#0d9488" opacity="0.35"/>
+  <ellipse cx="528" cy="124" rx="38" ry="13" fill="#134e4a" stroke="#0f766e" stroke-width="1.6"/>
+  <polygon points="516.0,151.0 547.0,159.0 533.0,174.0 543.0,182.0 527.0,189.0 511.0,174.0 526.0,167.0" fill="#0f172a"/>
+  <text x="528" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">D</text>
+  <ellipse cx="626" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="722" cy="144" rx="15" ry="7" fill="none" stroke="#0d9488" stroke-width="5.5"/>
+  <ellipse cx="674" cy="210" rx="34" ry="11" fill="#115e59"/>
+  <path d="M 636 124 C 620 156 626 198 642 208 Q 674 218 706 208 C 722 198 728 156 712 124 Z" fill="#14b8a6" stroke="#0f766e" stroke-width="1.6"/>
+  <path d="M 674 124 L 712 124 C 728 156 722 198 706 208 Q 690 213 674 213 Z" fill="#0d9488" opacity="0.35"/>
+  <ellipse cx="674" cy="124" rx="38" ry="13" fill="#134e4a" stroke="#0f766e" stroke-width="1.6"/>
+  <polygon points="661.0,153.0 678.0,151.0 680.0,168.0 691.0,163.0 696.0,176.0 682.0,177.0 676.0,190.0 667.0,180.0 655.0,189.0" fill="#0f172a"/>
+  <text x="674" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">E</text>
+</svg>

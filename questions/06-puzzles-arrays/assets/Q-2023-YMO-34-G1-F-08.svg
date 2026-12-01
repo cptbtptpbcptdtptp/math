@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 272" width="280" height="272">
+  <rect x="1" y="1" width="278" height="270" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="38" y="34" width="204" height="204" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.4"/>
+  <line x1="106" y1="34" x2="106" y2="238" stroke="#0F172A" stroke-width="2"/>
+  <line x1="38" y1="102" x2="242" y2="102" stroke="#0F172A" stroke-width="2"/>
+  <line x1="174" y1="34" x2="174" y2="238" stroke="#0F172A" stroke-width="2"/>
+  <line x1="38" y1="170" x2="242" y2="170" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="140.0,55.0 153.9,79.0 126.1,79.0" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="140.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">6</text>
+  <text x="208.0" y="145.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">4</text>
+  <text x="72.0" y="213.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0F172A">3</text>
+  <polygon points="140.0,188.0 144.0,198.5 155.2,199.1 146.5,206.1 149.4,216.9 140.0,210.8 130.6,216.9 133.5,206.1 124.8,199.1 136.0,198.5" fill="#0F172A"/>
+</svg>

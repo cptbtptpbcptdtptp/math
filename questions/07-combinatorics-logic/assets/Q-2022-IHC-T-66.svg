@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 148" width="610" height="148">
+  <rect x="1" y="1" width="608" height="146" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="25" y1="28" x2="585" y2="28" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="65" y1="28" x2="65" y2="74" stroke="#475569" stroke-width="2"/>
+  <line x1="145" y1="28" x2="145" y2="74" stroke="#475569" stroke-width="2"/>
+  <line x1="225" y1="28" x2="225" y2="74" stroke="#475569" stroke-width="2"/>
+  <line x1="305" y1="28" x2="305" y2="74" stroke="#475569" stroke-width="2"/>
+  <line x1="385" y1="28" x2="385" y2="74" stroke="#475569" stroke-width="2"/>
+  <line x1="465" y1="28" x2="465" y2="74" stroke="#475569" stroke-width="2"/>
+  <line x1="545" y1="28" x2="545" y2="74" stroke="#475569" stroke-width="2"/>
+  <polygon points="65,74 89,98 65,122 41,98" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <text x="65" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>12</text>
+  <circle cx="145" cy="98" r="22" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <text x="145" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>14</text>
+  <polygon points="225.0,73.0 231.5,89.1 248.8,90.3 235.5,101.4 239.7,118.2 225.0,109.0 210.3,118.2 214.5,101.4 201.2,90.3 218.5,89.1" fill="#dbeafe" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="285" y="78" width="40" height="40" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <text x="305" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>18</text>
+  <path d="M 363,80 Q 375,73 385,80 T 407,80 L 407,116 Q 395,123 385,116 T 363,116 Z" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <text x="385" y="105" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>20</text>
+  <polygon points="488.0,98.0 476.5,117.9 453.5,117.9 442.0,98.0 453.5,78.1 476.5,78.1" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <path d="M 535,88 C 533,70 557,70 555,88 C 573,86 573,110 555,108 C 557,126 533,126 535,108 C 517,110 517,86 535,88 Z" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <text x="545" y="106" text-anchor="middle" font-size="24" font-weight="800" fill="#dc2626" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>?</text>
+</svg>

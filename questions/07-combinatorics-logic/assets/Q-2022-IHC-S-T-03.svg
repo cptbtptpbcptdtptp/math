@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" width="760" height="195">
+  <rect x="2" y="2" width="756" height="191" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M 69 32 Q 44 68 40 102 L 69 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 75 28 Q 106 62 108 102 L 75 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="72" y1="26" x2="72" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="36,110 108,110 96,134 48,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="57" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="67" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="77" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="87" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="89" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">31</text>
+  <text x="72" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">A</text>
+  <path d="M 171 32 Q 146 68 142 102 L 171 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 177 28 Q 208 62 210 102 L 177 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="174" y1="26" x2="174" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="138,110 210,110 198,134 150,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="159" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="169" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="179" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="189" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="191" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">27</text>
+  <text x="174" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">B</text>
+  <path d="M 273 32 Q 248 68 244 102 L 273 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 279 28 Q 310 62 312 102 L 279 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="276" y1="26" x2="276" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="240,110 312,110 300,134 252,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="261" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="271" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="281" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="291" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="293" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">25</text>
+  <text x="276" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">C</text>
+  <path d="M 375 32 Q 350 68 346 102 L 375 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 381 28 Q 412 62 414 102 L 381 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="378" y1="26" x2="378" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="342,110 414,110 402,134 354,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="363" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="373" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="383" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="393" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="395" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">19</text>
+  <text x="378" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">D</text>
+  <path d="M 477 32 Q 452 68 448 102 L 477 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 483 28 Q 514 62 516 102 L 483 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="480" y1="26" x2="480" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="444,110 516,110 504,134 456,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="465" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="475" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="485" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="495" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="497" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">15</text>
+  <text x="480" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">E</text>
+  <path d="M 579 32 Q 554 68 550 102 L 579 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 585 28 Q 616 62 618 102 L 585 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="582" y1="26" x2="582" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="546,110 618,110 606,134 558,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="567" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="577" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="587" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="597" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="599" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">11</text>
+  <text x="582" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">F</text>
+  <path d="M 681 32 Q 656 68 652 102 L 681 102 Z" fill="#f97316" stroke="#c2410c" stroke-width="1.4"/>
+  <path d="M 687 28 Q 718 62 720 102 L 687 102 Z" fill="#ea580c" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="684" y1="26" x2="684" y2="112" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="648,110 720,110 708,134 660,134" fill="#0d9488" stroke="#115e59" stroke-width="1.5"/>
+  <circle cx="669" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="679" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="689" cy="122" r="2.6" fill="#ffffff"/>
+  <circle cx="699" cy="122" r="2.6" fill="#ffffff"/>
+  <text x="701" y="89" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">7</text>
+  <text x="684" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">G</text>
+</svg>

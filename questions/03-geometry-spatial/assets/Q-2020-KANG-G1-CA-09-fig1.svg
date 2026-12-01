@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 215" width="680" height="215">
+  <rect x="0.5" y="0.5" width="679" height="214" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <defs>
+    <g id="c-y">
+      <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#FEF08A" stroke="#713F12" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="-19,-11 0,0 0,22 -19,11" fill="#FACC15" stroke="#713F12" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="0,0 19,-11 19,11 0,22" fill="#EAB308" stroke="#713F12" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+    <g id="c-o">
+      <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#FED7AA" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="-19,-11 0,0 0,22 -19,11" fill="#FB923C" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="0,0 19,-11 19,11 0,22" fill="#EA580C" stroke="#7C2D12" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+    <g id="c-r">
+      <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#FECACA" stroke="#7F1D1D" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="-19,-11 0,0 0,22 -19,11" fill="#F87171" stroke="#7F1D1D" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="0,0 19,-11 19,11 0,22" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+    <g id="c-p">
+      <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#E9D5FF" stroke="#581C87" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="-19,-11 0,0 0,22 -19,11" fill="#C084FC" stroke="#581C87" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="0,0 19,-11 19,11 0,22" fill="#9333EA" stroke="#581C87" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+    <g id="c-g">
+      <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#BBF7D0" stroke="#14532D" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="-19,-11 0,0 0,22 -19,11" fill="#4ADE80" stroke="#14532D" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="0,0 19,-11 19,11 0,22" fill="#16A34A" stroke="#14532D" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g transform="translate(72, 134)">
+    <use href="#c-y" transform="translate(0, 0)"/>
+    <use href="#c-y" transform="translate(19, 11)"/>
+    <use href="#c-y" transform="translate(-19, 11)"/>
+    <use href="#c-y" transform="translate(19, -11)"/>
+    <use href="#c-y" transform="translate(19, -33)"/>
+    <use href="#c-y" transform="translate(19, -55)"/>
+    <text x="0" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">(A)</text>
+  </g>
+  <g transform="translate(204, 126)">
+    <use href="#c-o" transform="translate(0, 0)"/>
+    <use href="#c-o" transform="translate(19, 11)"/>
+    <use href="#c-o" transform="translate(19, -11)"/>
+    <use href="#c-o" transform="translate(19, -33)"/>
+    <use href="#c-o" transform="translate(38, 22)"/>
+    <use href="#c-o" transform="translate(0, 22)"/>
+    <text x="0" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">(B)</text>
+  </g>
+  <g transform="translate(342, 126)">
+    <use href="#c-r" transform="translate(19, 11)"/>
+    <use href="#c-r" transform="translate(-19, 11)"/>
+    <use href="#c-r" transform="translate(19, -11)"/>
+    <use href="#c-r" transform="translate(38, 22)"/>
+    <use href="#c-r" transform="translate(0, 22)"/>
+    <use href="#c-r" transform="translate(19, 33)"/>
+    <text x="0" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">(C)</text>
+  </g>
+  <g transform="translate(476, 126)">
+    <use href="#c-p" transform="translate(19, 11)"/>
+    <use href="#c-p" transform="translate(-19, 11)"/>
+    <use href="#c-p" transform="translate(19, -11)"/>
+    <use href="#c-p" transform="translate(0, 22)"/>
+    <use href="#c-p" transform="translate(0, 0)"/>
+    <use href="#c-p" transform="translate(19, 33)"/>
+    <text x="0" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">(D)</text>
+  </g>
+  <g transform="translate(606, 134)">
+    <use href="#c-g" transform="translate(0, 0)"/>
+    <use href="#c-g" transform="translate(19, 11)"/>
+    <use href="#c-g" transform="translate(19, -11)"/>
+    <use href="#c-g" transform="translate(19, -33)"/>
+    <use href="#c-g" transform="translate(19, -55)"/>
+    <use href="#c-g" transform="translate(38, 22)"/>
+    <use href="#c-g" transform="translate(0, 22)"/>
+    <text x="0" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="middle">(E)</text>
+  </g>
+</svg>

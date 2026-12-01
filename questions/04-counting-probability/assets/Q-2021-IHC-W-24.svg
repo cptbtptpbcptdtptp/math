@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 244" width="580" height="244">
+  <rect x="2" y="2" width="576" height="240" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="74" y="30" width="168" height="168" fill="#60A5FA" stroke="#0F172A" stroke-width="2.2"/>
+  <polygon points="158.0,30 242,114.0 158.0,198 74,114.0" fill="#93C5FD" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="116.0" y="72.0" width="84.0" height="84.0" fill="#60A5FA" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="158.0" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155">左图</text>
+  <polygon points="372.0,114.0 299.3,72.0 299.3,156.0" fill="#F87171" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="372.0,30.0 372.0,198.0 517.5,114.0" fill="#F87171" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="372.0" y1="114.0" x2="444.7" y2="72.0" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="372.0" y1="114.0" x2="444.7" y2="156.0" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="444.7" y1="72.0" x2="444.7" y2="156.0" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="408.4" y="226" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155">右图</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 140" width="620" height="140">
+  <rect x="0" y="0" width="620" height="140" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="30" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="30" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="58.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">R</text>
+  <text x="58.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">*</text>
+  <rect x="86" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="86" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="114.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">I</text>
+  <text x="114.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">@</text>
+  <rect x="142" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="142" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="170.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">N</text>
+  <text x="170.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">#</text>
+  <rect x="198" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="198" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="226.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">G</text>
+  <text x="226.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">$</text>
+  <rect x="254" y="24" width="56" height="46" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <rect x="254" y="70" width="56" height="46" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <rect x="310" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="310" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="338.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">K</text>
+  <text x="338.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">!</text>
+  <rect x="366" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="366" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="394.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">A</text>
+  <text x="394.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">%</text>
+  <rect x="422" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="422" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="450.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">R</text>
+  <text x="450.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">*</text>
+  <rect x="478" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="478" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="506.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">L</text>
+  <text x="506.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">?</text>
+  <rect x="534" y="24" width="56" height="46" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="534" y="70" width="56" height="46" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="562.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">O</text>
+  <text x="562.0" y="101" text-anchor="middle" font-family="monospace, sans-serif" font-size="24" font-weight="bold" fill="#dc2626">+</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+  <rect x="1" y="1" width="398" height="208" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="50,76 106,34 346,34 290,76" fill="#f0f9ff" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="290,76 346,34 346,134 290,176" fill="#e0f2fe" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="50" y="76" width="240" height="100" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="110" y1="76" x2="110" y2="176" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="110" y1="76" x2="166" y2="34" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="170" y1="76" x2="170" y2="176" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="170" y1="76" x2="226" y2="34" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="230" y1="76" x2="230" y2="176" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="230" y1="76" x2="286" y2="34" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="50" y1="126.0" x2="290" y2="126.0" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="290" y1="126.0" x2="346" y2="84.0" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="78.0" y1="55.0" x2="318.0" y2="55.0" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="318.0" y1="55.0" x2="318.0" y2="155.0" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="6,4"/>
+</svg>

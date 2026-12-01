@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 248" width="580" height="248">
+<defs>
+<clipPath id="clip57_A"><path d="M 46 162 L 114 162 A 21 21 0 0 0 114 204 L 46 204 A 21 21 0 0 1 46 162 Z"/></clipPath>
+<clipPath id="clip57_B"><path d="M 154 162 L 222 162 A 21 21 0 0 0 222 204 L 154 204 A 21 21 0 0 1 154 162 Z"/></clipPath>
+<clipPath id="clip57_C"><path d="M 262 162 L 330 162 A 21 21 0 0 0 330 204 L 262 204 A 21 21 0 0 1 262 162 Z"/></clipPath>
+<clipPath id="clip57_D"><path d="M 370 162 L 438 162 A 21 21 0 0 0 438 204 L 370 204 A 21 21 0 0 1 370 162 Z"/></clipPath>
+<clipPath id="clip57_E"><path d="M 478 162 L 546 162 A 21 21 0 0 0 546 204 L 478 204 A 21 21 0 0 1 478 162 Z"/></clipPath>
+</defs>
+<rect x="1" y="1" width="578" height="246" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="170" y="18" width="240" height="114" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.6"/>
+<line x1="170" y1="36" x2="410" y2="36" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="170" y1="84" x2="410" y2="84" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="170" y1="102" x2="410" y2="102" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="226" y1="18" x2="226" y2="132" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="324" y1="18" x2="324" y2="132" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="358" y1="18" x2="358" y2="132" stroke="#0F172A" stroke-width="2.4"/>
+<path d="M 308 72 L 386 72 A 21 21 0 0 0 386 114 L 308 114 A 21 21 0 0 1 308 72 Z" fill="#0F172A"/>
+<g clip-path="url(#clip57_A)">
+<rect x="22" y="160" width="100" height="46" fill="#FFFFFF"/>
+<line x1="26" y1="183" x2="118" y2="183" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="54" y1="162" x2="54" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="82" y1="162" x2="82" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+</g>
+<path d="M 46 162 L 114 162 A 21 21 0 0 0 114 204 L 46 204 A 21 21 0 0 1 46 162 Z" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="72" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">A</text>
+<g clip-path="url(#clip57_B)">
+<rect x="130" y="160" width="100" height="46" fill="#FFFFFF"/>
+<line x1="134" y1="174" x2="226" y2="174" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="134" y1="192" x2="226" y2="192" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="158" y1="162" x2="158" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="192" y1="162" x2="192" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+</g>
+<path d="M 154 162 L 222 162 A 21 21 0 0 0 222 204 L 154 204 A 21 21 0 0 1 154 162 Z" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="180" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">B</text>
+<g clip-path="url(#clip57_C)">
+<rect x="238" y="160" width="100" height="46" fill="#FFFFFF"/>
+<line x1="242" y1="183" x2="334" y2="183" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="274" y1="162" x2="274" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+</g>
+<path d="M 262 162 L 330 162 A 21 21 0 0 0 330 204 L 262 204 A 21 21 0 0 1 262 162 Z" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="288" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">C</text>
+<g clip-path="url(#clip57_D)">
+<rect x="346" y="160" width="100" height="46" fill="#FFFFFF"/>
+<line x1="350" y1="183" x2="442" y2="183" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="408" y1="162" x2="408" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+</g>
+<path d="M 370 162 L 438 162 A 21 21 0 0 0 438 204 L 370 204 A 21 21 0 0 1 370 162 Z" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="396" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">D</text>
+<g clip-path="url(#clip57_E)">
+<rect x="454" y="160" width="100" height="46" fill="#FFFFFF"/>
+<line x1="458" y1="174" x2="550" y2="174" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="458" y1="192" x2="550" y2="192" stroke="#0F172A" stroke-width="2.4"/>
+<line x1="502" y1="162" x2="502" y2="204" stroke="#0F172A" stroke-width="2.4"/>
+</g>
+<path d="M 478 162 L 546 162 A 21 21 0 0 0 546 204 L 478 204 A 21 21 0 0 1 478 162 Z" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="504" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">E</text>
+</svg>

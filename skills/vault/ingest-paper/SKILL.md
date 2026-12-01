@@ -1,6 +1,6 @@
 ---
 name: ingest-paper
-description: 前后台解耦录入高含金量竞赛真卷或单道真题（支持照片、PDF、Word 文档、网页链接与纯文本）：前台秒级判断真题血统、技能点归类与刷题/学习意图推荐；后台子智能体异步完成单题去重、速裁图/洗图、程序双盲验算与落库（除非用户明确要求立刻看答案或图片）。当用户提供试卷/题目照片、PDF、Word、网址或要求录入真题时使用。
+description: 前后台解耦录入高含金量竞赛真卷或单道真题（支持照片、PDF、Word 文档、网页链接与纯文本）：前台秒级判断真题血统、技能点归类与刷题/学习意图推荐；后台子智能体异步完成单题去重、转为干净 md + svg 资产（零原始图片/PDF 冗余）、程序双盲验算与落库（除非用户明确要求立刻看答案或图片）。当用户提供试卷/题目照片、PDF、Word、网址或要求录入真题时使用。
 ---
 
 `papers/` 与 `questions/` 是全仓库最核心的**真题金库**，严禁混入低质模拟题、日常凑数练习或重复题目。共享分类与星级标尺以 [`reference/taxonomy-and-rubric.md`](../../../reference/taxonomy-and-rubric.md) 为准，原子技能点映射以 [`reference/skill-tree.md`](../../../reference/skill-tree.md) 为准。
@@ -35,9 +35,9 @@ description: 前后台解耦录入高含金量竞赛真卷或单道真题（支�
 ## 二、 后台异步精算入库流水线（Background Subagent 静默完成）
 
 1. **单题指纹去重**：将每题中/英文核心题干与图形描述对照 `questions/INDEX.jsonl` 及同 `domain/` 下已有单题卡逐一比对（拦截 Felix 重合题、跨国同源题与讲义翻印历年原题）。命中直接复用 `question_id` 并补标签，绝不新建重复单题卡。
-2. **视觉配图速通道**：读取 [`INGESTION-MODES.md`](./INGESTION-MODES.md) 判定模式 A/B/C/D：
-   - **模式 A/C 干净空白原卷**：优先直接用脚本高清裁切无痕原图 `.png` 存至 `questions/<domain>/assets/`（提速 5–10 倍，免重绘）；
-   - **模式 B/D 手写脏卷**：用 1:1 干净白底 `.svg` 重绘洗净并经 `read_file` 目视复核无截断、无泄题。
+2. **标准化 `md + svg` 转化（零原始图片/PDF 冗余）**：读取 [`INGESTION-MODES.md`](./INGESTION-MODES.md) 判定模式 A/B/C/D。原始照片、PDF、整页 `.png/.jpg`、Word 或网页快照**仅作一次性解析输入，绝不保存进 `papers/`、`questions/`、`profile/`**：
+   - 所有题干、选项与解析统一转为干净结构化 `.md`；
+   - 凡含配图的题目，统一用脚本或手写 1:1 干净白底圆角 `.svg` 存至 `questions/<domain>/assets/` 并目视复核无截断、无重叠、无泄题。
 3. **双盲交叉验算、技能点挂载与落库**：
    - 独立上下文双盲验算（涉及网格路径/数阵等必要时可跑 Python 程序验证唯一解），与官方答案一致。
    - 按 [`reference/skill-tree.md`](../../../reference/skill-tree.md) 标注准确 `skill_id`（前缀须与 `domain` 一致），按 [`PAPER-FORMAT.md`](./PAPER-FORMAT.md) 与 [`QUESTION-FORMAT.md`](./QUESTION-FORMAT.md) 归档整卷 `papers/` 与单题 `questions/`，更新 `papers/INDEX.md` 与 `questions/INDEX.jsonl`（互链 `related_archetype_ids`），运行 `bash scripts/check-vault.sh` 确认零报错、零重复后向主对话回调完成摘要。

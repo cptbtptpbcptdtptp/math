@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 290" width="500" height="290">
+  <rect x="2" y="2" width="496" height="286" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <polygon points="270.0,61.0 270.0,103.0 233.6,124.0 197.3,103.0 197.3,61.0 233.6,40.0" fill="#F59E0B" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="342.7,61.0 342.7,103.0 306.4,124.0 270.0,103.0 270.0,61.0 306.4,40.0" fill="#F59E0B" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="233.6,124.0 233.6,166.0 197.3,187.0 160.9,166.0 160.9,124.0 197.3,103.0" fill="#F59E0B" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="306.4,124.0 306.4,166.0 270.0,187.0 233.6,166.0 233.6,124.0 270.0,103.0" fill="#F59E0B" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="379.1,124.0 379.1,166.0 342.7,187.0 306.4,166.0 306.4,124.0 342.7,103.0" fill="#FDBA74" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <text x="342.7" y="155.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="800" font-style="italic" fill="#0F172A">B</text>
+  <polygon points="270.0,187.0 270.0,229.0 233.6,250.0 197.3,229.0 197.3,187.0 233.6,166.0" fill="#FDBA74" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <text x="233.6" y="218.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="800" font-style="italic" fill="#0F172A">A</text>
+  <polygon points="342.7,187.0 342.7,229.0 306.4,250.0 270.0,229.0 270.0,187.0 306.4,166.0" fill="#F59E0B" stroke="#451A03" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(120,210)"><ellipse cx="-4" cy="-14" rx="10" ry="14" transform="rotate(-25,-4,-14)" fill="#BAE6FD" fill-opacity="0.8" stroke="#0284C7" stroke-width="1.5"/><ellipse cx="6" cy="-14" rx="8" ry="12" transform="rotate(15,6,-14)" fill="#BAE6FD" fill-opacity="0.8" stroke="#0284C7" stroke-width="1.5"/><ellipse cx="0" cy="4" rx="22" ry="15" fill="#FACC15" stroke="#451A03" stroke-width="2"/><path d="M -8 -10 L -8 18 M 2 -11 L 2 19" stroke="#451A03" stroke-width="4.5"/><circle cx="12" cy="1" r="2.2" fill="#0F172A"/><path d="M 16 -5 Q 24 -12 28 -8" fill="none" stroke="#451A03" stroke-width="1.8"/></g>
+</svg>

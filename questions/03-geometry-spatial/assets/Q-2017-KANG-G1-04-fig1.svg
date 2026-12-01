@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270">
+  <rect x="1" y="1" width="658" height="268" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="150" y="78" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">原手链：</text>
+  <g transform="translate(330, 74)">
+    <path d="M 0,-48 C 36,-48 36,-10 0,0 C -36,10 -36,48 0,48 C 36,48 36,10 0,0 C -36,-10 -36,-48 0,-48 Z"
+          fill="none" stroke="#1e293b" stroke-width="2.2"/>
+    <circle cx="0" cy="-48" r="8.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.8"/>
+    <circle cx="24" cy="-20" r="8.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <circle cx="24" cy="20" r="8.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <circle cx="0" cy="48" r="8.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+
+  <line x1="24" y1="138" x2="636" y2="138" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- (A): B, W, W, B -->
+  <g transform="translate(74, 194)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="-21" cy="29" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="-7" cy="35" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="7" cy="35" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="21" cy="29" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <text x="0" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+
+  <!-- (B): B, B, W, W -->
+  <g transform="translate(202, 194)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="-21" cy="29" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="-7" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="7" cy="35" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="21" cy="29" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <text x="0" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+
+  <!-- (C): W, B, B, W -->
+  <g transform="translate(330, 194)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="-21" cy="29" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="-7" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="7" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="21" cy="29" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <text x="0" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+
+  <!-- (D): W, W, B, B -->
+  <g transform="translate(458, 194)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="-21" cy="29" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="-7" cy="35" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="7" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="21" cy="29" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <text x="0" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+
+  <!-- (E): W, B, W, B -->
+  <g transform="translate(586, 194)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1e293b" stroke-width="2"/>
+    <circle cx="-21" cy="29" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="-7" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="7" cy="35" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="21" cy="29" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+    <text x="0" y="64" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

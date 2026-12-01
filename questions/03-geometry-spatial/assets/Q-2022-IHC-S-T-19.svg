@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520">
+  <rect x="2" y="2" width="756" height="516" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="165" y="72" width="136" height="96" fill="#0ea5e9" stroke="#0f172a" stroke-width="2.2"/>
+  <polyline points="165,72 241,120.0 165,168" fill="none" stroke="#0369a1" stroke-width="1.6" opacity="0.65"/>
+  <polyline points="301,72 225,120.0 301,168" fill="none" stroke="#0369a1" stroke-width="1.6" opacity="0.65"/>
+  <polyline points="165,168 233.0,102 301,168" fill="none" stroke="#0369a1" stroke-width="1.6" opacity="0.65"/>
+  <polyline points="165,168 233.0,102 301,168" fill="none" stroke="#0f172a" stroke-width="2.0" opacity="0.25"/>
+  <polygon points="165,72 301,72 233.0,138" fill="#0ea5e9" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="165" y1="168" x2="215" y2="120" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="301" y1="168" x2="251" y2="120" stroke="#0f172a" stroke-width="2.2"/>
+  <polygon points="450,72 518.0,10 586,72" fill="#ffffff" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="450" y="72" width="136" height="96" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <polygon points="450,72 526,120.0 450,168" fill="#0ea5e9" stroke="#0f172a" stroke-width="2.0" stroke-linejoin="round"/>
+  <polygon points="586,72 510,120.0 586,168" fill="#0ea5e9" stroke="#0f172a" stroke-width="2.0" stroke-linejoin="round"/>
+  <polygon points="450,168 518.0,106 586,168" fill="#0ea5e9" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="497" y1="134" x2="526" y2="120.0" stroke="#0369a1" stroke-width="1.4" opacity="0.6"/>
+  <line x1="539" y1="134" x2="510" y2="120.0" stroke="#0369a1" stroke-width="1.4" opacity="0.6"/>
+  <line x1="450" y1="72" x2="586" y2="72" stroke="#0f172a" stroke-width="2.0" stroke-dasharray="6,4"/>
+  <path d="M 332 120 L 414 120" stroke="#64748b" stroke-width="2.4"/>
+  <polygon points="414,114 426,120 414,126" fill="#64748b"/>
+  <text x="378" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#475569">打开上面</text>
+  <line x1="30" y1="194" x2="730" y2="194" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <polygon points="142.0,218.0 185.0,244.0 231.3,272.0 185.0,300.0 142.0,326.0 99.0,300.0 52.7,272.0 99.0,244.0" fill="#ffffff" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round"/>
+  <rect x="99.0" y="244.0" width="86" height="56" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-dasharray="5,3"/>
+  <text x="142" y="354.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">A</text>
+  <polygon points="380.0,202.0 423.0,244.0 451.7,272.0 423.0,300.0 380.0,342.0 337.0,300.0 308.3,272.0 337.0,244.0" fill="#ffffff" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round"/>
+  <rect x="337.0" y="244.0" width="86" height="56" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-dasharray="5,3"/>
+  <text x="380" y="370.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">B</text>
+  <polygon points="618.0,220.0 661.0,244.0 693.0,272.0 661.0,300.0 618.0,324.0 575.0,300.0 543.0,272.0 575.0,244.0" fill="#ffffff" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round"/>
+  <rect x="575.0" y="244.0" width="86" height="56" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-dasharray="5,3"/>
+  <text x="618" y="352.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">C</text>
+  <polygon points="252.0,350.0 295.0,392.0 327.0,420.0 295.0,448.0 252.0,470.0 209.0,448.0 177.0,420.0 209.0,392.0" fill="#ffffff" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round"/>
+  <rect x="209.0" y="392.0" width="86" height="56" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-dasharray="5,3"/>
+  <text x="252" y="498.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">D</text>
+  <polygon points="508.0,352.0 551.0,392.0 599.0,420.0 551.0,448.0 508.0,488.0 465.0,448.0 417.0,420.0 465.0,392.0" fill="#ffffff" stroke="#0f172a" stroke-width="2.1" stroke-linejoin="round"/>
+  <rect x="465.0" y="392.0" width="86" height="56" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-dasharray="5,3"/>
+  <text x="508" y="516.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">E</text>
+</svg>

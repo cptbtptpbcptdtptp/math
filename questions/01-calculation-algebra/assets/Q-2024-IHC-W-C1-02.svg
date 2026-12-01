@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250">
+  <rect x="2" y="2" width="356" height="246" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <g transform="translate(88,52) scale(1.05)">
+      <path d="M -28,-6 A 28,26 0 0,0 28,-6 Z" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+      <path d="M -24,-6 A 24,22 0 0,0 24,-6 Z" fill="#e8f5e9"/>
+      <path d="M -21,-6 A 21,19 0 0,0 21,-6 Z" fill="#e53935"/>
+      <ellipse cx="-10" cy="0" rx="1.6" ry="2.6" fill="#212121" transform="rotate(-18 -10 0)"/>
+      <ellipse cx="-3" cy="5" rx="1.6" ry="2.6" fill="#212121" transform="rotate(-5 -3 5)"/>
+      <ellipse cx="4" cy="5" rx="1.6" ry="2.6" fill="#212121" transform="rotate(8 4 5)"/>
+      <ellipse cx="11" cy="0" rx="1.6" ry="2.6" fill="#212121" transform="rotate(20 11 0)"/>
+      <ellipse cx="0" cy="-1" rx="1.5" ry="2.3" fill="#212121"/>
+    </g>
+  <text x="148" y="60" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b" text-anchor="middle">+</text>
+  <g transform="translate(205,50) scale(0.95)">
+      <path d="M 0,-26 C 8,-26 10,-15 11,-8 C 16,-1 19,8 16,17 C 13,25 -13,25 -16,17 C -19,8 -16,-1 -11,-8 C -10,-15 -8,-26 0,-26 Z"
+            fill="#c0ca33" stroke="#827717" stroke-width="1.6"/>
+      <ellipse cx="-5" cy="8" rx="4" ry="7" fill="#dce775" opacity="0.6" transform="rotate(-12 -5 8)"/>
+      <path d="M 0,-26 Q 1,-33 5,-35" fill="none" stroke="#5d4037" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 1,-30 Q 11,-36 14,-27 Q 6,-24 1,-30 Z" fill="#66bb6a" stroke="#2e7d32" stroke-width="1"/>
+    </g>
+  <text x="265" y="60" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b" text-anchor="middle">=  8</text>
+
+  <g transform="translate(88,128) scale(1.05)">
+      <path d="M -28,-6 A 28,26 0 0,0 28,-6 Z" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+      <path d="M -24,-6 A 24,22 0 0,0 24,-6 Z" fill="#e8f5e9"/>
+      <path d="M -21,-6 A 21,19 0 0,0 21,-6 Z" fill="#e53935"/>
+      <ellipse cx="-10" cy="0" rx="1.6" ry="2.6" fill="#212121" transform="rotate(-18 -10 0)"/>
+      <ellipse cx="-3" cy="5" rx="1.6" ry="2.6" fill="#212121" transform="rotate(-5 -3 5)"/>
+      <ellipse cx="4" cy="5" rx="1.6" ry="2.6" fill="#212121" transform="rotate(8 4 5)"/>
+      <ellipse cx="11" cy="0" rx="1.6" ry="2.6" fill="#212121" transform="rotate(20 11 0)"/>
+      <ellipse cx="0" cy="-1" rx="1.5" ry="2.3" fill="#212121"/>
+    </g>
+  <text x="148" y="136" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b" text-anchor="middle">−</text>
+  <g transform="translate(205,126) scale(0.95)">
+      <path d="M 0,-26 C 8,-26 10,-15 11,-8 C 16,-1 19,8 16,17 C 13,25 -13,25 -16,17 C -19,8 -16,-1 -11,-8 C -10,-15 -8,-26 0,-26 Z"
+            fill="#c0ca33" stroke="#827717" stroke-width="1.6"/>
+      <ellipse cx="-5" cy="8" rx="4" ry="7" fill="#dce775" opacity="0.6" transform="rotate(-12 -5 8)"/>
+      <path d="M 0,-26 Q 1,-33 5,-35" fill="none" stroke="#5d4037" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 1,-30 Q 11,-36 14,-27 Q 6,-24 1,-30 Z" fill="#66bb6a" stroke="#2e7d32" stroke-width="1"/>
+    </g>
+  <text x="265" y="136" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b" text-anchor="middle">=  2</text>
+
+  <g transform="translate(205,204) scale(0.95)">
+      <path d="M 0,-26 C 8,-26 10,-15 11,-8 C 16,-1 19,8 16,17 C 13,25 -13,25 -16,17 C -19,8 -16,-1 -11,-8 C -10,-15 -8,-26 0,-26 Z"
+            fill="#c0ca33" stroke="#827717" stroke-width="1.6"/>
+      <ellipse cx="-5" cy="8" rx="4" ry="7" fill="#dce775" opacity="0.6" transform="rotate(-12 -5 8)"/>
+      <path d="M 0,-26 Q 1,-33 5,-35" fill="none" stroke="#5d4037" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 1,-30 Q 11,-36 14,-27 Q 6,-24 1,-30 Z" fill="#66bb6a" stroke="#2e7d32" stroke-width="1"/>
+    </g>
+  <text x="265" y="214" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e293b" text-anchor="middle">=  ?</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298" width="640" height="298">
+  <rect x="1" y="1" width="638" height="296" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="272" y="28" width="96" height="96" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="320" y1="28" x2="320" y2="124" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="272" y1="76" x2="368" y2="76" stroke="#64748B" stroke-width="1.4"/>
+  <polygon points="320.0,76.0 320.0,100.0 272.0,100.0" fill="#DBEAFE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="320" cy="76" r="3" fill="#DC2626"/>
+  <text x="258" y="82" text-anchor="end" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">原图</text>
+  <rect x="56" y="178" width="92" height="92" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="102" y1="178" x2="102" y2="270" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="56" y1="224" x2="148" y2="224" stroke="#64748B" stroke-width="1.4"/>
+  <polygon points="102.0,224.0 102.0,247.0 148.0,247.0" fill="#DBEAFE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="102" cy="224" r="3" fill="#DC2626"/>
+  <text x="42" y="230" text-anchor="end" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">A:</text>
+  <rect x="208" y="178" width="92" height="92" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="254" y1="178" x2="254" y2="270" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="208" y1="224" x2="300" y2="224" stroke="#64748B" stroke-width="1.4"/>
+  <polygon points="254.0,224.0 277.0,224.0 277.0,270.0" fill="#DBEAFE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="254" cy="224" r="3" fill="#DC2626"/>
+  <text x="194" y="230" text-anchor="end" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">B:</text>
+  <rect x="360" y="178" width="92" height="92" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="406" y1="178" x2="406" y2="270" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="360" y1="224" x2="452" y2="224" stroke="#64748B" stroke-width="1.4"/>
+  <polygon points="406.0,224.0 360.0,224.0 406.0,201.0" fill="#DBEAFE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="406" cy="224" r="3" fill="#DC2626"/>
+  <text x="346" y="230" text-anchor="end" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">C:</text>
+  <rect x="512" y="178" width="92" height="92" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="558" y1="178" x2="558" y2="270" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="512" y1="224" x2="604" y2="224" stroke="#64748B" stroke-width="1.4"/>
+  <polygon points="558.0,224.0 558.0,247.0 512.0,247.0" fill="#DBEAFE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="558" cy="224" r="3" fill="#DC2626"/>
+  <text x="498" y="230" text-anchor="end" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">D:</text>
+</svg>

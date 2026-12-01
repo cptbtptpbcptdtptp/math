@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 195" width="760" height="195">
+  <rect x="2" y="2" width="756" height="191" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <line x1="30" y1="26" x2="30" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="58" y1="26" x2="58" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="86" y1="26" x2="86" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="114" y1="26" x2="114" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="142" y1="26" x2="142" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="170" y1="26" x2="170" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="198" y1="26" x2="198" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="226" y1="26" x2="226" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="254" y1="26" x2="254" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="282" y1="26" x2="282" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="310" y1="26" x2="310" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="338" y1="26" x2="338" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="366" y1="26" x2="366" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="394" y1="26" x2="394" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="422" y1="26" x2="422" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="450" y1="26" x2="450" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="478" y1="26" x2="478" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="506" y1="26" x2="506" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="534" y1="26" x2="534" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="562" y1="26" x2="562" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="590" y1="26" x2="590" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="618" y1="26" x2="618" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="646" y1="26" x2="646" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="674" y1="26" x2="674" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="702" y1="26" x2="702" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="730" y1="26" x2="730" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="30" y1="26" x2="730" y2="26" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="30" y1="54" x2="730" y2="54" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="30" y1="82" x2="730" y2="82" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="30" y1="110" x2="730" y2="110" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="30" y1="138" x2="730" y2="138" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="30" y1="166" x2="730" y2="166" stroke="#cbd5e1" stroke-width="1.2"/>
+  <polyline points="58,138 86,138 86,110 58,110 58,82 86,82 86,54 114,54 114,82 142,82 142,110 114,110 114,138 142,138" fill="none" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100.0" y="159.8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">A</text>
+  <polyline points="198,138 198,110 226,110 226,82 198,82 198,54 282,54 282,82 254,82 254,110 282,110 282,138" fill="none" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240.0" y="159.8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">B</text>
+  <polyline points="366,82 366,54 338,54 338,138 422,138 422,54 394,54 394,82" fill="none" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="380.0" y="159.8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">C</text>
+  <polyline points="478,138 478,54 506,54 506,110 534,110 534,54 562,54 562,138" fill="none" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="520.0" y="159.8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">D</text>
+  <polyline points="618,138 646,138 646,110 618,110 618,54 646,54 646,82 674,82 674,54 702,54 702,110 674,110 674,138 702,138" fill="none" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="660.0" y="159.8" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">E</text>
+</svg>

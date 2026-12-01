@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 272" width="320" height="272">
+  <rect x="1" y="1" width="318" height="270" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="46" y="22" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="84" y="22" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="122" y="22" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="160" y="22" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="198" y="22" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="236" y="22" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="46" y="60" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="160" y="60" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="198" y="60" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="236" y="60" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="46" y="98" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="84" y="98" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="198" y="98" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="236" y="98" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="46" y="136" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="84" y="136" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="236" y="136" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="46" y="174" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="84" y="174" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="122" y="174" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="160" y="174" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="236" y="174" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="46" y="212" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="84" y="212" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="122" y="212" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="160" y="212" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="198" y="212" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="236" y="212" width="38" height="38" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <polygon points="84,60 160,60 160,98 198,98 198,136 236,136 236,212 198,212 198,174 122,174 122,98 84,98" fill="#94A3B8" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+</svg>

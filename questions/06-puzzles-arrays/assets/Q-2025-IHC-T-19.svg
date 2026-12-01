@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 276" width="300" height="276">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="296" height="272" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <ellipse cx="137.0" cy="54.0" rx="6.0" ry="12.0" transform="rotate(-35 137.0 54.0)" fill="#FDA4AF" stroke="#E11D48" stroke-width="1.4"/>
+  <ellipse cx="153.0" cy="54.0" rx="6.0" ry="12.0" transform="rotate(35 153.0 54.0)" fill="#FDA4AF" stroke="#E11D48" stroke-width="1.4"/>
+  <ellipse cx="145.0" cy="50.0" rx="7.0" ry="13.0" fill="#FB7185" stroke="#E11D48" stroke-width="1.5"/>
+  <circle cx="145.0" cy="56.0" r="4" fill="#FEF08A"/>
+  <text x="200" y="64" text-anchor="middle" font-size="36" font-weight="700" fill="#0F172A">9</text>
+  <text x="90" y="122" text-anchor="middle" font-size="34" font-weight="700" fill="#0F172A">+</text>
+  <text x="145" y="124" text-anchor="middle" font-size="36" font-weight="700" fill="#0F172A">2</text>
+  <circle cx="210.0" cy="112.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="207.1" cy="119.1" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="200.0" cy="122.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="192.9" cy="119.1" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="190.0" cy="112.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="192.9" cy="104.9" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="200.0" cy="102.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="207.1" cy="104.9" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="200.0" cy="112.0" r="5.5" fill="#F59E0B"/>
+  <line x1="65" y1="142" x2="235" y2="142" stroke="#0F172A" stroke-width="3"/>
+  <text x="145" y="185" text-anchor="middle" font-size="36" font-weight="700" fill="#0F172A">8</text>
+  <text x="200" y="185" text-anchor="middle" font-size="36" font-weight="700" fill="#0F172A">6</text>
+  <ellipse cx="87.0" cy="238.0" rx="6.0" ry="12.0" transform="rotate(-35 87.0 238.0)" fill="#FDA4AF" stroke="#E11D48" stroke-width="1.4"/>
+  <ellipse cx="103.0" cy="238.0" rx="6.0" ry="12.0" transform="rotate(35 103.0 238.0)" fill="#FDA4AF" stroke="#E11D48" stroke-width="1.4"/>
+  <ellipse cx="95.0" cy="234.0" rx="7.0" ry="13.0" fill="#FB7185" stroke="#E11D48" stroke-width="1.5"/>
+  <circle cx="95.0" cy="240.0" r="4" fill="#FEF08A"/>
+  <text x="135" y="247" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">+</text>
+  <circle cx="185.0" cy="236.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="182.1" cy="243.1" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="175.0" cy="246.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="167.9" cy="243.1" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="165.0" cy="236.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="167.9" cy="228.9" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="175.0" cy="226.0" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="182.1" cy="228.9" r="5.5" fill="#FACC15" stroke="#D97706" stroke-width="1.2"/>
+  <circle cx="175.0" cy="236.0" r="5.5" fill="#F59E0B"/>
+  <text x="225" y="247" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">= ?</text>
+</svg>

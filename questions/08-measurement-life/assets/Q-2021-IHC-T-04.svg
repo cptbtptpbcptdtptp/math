@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220">
+  <rect x="0" y="0" width="560" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="70" y1="24" x2="70" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="96" y1="24" x2="96" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="122" y1="24" x2="122" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="148" y1="24" x2="148" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="174" y1="24" x2="174" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="200" y1="24" x2="200" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="226" y1="24" x2="226" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="252" y1="24" x2="252" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="278" y1="24" x2="278" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="304" y1="24" x2="304" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="330" y1="24" x2="330" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="356" y1="24" x2="356" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="382" y1="24" x2="382" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="408" y1="24" x2="408" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="434" y1="24" x2="434" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="460" y1="24" x2="460" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="486" y1="24" x2="486" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="512" y1="24" x2="512" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="48" cy="56" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="48" y="57" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">1</text>
+  <rect x="70" y="44.0" width="208" height="24" fill="#93c5fd" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="278,44.0 330,56 278,68.0" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="315.4,52.6 330,56 315.4,59.4" fill="#334155"/>
+  <circle cx="178" cy="110" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="178" y="111" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">2</text>
+  <rect x="200" y="98.0" width="234" height="24" fill="#93c5fd" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="434,98.0 486,110 434,122.0" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="471.4,106.6 486,110 471.4,113.4" fill="#334155"/>
+  <circle cx="256" cy="164" r="13" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="256" y="165" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">3</text>
+  <rect x="278" y="152.0" width="182" height="24" fill="#93c5fd" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="460,152.0 512,164 460,176.0" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="497.4,160.6 512,164 497.4,167.4" fill="#334155"/>
+</svg>

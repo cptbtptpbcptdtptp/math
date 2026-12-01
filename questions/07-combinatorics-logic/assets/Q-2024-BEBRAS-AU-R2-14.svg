@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 290" width="660" height="290">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="656" height="286" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="330" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#1E293B">公园方格地图（黄色 = 小路，白色 = 草坪；机器人从左下角出发到最右边界）</text>
+  <rect x="44" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="88" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="132" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="176" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="220" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="264" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="308" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="352" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="396" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="440" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="484" y="52" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="528" y="52" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="572" y="52" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="44" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="88" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="132" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="176" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="220" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="264" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="308" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="352" y="96" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="396" y="96" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="440" y="96" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="484" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="528" y="96" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="572" y="96" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="44" y="140" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="88" y="140" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="132" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="176" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="220" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="264" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="308" y="140" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="352" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="396" y="140" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="440" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="484" y="140" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="528" y="140" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="572" y="140" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="44" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="88" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="132" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="176" y="184" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="220" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="264" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="308" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="352" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="396" y="184" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="440" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="484" y="184" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="528" y="184" width="44" height="44" fill="#FDE68A" stroke="#D97706" stroke-width="1.3"/>
+  <rect x="572" y="184" width="44" height="44" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3"/>
+  <line x1="616" y1="52" x2="616" y2="228" stroke="#DC2626" stroke-width="3.5"/>
+  <text x="616" y="246" text-anchor="end" font-size="11.5" font-weight="700" fill="#DC2626">右边界（到达最右列即停止）</text>
+  <rect x="54" y="195" width="24" height="20" rx="6" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="61" cy="204" r="3.2" fill="#38BDF8"/><circle cx="71" cy="204" r="3.2" fill="#38BDF8"/>
+  <line x1="66" y1="195" x2="66" y2="189" stroke="#0F172A" stroke-width="2"/><circle cx="66" cy="188" r="2.2" fill="#EF4444"/>
+  <text x="44" y="272" font-size="13" font-weight="700" fill="#1E293B">指令：U = 向上 1 格　　R = 向右 1 格　　D = 向下 1 格（循环重复 5 条指令）</text>
+</svg>

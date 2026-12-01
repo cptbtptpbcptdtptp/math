@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 295" width="620" height="295">
+  <rect x="1" y="1" width="618" height="293" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="310" y="30" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">萨姆搭好的三座积木塔（每块积木大小相同）</text>
+<line x1="50" y1="250" x2="570" y2="250" stroke="#64748B" stroke-width="2.5"/>
+<rect x="93" y="204" width="74" height="46" rx="3" fill="#0891B2" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="93" y="158" width="74" height="46" rx="3" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="93" y="112" width="74" height="46" rx="3" fill="#312E81" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="93" y="66" width="74" height="46" rx="3" fill="#0891B2" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="106" y="58" width="16" height="8" rx="2" fill="#0891B2" stroke="#1E293B" stroke-width="1.3"/>
+<rect x="138" y="58" width="16" height="8" rx="2" fill="#0891B2" stroke="#1E293B" stroke-width="1.3"/>
+<text x="130" y="276" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">第 1 座</text>
+<rect x="273" y="204" width="74" height="46" rx="3" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="273" y="158" width="74" height="46" rx="3" fill="#312E81" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="286" y="150" width="16" height="8" rx="2" fill="#312E81" stroke="#1E293B" stroke-width="1.3"/>
+<rect x="318" y="150" width="16" height="8" rx="2" fill="#312E81" stroke="#1E293B" stroke-width="1.3"/>
+<text x="310" y="276" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">第 2 座</text>
+<rect x="453" y="204" width="74" height="46" rx="3" fill="#312E81" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="453" y="158" width="74" height="46" rx="3" fill="#0891B2" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="453" y="112" width="74" height="46" rx="3" fill="#F59E0B" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="466" y="104" width="16" height="8" rx="2" fill="#F59E0B" stroke="#1E293B" stroke-width="1.3"/>
+<rect x="498" y="104" width="16" height="8" rx="2" fill="#F59E0B" stroke="#1E293B" stroke-width="1.3"/>
+<text x="490" y="276" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1E293B">第 3 座</text>
+</svg>

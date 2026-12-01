@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 318" width="720" height="318">
+  <rect x="1" y="1" width="718" height="316" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F97316"/></marker></defs>
+<text x="360" y="30" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">密码键盘对照图（双箭头相连的两个字母互相替换）</text>
+<rect x="48" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="75.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Q</text>
+<rect x="110" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="137.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">W</text>
+<rect x="172" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="199.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">E</text>
+<rect x="234" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="261.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">R</text>
+<rect x="296" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="323.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">T</text>
+<rect x="358" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="385.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Y</text>
+<rect x="420" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="447.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">U</text>
+<rect x="482" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="509.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">I</text>
+<rect x="544" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="571.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">O</text>
+<rect x="606" y="56" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="633.0" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">P</text>
+<rect x="74" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="101.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">A</text>
+<rect x="136" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="163.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">S</text>
+<rect x="198" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="225.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">D</text>
+<rect x="260" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="287.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">F</text>
+<rect x="322" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="349.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">G</text>
+<rect x="384" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="411.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">H</text>
+<rect x="446" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="473.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">J</text>
+<rect x="508" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="535.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">K</text>
+<rect x="570" y="126" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="597.0" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">L</text>
+<rect x="112" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="139.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Z</text>
+<rect x="174" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="201.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">X</text>
+<rect x="236" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="263.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">C</text>
+<rect x="298" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="325.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">V</text>
+<rect x="360" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="387.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">B</text>
+<rect x="422" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="449.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">N</text>
+<rect x="484" y="196" width="54" height="52" rx="8" fill="#475569" stroke="#1E293B" stroke-width="1.8"/>
+<text x="511.0" y="230" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">M</text>
+<line x1="92.0" y1="82.0" x2="120.0" y2="82.0" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="191.2" y1="97.1" x2="170.8" y2="136.9" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="266.9" y1="97.9" x2="281.1" y2="136.1" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="340.0" y1="82.0" x2="368.0" y2="82.0" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="439.2" y1="97.1" x2="418.8" y2="136.9" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="526.0" y1="82.0" x2="554.0" y2="82.0" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="625.2" y1="97.1" x2="604.8" y2="136.9" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="109.1" y1="166.9" x2="130.9" y2="207.1" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="219.5" y1="168.1" x2="206.5" y2="205.9" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="357.1" y1="166.9" x2="378.9" y2="207.1" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="490.0" y1="152.0" x2="518.0" y2="152.0" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="280.0" y1="222.0" x2="308.0" y2="222.0" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<line x1="466.0" y1="222.0" x2="494.0" y2="222.0" stroke="#F97316" stroke-width="3.5" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<rect x="140" y="266" width="440" height="36" rx="8" fill="#FFF7ED" stroke="#F97316" stroke-width="1.5"/>
+<text x="360" y="289" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#9A3412">屏幕显示的密文：N  I  F  M  O  M  B</text>
+</svg>

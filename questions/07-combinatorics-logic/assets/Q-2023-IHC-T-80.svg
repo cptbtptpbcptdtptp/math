@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 148" width="600" height="148">
+<rect x="1" y="1" width="598" height="146" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<polygon points="64,26 24,96 104,96" fill="none" stroke="#1D4ED8" stroke-width="2.0" stroke-linejoin="round"/>
+<polygon points="44,58 26,74 48,78" fill="none" stroke="#1D4ED8" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="84,58 80,78 102,74" fill="none" stroke="#1D4ED8" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="148" y="30" width="66" height="66" fill="none" stroke="#1D4ED8" stroke-width="2.0"/>
+<rect x="166" y="18" width="20" height="20" transform="rotate(28 176 28)" fill="none" stroke="#1D4ED8" stroke-width="1.6"/>
+<rect x="164" y="86" width="20" height="20" transform="rotate(14 174 96)" fill="none" stroke="#1D4ED8" stroke-width="1.6"/>
+<polygon points="323.2,82.0 292.0,100.0 260.8,82.0 260.8,46.0 292.0,28.0 323.2,46.0" fill="none" stroke="#1D4ED8" stroke-width="2.0"/>
+<polygon points="320.4,42.0 310.0,48.0 299.6,42.0 299.6,30.0 310.0,24.0 320.4,30.0" fill="none" stroke="#1D4ED8" stroke-width="1.6"/>
+<polygon points="282.4,96.0 272.0,102.0 261.6,96.0 261.6,84.0 272.0,78.0 282.4,84.0" fill="none" stroke="#1D4ED8" stroke-width="1.6"/>
+<polygon points="412.0,28.0 421.4,53.1 448.1,54.3 427.2,70.9 434.3,96.7 412.0,82.0 389.7,96.7 396.8,70.9 375.9,54.3 402.6,53.1" fill="none" stroke="#1D4ED8" stroke-width="2.0" stroke-linejoin="round"/>
+<polygon points="385.0,72.0 387.9,80.0 396.4,80.3 389.8,85.5 392.1,93.7 385.0,89.0 377.9,93.7 380.2,85.5 373.6,80.3 382.1,80.0" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="438.0,48.0 440.9,56.0 449.4,56.3 442.8,61.5 445.1,69.7 438.0,65.0 430.9,69.7 433.2,61.5 426.6,56.3 435.1,56.0" fill="none" stroke="#1D4ED8" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M 532 99.6 C 487.9 70.2 487.9 32.4 515.2 32.4 C 527.8 32.4 532 45.0 532 51.3 C 532 45.0 536.2 32.4 548.8 32.4 C 576.1 32.4 576.1 70.2 532 99.6 Z" fill="none" stroke="#1D4ED8" stroke-width="2.0" stroke-linejoin="round"/>
+<path d="M 512 64.0 C 501.5 57.0 501.5 48.0 508.0 48.0 C 511.0 48.0 512 51.0 512 52.5 C 512 51.0 513.0 48.0 516.0 48.0 C 522.5 48.0 522.5 57.0 512 64.0 Z" fill="none" stroke="#1D4ED8" stroke-width="1.5"/>
+<path d="M 565 74.0 C 554.5 67.0 554.5 58.0 561.0 58.0 C 564.0 58.0 565 61.0 565 62.5 C 565 61.0 566.0 58.0 569.0 58.0 C 575.5 58.0 575.5 67.0 565 74.0 Z" fill="none" stroke="#1D4ED8" stroke-width="1.5"/>
+<text x="64" y="132" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">A</text>
+<text x="181" y="132" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">B</text>
+<text x="292" y="132" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">C</text>
+<text x="412" y="132" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">D</text>
+<text x="532" y="132" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">E</text>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 280" width="312" height="280">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="308" height="276" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="40" y="24" width="232" height="232" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <line x1="98" y1="24" x2="98" y2="256" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="40" y1="82" x2="272" y2="82" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="156" y1="24" x2="156" y2="256" stroke="#0F172A" stroke-width="3.0"/>
+  <line x1="40" y1="140" x2="272" y2="140" stroke="#0F172A" stroke-width="3.0"/>
+  <line x1="214" y1="24" x2="214" y2="256" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="40" y1="198" x2="272" y2="198" stroke="#94A3B8" stroke-width="1.2"/>
+  <text x="69.0" y="63.0" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">2</text>
+  <text x="185.0" y="63.0" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">3</text>
+  <text x="185.0" y="121.0" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">2</text>
+  <text x="127.0" y="237.0" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">4</text>
+  <polygon points="243.0,93.0 247.7,104.5 260.1,105.4 250.6,113.5 253.6,125.6 243.0,119.0 232.4,125.6 235.4,113.5 225.9,105.4 238.3,104.5" fill="#F59E0B" stroke="#B45309" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" width="460" height="420">
+  <rect x="1" y="1" width="458" height="418" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="50" y="30" width="360" height="360" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+  <line x1="90" y1="30" x2="90" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="70" x2="410" y2="70" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="130" y1="30" x2="130" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="110" x2="410" y2="110" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="170" y1="30" x2="170" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="150" x2="410" y2="150" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="210" y1="30" x2="210" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="190" x2="410" y2="190" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="250" y1="30" x2="250" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="230" x2="410" y2="230" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="290" y1="30" x2="290" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="270" x2="410" y2="270" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="330" y1="30" x2="330" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="310" x2="410" y2="310" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="370" y1="30" x2="370" y2="390" stroke="#93c5fd" stroke-width="1.2"/>
+  <line x1="50" y1="350" x2="410" y2="350" stroke="#93c5fd" stroke-width="1.2"/>
+  <g id="animal-1">
+    <path d="M 392.0 58 Q 404.0 32 392.0 32" fill="none" stroke="#8d5524" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="376.0" cy="57" rx="20" ry="11" fill="#a05a2c" stroke="#4e2a0e" stroke-width="1.5"/>
+    <circle cx="352.0" cy="43" r="12" fill="#a05a2c" stroke="#4e2a0e" stroke-width="1.5"/>
+    <ellipse cx="358.8" cy="37" rx="5" ry="7" fill="#6b3a17" stroke="#4e2a0e" stroke-width="1.2"/>
+    <circle cx="345.2" cy="41" r="1.8" fill="#111"/>
+    <circle cx="339.6" cy="45" r="2.2" fill="#111"/>
+    <ellipse cx="356.0" cy="67" rx="6" ry="3" fill="#8d5524" stroke="#4e2a0e" stroke-width="1.2"/>
+    <ellipse cx="388.0" cy="67" rx="6" ry="3" fill="#8d5524" stroke="#4e2a0e" stroke-width="1.2"/>
+    <rect x="348.0" y="78.0" width="24" height="24" rx="4" fill="#1e293b"/>
+    <text x="360.0" y="95.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">1</text>
+  </g>
+  <g id="animal-2">
+    <path d="M 86.0 132 C 58.0 126 60.0 74.0 76.0 66.0" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 86.0 132 C 58.0 126 60.0 74.0 76.0 66.0" fill="none" stroke="#1e293b" stroke-width="7" stroke-dasharray="5,7" stroke-linecap="round"/>
+    <ellipse cx="116.0" cy="116.0" rx="34" ry="33" fill="#fb923c" stroke="#1e293b" stroke-width="1.8"/>
+    <ellipse cx="132.0" cy="118.0" rx="15" ry="26" fill="#ffedd5"/>
+    <path d="M 90.0 104.0 L 108.0 108.0 M 88.0 116.0 L 108.0 118.0 M 92.0 128.0 L 109.2 126.8" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="104.0" cy="143" rx="12" ry="7" fill="#fb923c" stroke="#1e293b" stroke-width="1.6"/>
+    <ellipse cx="136.0" cy="143" rx="14" ry="7" fill="#ffedd5" stroke="#1e293b" stroke-width="1.6"/>
+    <circle cx="124.0" cy="38" r="7.5" fill="#fb923c" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="146.8" cy="38" r="7.5" fill="#fb923c" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="136.0" cy="58.8" r="24" fill="#fb923c" stroke="#1e293b" stroke-width="1.8"/>
+    <ellipse cx="141.2" cy="65.2" rx="13" ry="10" fill="#ffedd5"/>
+    <circle cx="130.8" cy="54.8" r="2.6" fill="#1e293b"/>
+    <circle cx="145.2" cy="54.8" r="2.6" fill="#1e293b"/>
+    <polygon points="138.8,60.4 143.6,60.4 141.2,63.6" fill="#ef4444"/>
+    <path d="M 118.8 50.0 L 126.0 52.0 M 149.2 50.0 L 154.8 52.0" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="60.0" y="158.0" width="24" height="24" rx="4" fill="#1e293b"/>
+    <text x="72.0" y="175.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">2</text>
+  </g>
+  <g id="animal-3">
+    <path d="M 164.0 254.0 Q 138.0 230.0 140.0 198.0" fill="none" stroke="#b45309" stroke-width="2.5"/>
+    <ellipse cx="138.8" cy="194.0" rx="4" ry="7" fill="#78350f"/>
+    <rect x="160.0" y="282.0" width="11" height="62.0" rx="4" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+    <rect x="176.0" y="282.0" width="11" height="62.0" rx="4" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+    <rect x="216.0" y="282.0" width="11" height="62.0" rx="4" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+    <rect x="232.0" y="278.0" width="11" height="66.0" rx="4" fill="#facc15" stroke="#854d0e" stroke-width="1.5"/>
+    <rect x="158.8" y="343" width="13" height="7" rx="2" fill="#78350f"/>
+    <rect x="174.8" y="343" width="13" height="7" rx="2" fill="#78350f"/>
+    <rect x="214.8" y="343" width="13" height="7" rx="2" fill="#78350f"/>
+    <rect x="230.79999999999998" y="343" width="13" height="7" rx="2" fill="#78350f"/>
+    <ellipse cx="204.0" cy="266.0" rx="46" ry="27" fill="#facc15" stroke="#854d0e" stroke-width="1.8"/>
+    <polygon points="208.0,254.0 236.0,254.0 232.0,114.0 212.0,114.0" fill="#facc15" stroke="#854d0e" stroke-width="1.8"/>
+    <circle cx="182.0" cy="260.0" r="7" fill="#b45309"/><circle cx="206.0" cy="272.0" r="8" fill="#b45309"/>
+    <circle cx="226.0" cy="254.0" r="6" fill="#b45309"/><circle cx="220.0" cy="222.0" r="6" fill="#b45309"/>
+    <circle cx="222.8" cy="186.0" r="5.5" fill="#b45309"/><circle cx="221.20000000000002" cy="150.0" r="5" fill="#b45309"/>
+    <line x1="218.0" y1="94.0" x2="213.2" y2="74" stroke="#854d0e" stroke-width="2.5"/>
+    <circle cx="213.2" cy="73.5" r="3.5" fill="#78350f"/>
+    <line x1="230.0" y1="94.0" x2="234.8" y2="74" stroke="#854d0e" stroke-width="2.5"/>
+    <circle cx="234.8" cy="73.5" r="3.5" fill="#78350f"/>
+    <ellipse cx="234.8" cy="106.8" rx="26" ry="15" fill="#facc15" stroke="#854d0e" stroke-width="1.8"/>
+    <circle cx="228.0" cy="102.8" r="2.8" fill="#1e293b"/>
+    <path d="M 242.0 112.0 Q 252.0 116.0 256.0 109.2" fill="none" stroke="#854d0e" stroke-width="1.6"/>
+    <rect x="257.2" y="78.0" width="24" height="24" rx="4" fill="#1e293b"/>
+    <text x="269.2" y="95.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">3</text>
+  </g>
+  <g id="animal-4">
+    <path d="M 330.0 278.0 L 324.0 382 L 300.0 388 M 324.0 382 L 336.0 388" fill="none" stroke="#e5a9a9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 356.0 278.0 L 364.0 382 L 348.0 388 M 364.0 382 L 380.0 388" fill="none" stroke="#d89696" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 330.0 278.0 L 324.0 382 L 300.0 388 M 356.0 278.0 L 364.0 382 L 380.0 388" fill="none" stroke="#475569" stroke-width="1.3" stroke-linecap="round"/>
+    <ellipse cx="392.0" cy="268.0" rx="15" ry="12" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+    <ellipse cx="344.0" cy="258.0" rx="46" ry="30" fill="#1e293b" stroke="#0f172a" stroke-width="1.8"/>
+    <ellipse cx="308.0" cy="258.0" rx="16" ry="20" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 304.0 254.0 C 278.0 238.0 280.0 194.0 306.0 170.0" fill="none" stroke="#f5c6c6" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 304.0 254.0 C 278.0 238.0 280.0 194.0 306.0 170.0" fill="none" stroke="#475569" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="308.0" cy="165" r="14.5" fill="#f5c6c6" stroke="#475569" stroke-width="1.6"/>
+    <polygon points="292.0,165 278.0,170 294.0,172" fill="#f59e0b" stroke="#92400e" stroke-width="1.2"/>
+    <circle cx="301.20000000000005" cy="163" r="2.6" fill="#1e293b"/>
+    <rect x="316.0" y="196.0" width="24" height="24" rx="4" fill="#1e293b"/>
+    <text x="328.0" y="213.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">4</text>
+  </g>
+  <g id="animal-5">
+    <path d="M 102.0 374 Q 128.0 378 125.19999999999999 346.0 Q 122.8 332.0 114.0 338.8" fill="none" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="88.0" cy="369.20000000000005" rx="21" ry="20" fill="#d97706" stroke="#78350f" stroke-width="1.6"/>
+    <ellipse cx="88.0" cy="372.0" rx="12" ry="13" fill="#fde68a"/>
+    <ellipse cx="76.0" cy="386" rx="8" ry="4" fill="#b45309" stroke="#78350f" stroke-width="1.3"/>
+    <ellipse cx="100.0" cy="386" rx="8" ry="4" fill="#b45309" stroke="#78350f" stroke-width="1.3"/>
+    <circle cx="68.0" cy="330.79999999999995" r="8" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+    <circle cx="108.0" cy="330.79999999999995" r="8" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+    <circle cx="88.0" cy="331" r="20.5" fill="#d97706" stroke="#78350f" stroke-width="1.6"/>
+    <ellipse cx="88.0" cy="337" rx="14" ry="11" fill="#fde68a"/>
+    <circle cx="81.2" cy="329" r="2.4" fill="#1e293b"/>
+    <circle cx="94.80000000000001" cy="329" r="2.4" fill="#1e293b"/>
+    <path d="M 81.2 341 Q 88.0 346 94.80000000000001 341" fill="none" stroke="#78350f" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="60.0" y="278.0" width="24" height="24" rx="4" fill="#1e293b"/>
+    <text x="72.0" y="295.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">5</text>
+  </g>
+</svg>

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 424" width="700" height="424">
+  <rect x="2" y="2" width="696" height="420" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="350" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">老河狸的储物柜钥匙密码树（从黑点顺箭头读数字）</text>
+  <defs><marker id="tarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1E293B"/></marker></defs>
+  <rect x="24" y="42" width="652" height="236" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="79.5" y1="159.4" x2="121.1" y2="132.8" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="79.5" y1="176.6" x2="121.1" y2="203.2" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="153.1" y1="116.7" x2="205.1" y2="98.6" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="153.1" y1="127.3" x2="205.1" y2="145.4" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="154.0" y1="214.0" x2="204.0" y2="214.0" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="240.0" y1="92.0" x2="290.0" y2="92.0" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="239.7" y1="148.7" x2="290.4" y2="138.1" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="239.5" y1="156.0" x2="290.6" y2="169.0" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="240.0" y1="214.0" x2="290.0" y2="214.0" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="238.6" y1="220.5" x2="291.7" y2="243.9" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="326.0" y1="93.1" x2="376.0" y2="96.6" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="326.0" y1="214.0" x2="376.0" y2="214.0" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="326" y1="92" x2="496" y2="66" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="412" y1="98" x2="496" y2="102" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="326" y1="134" x2="496" y2="138" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="326" y1="174" x2="496" y2="176" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="412" y1="214" x2="496" y2="214" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <line x1="326" y1="252" x2="496" y2="252" stroke="#1E293B" stroke-width="2.2" marker-end="url(#tarr)"/>
+  <circle cx="66" cy="168" r="13" fill="#0F172A"/>
+  <rect x="123" y="108" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="138" y="128" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">7</text>
+  <rect x="123" y="200" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="138" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">2</text>
+  <rect x="209" y="78" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="224" y="98" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">9</text>
+  <rect x="209" y="138" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="224" y="158" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">3</text>
+  <rect x="209" y="200" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="224" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">4</text>
+  <rect x="295" y="78" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="310" y="98" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">1</text>
+  <rect x="295" y="120" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="310" y="140" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">3</text>
+  <rect x="295" y="160" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="310" y="180" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">2</text>
+  <rect x="295" y="200" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="310" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">5</text>
+  <rect x="295" y="238" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="310" y="258" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">3</text>
+  <rect x="381" y="84" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="396" y="104" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">2</text>
+  <rect x="381" y="200" width="30" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="396" y="220" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="800" fill="#78350F">1</text>
+  <g transform="translate(518,66) scale(0.92)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#DC2626" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#DC2626"/>
+    <rect x="40" y="0" width="4" height="11" fill="#DC2626"/>
+    <circle cx="0" cy="0" r="11" fill="#FFFFFF" stroke="#DC2626" stroke-width="3.6"/>
+  </g>
+  <text x="574" y="71" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">红圆钥匙</text>
+  <g transform="translate(518,102) scale(0.92)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#0891B2" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#0891B2"/>
+    <rect x="40" y="0" width="4" height="11" fill="#0891B2"/>
+    <polygon points="-11,0 11,-11 11,11" fill="#FFFFFF" stroke="#0891B2" stroke-width="3.4" stroke-linejoin="round"/>
+  </g>
+  <text x="574" y="107" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">青三角钥匙</text>
+  <g transform="translate(518,138) scale(0.92)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#EA580C" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#EA580C"/>
+    <rect x="40" y="0" width="4" height="11" fill="#EA580C"/>
+    <polygon points="0,-12 12,0 0,12 -12,0" fill="#FFFFFF" stroke="#EA580C" stroke-width="3.4"/>
+  </g>
+  <text x="574" y="143" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">橙菱形钥匙</text>
+  <g transform="translate(518,176) scale(0.92)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#1E3A8A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#1E3A8A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#1E3A8A"/>
+    <polygon points="0.0,-12.0 11.4,-3.7 7.1,9.7 -7.1,9.7 -11.4,-3.7" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.4"/>
+  </g>
+  <text x="574" y="181" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">蓝五边形钥匙</text>
+  <g transform="translate(518,214) scale(0.92)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#16A34A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#16A34A"/>
+    <rect x="-10.5" y="-10.5" width="21" height="21" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-width="3.4"/>
+  </g>
+  <text x="574" y="219" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">绿方钥匙</text>
+  <g transform="translate(518,252) scale(0.92)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#7E22CE" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#7E22CE"/>
+    <rect x="40" y="0" width="4" height="11" fill="#7E22CE"/>
+    <polygon points="12.0,0.0 6.0,10.4 -6.0,10.4 -12.0,0.0 -6.0,-10.4 6.0,-10.4" fill="#FFFFFF" stroke="#7E22CE" stroke-width="3.4"/>
+  </g>
+  <text x="574" y="257" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">紫六边形钥匙</text>
+  <text x="350" y="302" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">按顺序对应柜号 73X 、 24XX 、 7X1X 的是哪一组钥匙？</text>
+  <rect x="32" y="312" width="306" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="54" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#1D4ED8">(A)</text>
+  <g transform="translate(96,333) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#EA580C" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#EA580C"/>
+    <rect x="40" y="0" width="4" height="11" fill="#EA580C"/>
+    <polygon points="0,-12 12,0 0,12 -12,0" fill="#FFFFFF" stroke="#EA580C" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(182,333) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#16A34A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#16A34A"/>
+    <rect x="-10.5" y="-10.5" width="21" height="21" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(268,333) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#0891B2" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#0891B2"/>
+    <rect x="40" y="0" width="4" height="11" fill="#0891B2"/>
+    <polygon points="-11,0 11,-11 11,11" fill="#FFFFFF" stroke="#0891B2" stroke-width="3.4" stroke-linejoin="round"/>
+  </g>
+  <rect x="366" y="312" width="306" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="388" y="338" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#1D4ED8">(B)</text>
+  <g transform="translate(430,333) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#1E3A8A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#1E3A8A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#1E3A8A"/>
+    <polygon points="0.0,-12.0 11.4,-3.7 7.1,9.7 -7.1,9.7 -11.4,-3.7" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(516,333) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#EA580C" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#EA580C"/>
+    <rect x="40" y="0" width="4" height="11" fill="#EA580C"/>
+    <polygon points="0,-12 12,0 0,12 -12,0" fill="#FFFFFF" stroke="#EA580C" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(602,333) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#16A34A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#16A34A"/>
+    <rect x="-10.5" y="-10.5" width="21" height="21" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-width="3.4"/>
+  </g>
+  <rect x="32" y="364" width="306" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="54" y="390" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#1D4ED8">(C)</text>
+  <g transform="translate(96,385) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#7E22CE" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#7E22CE"/>
+    <rect x="40" y="0" width="4" height="11" fill="#7E22CE"/>
+    <polygon points="12.0,0.0 6.0,10.4 -6.0,10.4 -12.0,0.0 -6.0,-10.4 6.0,-10.4" fill="#FFFFFF" stroke="#7E22CE" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(182,385) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#EA580C" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#EA580C"/>
+    <rect x="40" y="0" width="4" height="11" fill="#EA580C"/>
+    <polygon points="0,-12 12,0 0,12 -12,0" fill="#FFFFFF" stroke="#EA580C" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(268,385) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#16A34A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#16A34A"/>
+    <rect x="-10.5" y="-10.5" width="21" height="21" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-width="3.4"/>
+  </g>
+  <rect x="366" y="364" width="306" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="388" y="390" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#1D4ED8">(D)</text>
+  <g transform="translate(430,385) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#DC2626" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#DC2626"/>
+    <rect x="40" y="0" width="4" height="11" fill="#DC2626"/>
+    <circle cx="0" cy="0" r="11" fill="#FFFFFF" stroke="#DC2626" stroke-width="3.6"/>
+  </g>
+  <g transform="translate(516,385) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#16A34A" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#16A34A"/>
+    <rect x="40" y="0" width="4" height="11" fill="#16A34A"/>
+    <rect x="-10.5" y="-10.5" width="21" height="21" rx="4" fill="#FFFFFF" stroke="#16A34A" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(602,385) scale(0.82)">
+    <line x1="12" y1="0" x2="46" y2="0" stroke="#0891B2" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="33" y="0" width="4" height="9" fill="#0891B2"/>
+    <rect x="40" y="0" width="4" height="11" fill="#0891B2"/>
+    <polygon points="-11,0 11,-11 11,11" fill="#FFFFFF" stroke="#0891B2" stroke-width="3.4" stroke-linejoin="round"/>
+  </g>
+</svg>

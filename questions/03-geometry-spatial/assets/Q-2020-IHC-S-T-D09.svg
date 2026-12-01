@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 608 166" width="608" height="166" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="608" height="166" rx="12" fill="#ffffff"/>
+  <polygon points="28,32 114,32 114,114 28,114" fill="#f8fafc" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="28" y1="114" x2="72" y2="32" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="71" y="146" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">A</text>
+  <polygon points="188,32 140,114 236,114" fill="#f8fafc" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="164" y1="73" x2="212" y2="73" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="188" y="146" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">B</text>
+  <polygon points="262,32 262,114 344,114" fill="#f8fafc" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="262" y1="114" x2="303" y2="73" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="303" y="146" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">C</text>
+  <polygon points="384,56 444,56 462,114 366,114" fill="#f8fafc" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="414" y1="56" x2="414" y2="114" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="414" y="146" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">D</text>
+  <polygon points="494,32 494,114 576,114" fill="#f8fafc" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="494" y1="73" x2="576" y2="114" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="535" y="146" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">E</text>
+</svg>

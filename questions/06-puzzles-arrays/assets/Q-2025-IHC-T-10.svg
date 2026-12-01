@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="436" height="216" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="95" cy="55" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="220" cy="55" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="345" cy="55" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="95" cy="165" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="220" cy="165" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="345" cy="165" r="28" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.5"/>
+  <text x="157" y="66" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">&lt;</text>
+  <text x="282" y="66" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">&lt;</text>
+  <text x="157" y="176" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">&gt;</text>
+  <text x="282" y="176" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">&gt;</text>
+  <polyline points="86,102 95,118 104,102" fill="none" stroke="#0F172A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="211,102 220,118 229,102" fill="none" stroke="#0F172A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="336,102 345,118 354,102" fill="none" stroke="#0F172A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

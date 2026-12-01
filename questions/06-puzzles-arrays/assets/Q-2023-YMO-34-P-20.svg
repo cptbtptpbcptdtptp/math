@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 276" width="340" height="276">
+  <rect x="1" y="1" width="338" height="274" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="132.0" cy="108.0" r="72.0" fill="#16A34A" fill-opacity="0.04" stroke="#16A34A" stroke-width="2.6"/>
+  <circle cx="208.0" cy="108.0" r="72.0" fill="#16A34A" fill-opacity="0.04" stroke="#16A34A" stroke-width="2.6"/>
+  <circle cx="170.0" cy="174.0" r="72.0" fill="#16A34A" fill-opacity="0.04" stroke="#16A34A" stroke-width="2.6"/>
+  <text x="170.0" y="90.0" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#0F172A">3</text>
+  <text x="128.4" y="161.8" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#0F172A">5</text>
+  <text x="211.6" y="161.8" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#0F172A">7</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 504" width="500" height="504">
+  <rect x="2" y="2" width="496" height="500" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="118" cy="165" r="56" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="184" cy="122" r="56" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="260" cy="114" r="56" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="320" cy="82" r="36" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="350" cy="134" r="60" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="402" cy="114" r="38" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="286" cy="174" r="39" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="216" cy="208" r="36" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="368" cy="206" r="38" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="142" cy="246" r="38" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="188" cy="282" r="38" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="276" cy="272" r="62" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="364" cy="276" r="56" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="220" cy="326" r="40" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="272" cy="340" r="44" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="336" cy="362" r="38" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="396" cy="356" r="54" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="158" cy="384" r="58" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="248" cy="426" r="56" fill="none" stroke="#EA580C" stroke-width="2.4"/>
+  <circle cx="222" cy="116" r="4.5" fill="#0F172A"/>
+  <circle cx="315" cy="166" r="4.5" fill="#0F172A"/>
+  <circle cx="366" cy="232" r="4.5" fill="#0F172A"/>
+  <circle cx="166" cy="264" r="4.5" fill="#0F172A"/>
+  <circle cx="249" cy="316" r="4.5" fill="#0F172A"/>
+  <circle cx="314" cy="376" r="4.5" fill="#0F172A"/>
+  <circle cx="150" cy="404" r="4.5" fill="#0F172A"/>
+</svg>

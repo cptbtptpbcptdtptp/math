@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 266" width="600" height="266">
+  <rect x="0" y="0" width="600" height="266" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 72,162 C 115,176 158,154 178,118 C 194,84 182,42 148,42 C 114,42 106,82 126,104 C 142,118 160,118 178,118 L 266,118 C 318,118 342,158 326,196 C 310,232 252,232 246,192 C 242,162 256,142 266,118 C 278,80 288,44 342,46 C 400,48 426,98 404,152 C 394,174 386,192 386,208 C 388,238 424,240 444,214 C 454,200 460,192 466,188 C 488,180 510,180 532,186" fill="none" stroke="#0F172A" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 386,208 C 362,218 342,210 344,180 C 346,146 378,132 404,152 C 424,168 442,184 466,188" fill="none" stroke="#0F172A" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="72" cy="162" r="9" fill="#F97316" stroke="#0F172A" stroke-width="2.6"/>
+  <text x="52" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A">A</text>
+  <circle cx="532" cy="186" r="9" fill="#2563EB" stroke="#0F172A" stroke-width="2.6"/>
+  <text x="554" y="204" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A">B</text>
+</svg>

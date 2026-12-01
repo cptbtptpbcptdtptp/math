@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 284" width="660" height="284">
+  <rect x="2" y="2" width="656" height="280" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="330" y="30" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">挑木棒游戏（每次只能拿最上面没被压住的木棒）</text>
+  <rect x="28" y="46" width="298" height="218" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="84" y1="218" x2="242" y2="74" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="84" y1="218" x2="242" y2="74" stroke="#9333EA" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="78" y1="178" x2="274" y2="162" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="78" y1="178" x2="274" y2="162" stroke="#EF4444" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="196" y1="62" x2="168" y2="232" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="196" y1="62" x2="168" y2="232" stroke="#16A34A" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="82" y1="144" x2="276" y2="108" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="82" y1="144" x2="276" y2="108" stroke="#1E293B" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="92" y1="92" x2="244" y2="224" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="92" y1="92" x2="244" y2="224" stroke="#F97316" stroke-width="7.5" stroke-linecap="round"/>
+  <line x1="166" y1="62" x2="118" y2="228" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <line x1="166" y1="62" x2="118" y2="228" stroke="#2563EB" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="166" cy="52" r="11" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="166" y="56.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">B</text>
+  <circle cx="200" cy="52" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="200" y="56.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">D</text>
+  <circle cx="254" cy="68" r="11" fill="#9333EA" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="254" y="72.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">C</text>
+  <circle cx="288" cy="106" r="11" fill="#1E293B" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="288" y="110.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">A</text>
+  <circle cx="288" cy="162" r="11" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="288" y="166.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">F</text>
+  <circle cx="254" cy="232" r="11" fill="#F97316" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="254" y="236.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="492" y="64" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#334155">从左到右依次拾取的顺序：</text>
+  <rect x="346" y="80" width="290" height="38" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="370" y="104" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">(A)</text>
+  <circle cx="408" cy="99" r="12" fill="#2563EB"/>
+  <text x="408" y="103.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">B</text>
+  <text x="428" y="103" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="448" cy="99" r="12" fill="#F97316"/>
+  <text x="448" y="103.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="468" y="103" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="488" cy="99" r="12" fill="#1E293B"/>
+  <text x="488" y="103.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">A</text>
+  <text x="508" y="103" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="528" cy="99" r="12" fill="#16A34A"/>
+  <text x="528" y="103.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">D</text>
+  <text x="548" y="103" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="568" cy="99" r="12" fill="#EF4444"/>
+  <text x="568" y="103.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">F</text>
+  <text x="588" y="103" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="608" cy="99" r="12" fill="#9333EA"/>
+  <text x="608" y="103.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">C</text>
+  <rect x="346" y="128" width="290" height="38" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="370" y="152" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">(B)</text>
+  <circle cx="408" cy="147" r="12" fill="#2563EB"/>
+  <text x="408" y="151.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">B</text>
+  <text x="428" y="151" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="448" cy="147" r="12" fill="#1E293B"/>
+  <text x="448" y="151.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">A</text>
+  <text x="468" y="151" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="488" cy="147" r="12" fill="#F97316"/>
+  <text x="488" y="151.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="508" y="151" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="528" cy="147" r="12" fill="#16A34A"/>
+  <text x="528" y="151.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">D</text>
+  <text x="548" y="151" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="568" cy="147" r="12" fill="#EF4444"/>
+  <text x="568" y="151.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">F</text>
+  <text x="588" y="151" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="608" cy="147" r="12" fill="#9333EA"/>
+  <text x="608" y="151.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">C</text>
+  <rect x="346" y="176" width="290" height="38" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="370" y="200" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">(C)</text>
+  <circle cx="408" cy="195" r="12" fill="#2563EB"/>
+  <text x="408" y="199.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">B</text>
+  <text x="428" y="199" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="448" cy="195" r="12" fill="#F97316"/>
+  <text x="448" y="199.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="468" y="199" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="488" cy="195" r="12" fill="#1E293B"/>
+  <text x="488" y="199.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">A</text>
+  <text x="508" y="199" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="528" cy="195" r="12" fill="#EF4444"/>
+  <text x="528" y="199.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">F</text>
+  <text x="548" y="199" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="568" cy="195" r="12" fill="#16A34A"/>
+  <text x="568" y="199.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">D</text>
+  <text x="588" y="199" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="608" cy="195" r="12" fill="#9333EA"/>
+  <text x="608" y="199.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">C</text>
+  <rect x="346" y="224" width="290" height="38" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="370" y="248" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">(D)</text>
+  <circle cx="408" cy="243" r="12" fill="#F97316"/>
+  <text x="408" y="247.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="428" y="247" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="448" cy="243" r="12" fill="#2563EB"/>
+  <text x="448" y="247.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">B</text>
+  <text x="468" y="247" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="488" cy="243" r="12" fill="#1E293B"/>
+  <text x="488" y="247.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">A</text>
+  <text x="508" y="247" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="528" cy="243" r="12" fill="#16A34A"/>
+  <text x="528" y="247.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">D</text>
+  <text x="548" y="247" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="568" cy="243" r="12" fill="#EF4444"/>
+  <text x="568" y="247.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">F</text>
+  <text x="588" y="247" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748B">→</text>
+  <circle cx="608" cy="243" r="12" fill="#9333EA"/>
+  <text x="608" y="247.5" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF">C</text>
+</svg>

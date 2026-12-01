@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340">
+  <rect x="0.75" y="0.75" width="678.5" height="338.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="62.0" y="56.0" width="76.0" height="76.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="62.0,56.0 89.4,31.7 165.4,31.7 138.0,56.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="138.0,56.0 165.4,31.7 165.4,107.7 138.0,132.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="100.0" cy="94.0" r="24.3" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="95.7,53.1 110.9,53.1 118.5,46.3 138.3,46.3 143.8,41.4 124.0,41.4 131.7,34.6 116.5,34.6 108.8,41.4 89.1,41.4 83.6,46.3 103.3,46.3" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="161.0,99.4 161.0,47.7 142.4,115.9" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="175.4" y1="88.0" x2="201.4" y2="88.0" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="208.4,88.0 198.4,83.0 198.4,93.0" fill="#1E293B"/>
+  <rect x="214.0" y="56.0" width="76.0" height="76.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="214.0,56.0 241.4,31.7 317.4,31.7 290.0,56.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="290.0,56.0 317.4,31.7 317.4,107.7 290.0,132.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="252.0" cy="94.0" r="24.3" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="236.1,45.8 290.9,45.8 295.2,41.9 240.5,41.9" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="300.9,56.9 306.4,52.0 306.4,71.8 313.5,65.5 313.5,80.7 306.4,87.0 306.4,106.8 300.9,111.6 300.9,91.9 293.8,98.2 293.8,83.0 300.9,76.7" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="327.4" y1="88.0" x2="353.4" y2="88.0" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="360.4,88.0 350.4,83.0 350.4,93.0" fill="#1E293B"/>
+  <rect x="366.0" y="56.0" width="76.0" height="76.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="366.0,56.0 393.4,31.7 469.4,31.7 442.0,56.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="442.0,56.0 469.4,31.7 469.4,107.7 442.0,132.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="404.0" cy="94.0" r="24.3" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="402.0,52.4 414.2,52.4 433.3,35.3 421.2,35.3" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="453.5,57.2 457.9,53.3 457.9,106.5 453.5,110.4" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="479.4" y1="88.0" x2="505.4" y2="88.0" stroke="#1E293B" stroke-width="2.5"/>
+  <polygon points="512.4,88.0 502.4,83.0 502.4,93.0" fill="#1E293B"/>
+  <text x="556" y="110.7" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="48" font-weight="800" fill="#1E293B">?</text>
+  <rect x="36.0" y="204.0" width="72.0" height="72.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="36.0,204.0 61.9,181.0 133.9,181.0 108.0,204.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="108.0,204.0 133.9,181.0 133.9,253.0 108.0,276.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="72.0" cy="240.0" r="23.0" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="67.9,201.2 82.3,201.2 89.6,194.8 108.3,194.8 113.5,190.2 94.8,190.2 102.0,183.7 87.6,183.7 80.4,190.2 61.6,190.2 56.4,194.8 75.2,194.8" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="111.9,230.8 130.0,214.7 130.0,226.2 111.9,242.3" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="80.6" y="310.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">A</text>
+  <rect x="162.0" y="204.0" width="72.0" height="72.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="162.0,204.0 187.9,181.0 259.9,181.0 234.0,204.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="234.0,204.0 259.9,181.0 259.9,253.0 234.0,276.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="198.0" cy="240.0" r="23.0" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="243.7,185.1 194.8,185.1 227.1,199.9" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="237.9,230.8 256.0,214.7 256.0,226.2 237.9,242.3" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="206.6" y="310.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">B</text>
+  <rect x="288.0" y="204.0" width="72.0" height="72.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="288.0,204.0 313.9,181.0 385.9,181.0 360.0,204.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="360.0,204.0 385.9,181.0 385.9,253.0 360.0,276.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="324.0" cy="240.0" r="23.0" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="304.2,199.9 320.8,185.1 353.1,199.9" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="363.9,230.8 382.0,214.7 382.0,226.2 363.9,242.3" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="332.6" y="310.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">C</text>
+  <rect x="414.0" y="204.0" width="72.0" height="72.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="414.0,204.0 439.9,181.0 511.9,181.0 486.0,204.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="486.0,204.0 511.9,181.0 511.9,253.0 486.0,276.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="450.0" cy="240.0" r="23.0" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="448.1,200.5 459.6,200.5 477.8,184.4 466.3,184.4" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="496.4,204.9 501.6,200.3 501.6,219.0 508.3,213.0 508.3,227.4 501.6,233.4 501.6,252.1 496.4,256.7 496.4,238.0 489.6,244.0 489.6,229.6 496.4,223.6" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="458.6" y="310.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">D</text>
+  <rect x="540.0" y="204.0" width="72.0" height="72.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="540.0,204.0 565.9,181.0 637.9,181.0 612.0,204.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="612.0,204.0 637.9,181.0 637.9,253.0 612.0,276.0" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="576.0" cy="240.0" r="23.0" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="574.1,200.5 585.6,200.5 603.8,184.4 592.3,184.4" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="633.8,245.1 633.8,196.2 616.1,260.8" fill="none" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="584.6" y="310.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">E</text>
+</svg>

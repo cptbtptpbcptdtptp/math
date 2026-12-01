@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 282" width="460" height="282">
+  <rect x="1" y="1" width="458" height="280" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g>
+    <polygon points="136,182 160,164 224,164 200,182" fill="#C4B5FD" stroke="#1E293B" stroke-width="2"/>
+    <polygon points="200,182 224,164 224,228 200,246" fill="#8B5CF6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="136" y="182" width="64" height="64" fill="#A78BFA" stroke="#1E293B" stroke-width="2"/>
+    <text x="168.0" y="223.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#0F172A">3</text>
+  </g>
+  <g>
+    <polygon points="136,118 160,100 224,100 200,118" fill="#C4B5FD" stroke="#1E293B" stroke-width="2"/>
+    <polygon points="200,118 224,100 224,164 200,182" fill="#8B5CF6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="136" y="118" width="64" height="64" fill="#A78BFA" stroke="#1E293B" stroke-width="2"/>
+  </g>
+  <g>
+    <polygon points="136,54 160,36 224,36 200,54" fill="#C4B5FD" stroke="#1E293B" stroke-width="2"/>
+    <polygon points="200,54 224,36 224,100 200,118" fill="#8B5CF6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="136" y="54" width="64" height="64" fill="#A78BFA" stroke="#1E293B" stroke-width="2"/>
+    <text x="180.0" y="52.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">3</text>
+  </g>
+  <g>
+    <polygon points="200,182 224,164 288,164 264,182" fill="#C4B5FD" stroke="#1E293B" stroke-width="2"/>
+    <polygon points="264,182 288,164 288,228 264,246" fill="#8B5CF6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="200" y="182" width="64" height="64" fill="#A78BFA" stroke="#1E293B" stroke-width="2"/>
+  </g>
+  <g>
+    <polygon points="264,182 288,164 352,164 328,182" fill="#C4B5FD" stroke="#1E293B" stroke-width="2"/>
+    <polygon points="328,182 352,164 352,228 328,246" fill="#8B5CF6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="264" y="182" width="64" height="64" fill="#A78BFA" stroke="#1E293B" stroke-width="2"/>
+    <text x="340.0" y="213.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">?</text>
+  </g>
+</svg>

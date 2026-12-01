@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 196" width="720" height="196">
+  <rect x="2" y="2" width="716" height="192" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <defs><clipPath id="triClip"><path d="M 0 0 L 66 114.3 L -66 114.3 Z"/></clipPath></defs>
+  <g transform="translate(105,34)">
+    <path d="M 0 0 L 66 114.3 L -66 114.3 Z" fill="#22D3EE" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M -24 114.3 C 4 102, 16 94, 14 88 C 28 96, 42 94, 46 80" fill="none" stroke="#0F172A" stroke-width="1.6" clip-path="url(#triClip)"/>
+    <path d="M 0 0 L 27.7 48.0 C 2 52, 8 72, 14 88 C -10 74, -30 68, -47.5 82.3 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(260,44)"><path d="M 10 0 L 28 84 C 8 92, -6 66, -34 62 Z" fill="#22D3EE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/></g>
+  <g transform="translate(345,56)"><path d="M -22 68 L 62 50 L 32 10 C 16 42, -8 24, -26 42 Z" fill="#22D3EE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/></g>
+  <g transform="translate(456,40)"><path d="M 0 0 L 34 38 C 18 52, 22 68, 22 80 C 8 72, -4 76, -10 88 Z" fill="#22D3EE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/></g>
+  <g transform="translate(524,78) rotate(-108)"><path d="M 0 0 L 27.7 48.0 C 2 52, 8 72, 14 88 C -10 74, -30 68, -47.5 82.3 Z" fill="#22D3EE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/></g>
+  <g transform="translate(652,44)"><path d="M -18 16 C -2 -8, 12 2, 12 24 C 14 38, 26 34, 30 42 L 16 92 L -18 16 Z" fill="#22D3EE" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/></g>
+  <text x="262" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">A</text>
+  <text x="364" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">B</text>
+  <text x="464" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">C</text>
+  <text x="574" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">D</text>
+  <text x="662" y="176" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">E</text>
+</svg>

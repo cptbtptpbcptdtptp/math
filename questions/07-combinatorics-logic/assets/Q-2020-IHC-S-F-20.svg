@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320">
+  <rect x="1" y="1" width="678" height="318" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(170,128)">
+    <rect x="-152" y="-110" width="304" height="132" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+    <polygon points="0,-6 -12,12 12,12" fill="#2563EB"/>
+    <line x1="-116" y1="-8" x2="116" y2="-8" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-88" y1="-8" x2="-88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="-134" y1="-28" x2="-42" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="-8" x2="88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="42" y1="-28" x2="134" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(-66,-54)">
+      <circle cx="0" cy="0" r="18" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.8"/>
+      <circle cx="-5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="5" cy="-4" r="2.2" fill="#1E293B"/>
+      <polygon points="-3,1 3,1 0,6" fill="#F97316"/>
+      <path d="M-4,-18 L0,-23 L4,-18" fill="none" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <text x="-112" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">12只</text>
+    <text x="-112" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">小鸡</text>
+    <g transform="translate(110,-54)">
+      <ellipse cx="-16" cy="0" rx="6" ry="12" fill="#92400E"/>
+      <ellipse cx="16" cy="0" rx="6" ry="12" fill="#92400E"/>
+      <circle cx="0" cy="0" r="17" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+      <ellipse cx="0" cy="5" rx="8" ry="6" fill="#FEF3C7"/>
+      <circle cx="-5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="0" cy="3" r="2.5" fill="#1E293B"/>
+    </g>
+    <text x="64" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">2只</text>
+    <text x="64" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">小狗</text>
+  </g>
+  <g transform="translate(510,128)">
+    <rect x="-152" y="-110" width="304" height="132" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+    <polygon points="0,-6 -12,12 12,12" fill="#2563EB"/>
+    <line x1="-116" y1="-8" x2="116" y2="-8" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-88" y1="-8" x2="-88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="-134" y1="-28" x2="-42" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="-8" x2="88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="42" y1="-28" x2="134" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(-66,-54)">
+      <circle cx="0" cy="0" r="18" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.8"/>
+      <circle cx="-5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="5" cy="-4" r="2.2" fill="#1E293B"/>
+      <polygon points="-3,1 3,1 0,6" fill="#F97316"/>
+      <path d="M-4,-18 L0,-23 L4,-18" fill="none" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <text x="-112" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">3只</text>
+    <text x="-112" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">小鸡</text>
+    <g transform="translate(110,-54)">
+      <circle cx="0" cy="0" r="18" fill="#FDE047" stroke="#A16207" stroke-width="1.8"/>
+      <circle cx="-6" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="6" cy="-4" r="2.2" fill="#1E293B"/>
+      <ellipse cx="0" cy="5" rx="9" ry="4.5" fill="#F97316"/>
+    </g>
+    <text x="64" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">2只</text>
+    <text x="64" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">鸭子</text>
+  </g>
+  <g transform="translate(170,272)">
+    <rect x="-152" y="-110" width="304" height="132" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+    <polygon points="0,-6 -12,12 12,12" fill="#2563EB"/>
+    <line x1="-116" y1="-8" x2="116" y2="-8" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-88" y1="-8" x2="-88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="-134" y1="-28" x2="-42" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="-8" x2="88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="42" y1="-28" x2="134" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(-66,-54)">
+      <circle cx="0" cy="0" r="18" fill="#FDE047" stroke="#A16207" stroke-width="1.8"/>
+      <circle cx="-6" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="6" cy="-4" r="2.2" fill="#1E293B"/>
+      <ellipse cx="0" cy="5" rx="9" ry="4.5" fill="#F97316"/>
+    </g>
+    <text x="-112" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">4只</text>
+    <text x="-112" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">鸭子</text>
+    <g transform="translate(110,-54)">
+      <circle cx="0" cy="0" r="18" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+      <circle cx="0" cy="-15" r="4" fill="#F97316"/>
+      <circle cx="-5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="5" cy="-4" r="2.2" fill="#1E293B"/>
+      <polygon points="-6,3 6,3 0,9" fill="#F97316"/>
+    </g>
+    <text x="64" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">3只</text>
+    <text x="64" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">鹅</text>
+  </g>
+  <g transform="translate(510,272)">
+    <rect x="-152" y="-110" width="304" height="132" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+    <polygon points="0,-6 -12,12 12,12" fill="#2563EB"/>
+    <line x1="-116" y1="-8" x2="116" y2="-8" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-88" y1="-8" x2="-88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="-134" y1="-28" x2="-42" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="-8" x2="88" y2="-28" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="42" y1="-28" x2="134" y2="-28" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(-66,-54)">
+      <ellipse cx="-16" cy="0" rx="6" ry="12" fill="#92400E"/>
+      <ellipse cx="16" cy="0" rx="6" ry="12" fill="#92400E"/>
+      <circle cx="0" cy="0" r="17" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+      <ellipse cx="0" cy="5" rx="8" ry="6" fill="#FEF3C7"/>
+      <circle cx="-5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="0" cy="3" r="2.5" fill="#1E293B"/>
+    </g>
+    <text x="-112" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">1只</text>
+    <text x="-112" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">小狗</text>
+    <g transform="translate(110,-54)">
+      <circle cx="0" cy="0" r="18" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+      <circle cx="0" cy="-15" r="4" fill="#F97316"/>
+      <circle cx="-5" cy="-4" r="2.2" fill="#1E293B"/>
+      <circle cx="5" cy="-4" r="2.2" fill="#1E293B"/>
+      <polygon points="-6,3 6,3 0,9" fill="#F97316"/>
+    </g>
+    <text x="64" y="-56" text-anchor="middle" font-family="PingFang SC, Arial, sans-serif" font-size="18" font-weight="800" fill="#DC2626">?只</text>
+    <text x="64" y="-36" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#475569">鹅</text>
+  </g>
+</svg>

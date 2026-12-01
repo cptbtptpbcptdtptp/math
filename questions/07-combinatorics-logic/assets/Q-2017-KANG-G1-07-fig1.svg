@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300">
+  <rect x="1" y="1" width="678" height="298" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <rect id="cw" width="22" height="22" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+    <rect id="cr" width="22" height="22" fill="#f97316" stroke="#1e293b" stroke-width="1.8"/>
+    <rect id="cb" width="22" height="22" fill="#60a5fa" stroke="#1e293b" stroke-width="1.8"/>
+    <g id="rot-arrow">
+      <path d="M0,12 Q24,-8 48,10" fill="none" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="50,12 40,10 46,3" fill="#334155"/>
+    </g>
+  </defs>
+
+  <text x="24" y="28" font-size="13" font-family="sans-serif" font-weight="bold" fill="#334155">前 3 次转动示意图：</text>
+
+  <!-- Turn 0 -->
+  <g transform="translate(50, 44)">
+    <use href="#cw" x="22" y="0"/>
+    <use href="#cr" x="44" y="0"/>
+    <use href="#cw" x="0" y="22"/>
+    <use href="#cr" x="22" y="22"/>
+    <use href="#cb" x="0" y="44"/>
+    <use href="#cw" x="22" y="44"/>
+    <use href="#cb" x="22" y="66"/>
+    <use href="#cw" x="44" y="66"/>
+  </g>
+  <g transform="translate(132, 34)">
+    <use href="#rot-arrow"/>
+    <text x="24" y="20" text-anchor="middle" font-size="12" font-family="sans-serif" font-weight="bold" fill="#475569">1</text>
+  </g>
+
+  <!-- Turn 1 -->
+  <g transform="translate(192, 55)">
+    <use href="#cb" x="22" y="0"/>
+    <use href="#cw" x="44" y="0"/>
+    <use href="#cb" x="0" y="22"/>
+    <use href="#cw" x="22" y="22"/>
+    <use href="#cr" x="44" y="22"/>
+    <use href="#cw" x="66" y="22"/>
+    <use href="#cw" x="0" y="44"/>
+    <use href="#cr" x="66" y="44"/>
+  </g>
+  <g transform="translate(296, 34)">
+    <use href="#rot-arrow"/>
+    <text x="24" y="20" text-anchor="middle" font-size="12" font-family="sans-serif" font-weight="bold" fill="#475569">2</text>
+  </g>
+
+  <!-- Turn 2 -->
+  <g transform="translate(362, 44)">
+    <use href="#cw" x="0" y="0"/>
+    <use href="#cb" x="22" y="0"/>
+    <use href="#cw" x="22" y="22"/>
+    <use href="#cb" x="44" y="22"/>
+    <use href="#cr" x="22" y="44"/>
+    <use href="#cw" x="44" y="44"/>
+    <use href="#cr" x="0" y="66"/>
+    <use href="#cw" x="22" y="66"/>
+  </g>
+  <g transform="translate(446, 34)">
+    <use href="#rot-arrow"/>
+    <text x="24" y="20" text-anchor="middle" font-size="12" font-family="sans-serif" font-weight="bold" fill="#475569">3</text>
+  </g>
+
+  <!-- Turn 3 -->
+  <g transform="translate(514, 55)">
+    <use href="#cr" x="0" y="0"/>
+    <use href="#cw" x="66" y="0"/>
+    <use href="#cw" x="0" y="22"/>
+    <use href="#cr" x="22" y="22"/>
+    <use href="#cw" x="44" y="22"/>
+    <use href="#cb" x="66" y="22"/>
+    <use href="#cw" x="22" y="44"/>
+    <use href="#cb" x="44" y="44"/>
+  </g>
+
+  <line x1="24" y1="152" x2="656" y2="152" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- (A) -->
+  <g transform="translate(46, 172)">
+    <use href="#cb" x="22" y="0"/>
+    <use href="#cw" x="44" y="0"/>
+    <use href="#cb" x="0" y="22"/>
+    <use href="#cw" x="22" y="22"/>
+    <use href="#cw" x="0" y="44"/>
+    <use href="#cr" x="22" y="44"/>
+    <use href="#cw" x="22" y="66"/>
+    <use href="#cr" x="44" y="66"/>
+    <text x="33" y="112" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+
+  <!-- (B) -->
+  <g transform="translate(174, 172)">
+    <use href="#cw" x="22" y="0"/>
+    <use href="#cr" x="44" y="0"/>
+    <use href="#cw" x="0" y="22"/>
+    <use href="#cr" x="22" y="22"/>
+    <use href="#cb" x="0" y="44"/>
+    <use href="#cw" x="22" y="44"/>
+    <use href="#cb" x="22" y="66"/>
+    <use href="#cw" x="44" y="66"/>
+    <text x="33" y="112" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+
+  <!-- (C) -->
+  <g transform="translate(294, 183)">
+    <use href="#cb" x="22" y="0"/>
+    <use href="#cw" x="44" y="0"/>
+    <use href="#cb" x="0" y="22"/>
+    <use href="#cw" x="22" y="22"/>
+    <use href="#cr" x="44" y="22"/>
+    <use href="#cw" x="66" y="22"/>
+    <use href="#cw" x="0" y="44"/>
+    <use href="#cr" x="66" y="44"/>
+    <text x="44" y="101" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+
+  <!-- (D) -->
+  <g transform="translate(442, 172)">
+    <use href="#cw" x="0" y="0"/>
+    <use href="#cb" x="22" y="0"/>
+    <use href="#cw" x="22" y="22"/>
+    <use href="#cb" x="44" y="22"/>
+    <use href="#cr" x="22" y="44"/>
+    <use href="#cw" x="44" y="44"/>
+    <use href="#cr" x="0" y="66"/>
+    <use href="#cw" x="22" y="66"/>
+    <text x="33" y="112" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+
+  <!-- (E) -->
+  <g transform="translate(568, 172)">
+    <use href="#cr" x="0" y="0"/>
+    <use href="#cw" x="22" y="0"/>
+    <use href="#cr" x="22" y="22"/>
+    <use href="#cw" x="44" y="22"/>
+    <use href="#cw" x="22" y="44"/>
+    <use href="#cb" x="44" y="44"/>
+    <use href="#cw" x="0" y="66"/>
+    <use href="#cb" x="22" y="66"/>
+    <text x="33" y="112" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

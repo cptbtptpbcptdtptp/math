@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 225" width="620" height="225">
+  <rect x="1" y="1" width="618" height="223" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <g id="plus-icon">
+      <rect x="-8" y="-2.5" width="16" height="5" rx="1" fill="#1e293b"/>
+      <rect x="-2.5" y="-8" width="5" height="16" rx="1" fill="#1e293b"/>
+    </g>
+    <circle id="dot-icon" cx="0" cy="0" r="8" fill="#1e293b"/>
+    <rect id="bar-icon" x="0" y="0" width="76" height="6" rx="2.5" fill="#1e293b"/>
+  </defs>
+
+  <!-- Sheet 1 -->
+  <text x="150" y="28" text-anchor="middle" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">手工卡纸（甲）</text>
+  <rect x="66" y="38" width="168" height="74" rx="6" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <use href="#bar-icon" x="84" y="56"/>
+  <use href="#bar-icon" x="84" y="84"/>
+  <use href="#dot-icon" x="200" y="58"/>
+  <use href="#plus-icon" transform="translate(200, 90)"/>
+
+  <text x="305" y="82" text-anchor="middle" font-size="16" font-family="sans-serif" font-weight="bold" fill="#475569">和</text>
+
+  <!-- Sheet 2 -->
+  <text x="464" y="28" text-anchor="middle" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">手工卡纸（乙）</text>
+  <rect x="372" y="38" width="184" height="74" rx="6" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- 5 dots: 2 top, 3 bottom -->
+  <use href="#dot-icon" x="398" y="58"/>
+  <use href="#dot-icon" x="426" y="58"/>
+  <use href="#dot-icon" x="398" y="90"/>
+  <use href="#dot-icon" x="426" y="90"/>
+  <use href="#dot-icon" x="454" y="90"/>
+  <!-- 3 pluses: 2 top-right, 1 bottom-right -->
+  <use href="#plus-icon" transform="translate(492, 58)"/>
+  <use href="#plus-icon" transform="translate(528, 58)"/>
+  <use href="#plus-icon" transform="translate(510, 90)"/>
+
+  <line x1="24" y1="130" x2="596" y2="130" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Target Crown -->
+  <text x="175" y="184" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">目标：做 7 顶相同的皇冠</text>
+  <rect x="320" y="144" width="170" height="66" rx="10" fill="#fefce8" stroke="#f59e0b" stroke-width="1.6"/>
+  <g transform="translate(405, 184)">
+    <rect x="-38" y="8" width="76" height="6" rx="2.5" fill="#1e293b"/>
+    <circle cx="-27" cy="-3" r="8" fill="#1e293b"/>
+    <circle cx="-9" cy="-3" r="8" fill="#1e293b"/>
+    <circle cx="9" cy="-3" r="8" fill="#1e293b"/>
+    <circle cx="27" cy="-3" r="8" fill="#1e293b"/>
+    <use href="#plus-icon" transform="translate(0, -21)"/>
+  </g>
+</svg>

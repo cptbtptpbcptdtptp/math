@@ -15,7 +15,7 @@ difficulty_score: 1180
 reading_load: 中
 cognitive_traps: [单纯凑行/列数而不检查中间格是否至少有2个邻格出口, 误选角格(1,5)导致死胡同]
 has_figure: true
-figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-04-fig1.png]
+figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-04-fig1.svg]
 verified_status: ai_dual_verified
 answer_source: Python程序唯一解验算
 related_archetype_ids: [Q-2026-TRAIN-G1-CM-01, Q-2026-TRAIN-G1-CM-02, Q-2026-TRAIN-G1-CM-03, Q-2026-TRAIN-G1-CM-05, Q-2026-TRAIN-G1-CM-06]
@@ -30,7 +30,7 @@ recall_tags: [A级阶梯母题, C3, C4, 金币迷宫, 度数判死胡同]
 
 请找出阳阳从起点走到终点的唯一路线。
 
-![金币迷宫第4题题面](./assets/Q-2026-TRAIN-G1-CM-04-fig1.png)
+![金币迷宫第4题题面](./assets/Q-2026-TRAIN-G1-CM-04-fig1.svg)
 
 <!-- QUESTION_END_DELIMITER -->
 

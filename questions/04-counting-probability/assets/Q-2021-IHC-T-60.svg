@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 296" width="360" height="296">
+  <rect x="1" y="1" width="358" height="294" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <line x1="65" y1="28" x2="111" y2="28" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="114" cy="28" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="125" y1="28" x2="171" y2="28" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="174" cy="28" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="185" y1="28" x2="231" y2="28" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="234" cy="28" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="245" y1="28" x2="291" y2="28" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="294" cy="28" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="65" y1="88" x2="111" y2="88" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="114" cy="88" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="125" y1="88" x2="171" y2="88" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="174" cy="88" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="185" y1="88" x2="231" y2="88" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="234" cy="88" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="245" y1="88" x2="291" y2="88" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="294" cy="88" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="65" y1="148" x2="111" y2="148" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="114" cy="148" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="125" y1="148" x2="171" y2="148" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="174" cy="148" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="185" y1="148" x2="231" y2="148" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="234" cy="148" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="245" y1="148" x2="291" y2="148" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="294" cy="148" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="125" y1="208" x2="171" y2="208" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="174" cy="208" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="185" y1="208" x2="231" y2="208" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="234" cy="208" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="245" y1="208" x2="291" y2="208" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="294" cy="208" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="125" y1="268" x2="171" y2="268" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="174" cy="268" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="185" y1="268" x2="231" y2="268" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="234" cy="268" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="245" y1="268" x2="291" y2="268" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="294" cy="268" rx="4.5" ry="2.8" fill="#DC2626"/>
+  <line x1="60" y1="33" x2="60" y2="79" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="60" cy="82" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="120" y1="33" x2="120" y2="79" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="120" cy="82" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="180" y1="33" x2="180" y2="79" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="180" cy="82" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="240" y1="33" x2="240" y2="79" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="240" cy="82" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="300" y1="33" x2="300" y2="79" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="300" cy="82" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="60" y1="93" x2="60" y2="139" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="60" cy="142" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="120" y1="93" x2="120" y2="139" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="120" cy="142" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="180" y1="93" x2="180" y2="139" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="180" cy="142" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="240" y1="93" x2="240" y2="139" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="240" cy="142" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="300" y1="93" x2="300" y2="139" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="300" cy="142" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="120" y1="153" x2="120" y2="199" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="120" cy="202" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="180" y1="153" x2="180" y2="199" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="180" cy="202" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="240" y1="153" x2="240" y2="199" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="240" cy="202" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="300" y1="153" x2="300" y2="199" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="300" cy="202" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="120" y1="213" x2="120" y2="259" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="120" cy="262" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="180" y1="213" x2="180" y2="259" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="180" cy="262" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="240" y1="213" x2="240" y2="259" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="240" cy="262" rx="2.8" ry="4.5" fill="#DC2626"/>
+  <line x1="300" y1="213" x2="300" y2="259" stroke="#E5B97E" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="300" cy="262" rx="2.8" ry="4.5" fill="#DC2626"/>
+</svg>

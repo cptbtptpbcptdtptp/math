@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 232" width="700" height="232">
+  <rect x="1" y="1" width="698" height="230" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="44" y="34" width="160" height="160" fill="#FB923C" stroke="#1E293B" stroke-width="3"/>
+  <line x1="124" y1="34" x2="124" y2="194" stroke="#1E293B" stroke-width="3" stroke-dasharray="10,7"/>
+  <text x="84" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">U</text>
+  <text x="164" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">C</text>
+  <text x="84" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">B</text>
+  <text x="164" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">L</text>
+  <line x1="230" y1="114" x2="294" y2="114" stroke="#1E293B" stroke-width="3.5"/>
+  <polygon points="306,114 288,103 288,125" fill="#1E293B"/>
+  <polygon points="334,194 414,194 406,208 342,202" fill="#EA580C" stroke="#1E293B" stroke-width="2.5"/>
+  <rect x="334" y="34" width="80" height="160" fill="#FB923C" stroke="#1E293B" stroke-width="3"/>
+  <line x1="334" y1="114" x2="414" y2="114" stroke="#1E293B" stroke-width="3" stroke-dasharray="10,7"/>
+  <text x="374" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">C</text>
+  <text x="374" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">L</text>
+  <line x1="440" y1="114" x2="504" y2="114" stroke="#1E293B" stroke-width="3.5"/>
+  <polygon points="516,114 498,103 498,125" fill="#1E293B"/>
+  <polygon points="546,54 562,48 562,128 552,128" fill="#C2410C" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="554,48 566,44 566,124 558,124" fill="#EA580C" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="564" y="34" width="84" height="84" fill="#FB923C" stroke="#1E293B" stroke-width="3"/>
+  <text x="606" y="89" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#1E293B">C</text>
+</svg>

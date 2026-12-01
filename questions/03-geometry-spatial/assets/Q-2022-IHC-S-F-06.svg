@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="718" height="458" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="69.0,80.0 153.0,90.0 153.0,174.0 69.0,164.0" fill="#FBBF24" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="153.0,90.0 199.0,66.0 199.0,150.0 153.0,174.0" fill="#38BDF8" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="115.0,56.0 199.0,66.0 153.0,90.0 69.0,80.0" fill="#DC2626" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="111.0" cy="127.0" rx="9.0" ry="9.0" fill="#0F172A"/>
+  <ellipse cx="163.1" cy="103.2" rx="3.8" ry="5.5" transform="rotate(-12 163.1 103.2)" fill="#0F172A"/>
+  <ellipse cx="188.9" cy="136.8" rx="3.8" ry="5.5" transform="rotate(-12 188.9 136.8)" fill="#0F172A"/>
+  <ellipse cx="97.6" cy="76.9" rx="6.0" ry="2.8" transform="rotate(-8 97.6 76.9)" fill="#0F172A"/>
+  <ellipse cx="134.0" cy="73.0" rx="6.0" ry="2.8" transform="rotate(-8 134.0 73.0)" fill="#0F172A"/>
+  <ellipse cx="170.4" cy="69.1" rx="6.0" ry="2.8" transform="rotate(-8 170.4 69.1)" fill="#0F172A"/>
+  <text x="129" y="210" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">A</text>
+  <polygon points="299.0,80.0 383.0,90.0 383.0,174.0 299.0,164.0" fill="#4ADE80" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="383.0,90.0 429.0,66.0 429.0,150.0 383.0,174.0" fill="#38BDF8" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="345.0,56.0 429.0,66.0 383.0,90.0 299.0,80.0" fill="#FBBF24" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="317.5" cy="100.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="364.5" cy="106.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="317.5" cy="147.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="364.5" cy="153.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="393.1" cy="150.2" rx="3.8" ry="5.5" transform="rotate(-12 393.1 150.2)" fill="#0F172A"/>
+  <ellipse cx="418.9" cy="89.8" rx="3.8" ry="5.5" transform="rotate(-12 418.9 89.8)" fill="#0F172A"/>
+  <ellipse cx="364.0" cy="73.0" rx="9.5" ry="4.4" transform="rotate(-8 364.0 73.0)" fill="#0F172A"/>
+  <text x="359" y="210" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">B</text>
+  <polygon points="529.0,80.0 613.0,90.0 613.0,174.0 529.0,164.0" fill="#F43F8E" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="613.0,90.0 659.0,66.0 659.0,150.0 613.0,174.0" fill="#F97316" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="575.0,56.0 659.0,66.0 613.0,90.0 529.0,80.0" fill="#4ADE80" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="547.5" cy="100.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="594.5" cy="106.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="571.0" cy="127.0" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="547.5" cy="147.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="594.5" cy="153.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="622.7" cy="107.6" rx="3.8" ry="5.5" transform="rotate(-12 622.7 107.6)" fill="#0F172A"/>
+  <ellipse cx="622.7" cy="146.3" rx="3.8" ry="5.5" transform="rotate(-12 622.7 146.3)" fill="#0F172A"/>
+  <ellipse cx="636.0" cy="100.7" rx="3.8" ry="5.5" transform="rotate(-12 636.0 100.7)" fill="#0F172A"/>
+  <ellipse cx="636.0" cy="139.3" rx="3.8" ry="5.5" transform="rotate(-12 636.0 139.3)" fill="#0F172A"/>
+  <ellipse cx="649.3" cy="93.7" rx="3.8" ry="5.5" transform="rotate(-12 649.3 93.7)" fill="#0F172A"/>
+  <ellipse cx="649.3" cy="132.4" rx="3.8" ry="5.5" transform="rotate(-12 649.3 132.4)" fill="#0F172A"/>
+  <ellipse cx="583.4" cy="63.5" rx="6.0" ry="2.8" transform="rotate(-8 583.4 63.5)" fill="#0F172A"/>
+  <ellipse cx="630.4" cy="69.1" rx="6.0" ry="2.8" transform="rotate(-8 630.4 69.1)" fill="#0F172A"/>
+  <ellipse cx="557.6" cy="76.9" rx="6.0" ry="2.8" transform="rotate(-8 557.6 76.9)" fill="#0F172A"/>
+  <ellipse cx="604.6" cy="82.5" rx="6.0" ry="2.8" transform="rotate(-8 604.6 82.5)" fill="#0F172A"/>
+  <text x="589" y="210" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">C</text>
+  <polygon points="69.0,294.0 153.0,304.0 153.0,388.0 69.0,378.0" fill="#38BDF8" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="153.0,304.0 199.0,280.0 199.0,364.0 153.0,388.0" fill="#DC2626" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="115.0,270.0 199.0,280.0 153.0,304.0 69.0,294.0" fill="#FBBF24" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="87.5" cy="361.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="134.5" cy="320.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="163.1" cy="364.2" rx="3.8" ry="5.5" transform="rotate(-12 163.1 364.2)" fill="#0F172A"/>
+  <ellipse cx="176.0" cy="334.0" rx="3.8" ry="5.5" transform="rotate(-12 176.0 334.0)" fill="#0F172A"/>
+  <ellipse cx="188.9" cy="303.8" rx="3.8" ry="5.5" transform="rotate(-12 188.9 303.8)" fill="#0F172A"/>
+  <ellipse cx="134.0" cy="287.0" rx="9.5" ry="4.4" transform="rotate(-8 134.0 287.0)" fill="#0F172A"/>
+  <text x="129" y="424" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">D</text>
+  <polygon points="299.0,294.0 383.0,304.0 383.0,388.0 299.0,378.0" fill="#38BDF8" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="383.0,304.0 429.0,280.0 429.0,364.0 383.0,388.0" fill="#F97316" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="345.0,270.0 429.0,280.0 383.0,304.0 299.0,294.0" fill="#DC2626" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="317.5" cy="361.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="364.5" cy="320.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="395.4" cy="315.2" rx="3.8" ry="5.5" transform="rotate(-12 395.4 315.2)" fill="#0F172A"/>
+  <ellipse cx="395.4" cy="339.5" rx="3.8" ry="5.5" transform="rotate(-12 395.4 339.5)" fill="#0F172A"/>
+  <ellipse cx="395.4" cy="363.9" rx="3.8" ry="5.5" transform="rotate(-12 395.4 363.9)" fill="#0F172A"/>
+  <ellipse cx="416.6" cy="304.1" rx="3.8" ry="5.5" transform="rotate(-12 416.6 304.1)" fill="#0F172A"/>
+  <ellipse cx="416.6" cy="328.5" rx="3.8" ry="5.5" transform="rotate(-12 416.6 328.5)" fill="#0F172A"/>
+  <ellipse cx="416.6" cy="352.8" rx="3.8" ry="5.5" transform="rotate(-12 416.6 352.8)" fill="#0F172A"/>
+  <ellipse cx="353.4" cy="277.5" rx="6.0" ry="2.8" transform="rotate(-8 353.4 277.5)" fill="#0F172A"/>
+  <ellipse cx="364.0" cy="287.0" rx="6.0" ry="2.8" transform="rotate(-8 364.0 287.0)" fill="#0F172A"/>
+  <ellipse cx="374.6" cy="296.5" rx="6.0" ry="2.8" transform="rotate(-8 374.6 296.5)" fill="#0F172A"/>
+  <text x="359" y="424" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">E</text>
+  <polygon points="529.0,294.0 613.0,304.0 613.0,388.0 529.0,378.0" fill="#DC2626" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="613.0,304.0 659.0,280.0 659.0,364.0 613.0,388.0" fill="#F97316" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="575.0,270.0 659.0,280.0 613.0,304.0 529.0,294.0" fill="#F43F8E" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="547.5" cy="314.7" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="571.0" cy="341.0" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="594.5" cy="367.3" rx="5.8" ry="5.8" fill="#0F172A"/>
+  <ellipse cx="625.4" cy="315.2" rx="3.8" ry="5.5" transform="rotate(-12 625.4 315.2)" fill="#0F172A"/>
+  <ellipse cx="625.4" cy="339.5" rx="3.8" ry="5.5" transform="rotate(-12 625.4 339.5)" fill="#0F172A"/>
+  <ellipse cx="625.4" cy="363.9" rx="3.8" ry="5.5" transform="rotate(-12 625.4 363.9)" fill="#0F172A"/>
+  <ellipse cx="646.6" cy="304.1" rx="3.8" ry="5.5" transform="rotate(-12 646.6 304.1)" fill="#0F172A"/>
+  <ellipse cx="646.6" cy="328.5" rx="3.8" ry="5.5" transform="rotate(-12 646.6 328.5)" fill="#0F172A"/>
+  <ellipse cx="646.6" cy="352.8" rx="3.8" ry="5.5" transform="rotate(-12 646.6 352.8)" fill="#0F172A"/>
+  <ellipse cx="583.4" cy="277.5" rx="6.0" ry="2.8" transform="rotate(-8 583.4 277.5)" fill="#0F172A"/>
+  <ellipse cx="630.4" cy="283.1" rx="6.0" ry="2.8" transform="rotate(-8 630.4 283.1)" fill="#0F172A"/>
+  <ellipse cx="594.0" cy="287.0" rx="6.0" ry="2.8" transform="rotate(-8 594.0 287.0)" fill="#0F172A"/>
+  <ellipse cx="557.6" cy="290.9" rx="6.0" ry="2.8" transform="rotate(-8 557.6 290.9)" fill="#0F172A"/>
+  <ellipse cx="604.6" cy="296.5" rx="6.0" ry="2.8" transform="rotate(-8 604.6 296.5)" fill="#0F172A"/>
+  <text x="589" y="424" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">F</text>
+</svg>

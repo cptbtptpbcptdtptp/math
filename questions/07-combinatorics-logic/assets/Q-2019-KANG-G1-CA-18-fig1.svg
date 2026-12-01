@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250">
+  <rect x="0" y="0" width="600" height="250" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="300" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#475569">转换机器规则</text>
+  <g transform="translate(150, 42)">
+    <circle cx="0" cy="14" r="11" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+    <polygon points="-44,32 44,32 44,64 0,76 -44,64" fill="#67e8f9" stroke="#0e7490" stroke-width="2" stroke-linejoin="round"/>
+    <text x="0" y="55" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">1红 → 3白</text>
+    <circle cx="-30" cy="96" r="11" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+    <circle cx="0" cy="96" r="11" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+    <circle cx="30" cy="96" r="11" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(450, 42)">
+    <circle cx="0" cy="14" r="11" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+    <polygon points="-44,32 44,32 44,64 0,76 -44,64" fill="#67e8f9" stroke="#0e7490" stroke-width="2" stroke-linejoin="round"/>
+    <text x="0" y="55" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0f172a">1白 → 2红</text>
+    <circle cx="-18" cy="96" r="11" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+    <circle cx="18" cy="96" r="11" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+  </g>
+  <rect x="115" y="172" width="370" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="140" y="206" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1e293b">初始代币（共4枚）：</text>
+  <circle cx="322" cy="201" r="12" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+  <circle cx="356" cy="201" r="12" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+  <circle cx="390" cy="201" r="12" fill="#ef4444" stroke="#7f1d1d" stroke-width="1.8"/>
+  <circle cx="424" cy="201" r="12" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+</svg>

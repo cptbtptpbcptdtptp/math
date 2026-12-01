@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 326" width="660" height="326">
+  <rect x="1" y="1" width="658" height="324" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <g id="roo">
+      <!-- cute clear kangaroo silhouette facing right -->
+      <path d="M-12,11 Q-19,12 -21,6" fill="none" stroke="#9a3412" stroke-width="2.8" stroke-linecap="round"/>
+      <ellipse cx="-2" cy="5" rx="7.5" ry="9" transform="rotate(-15 -2 5)" fill="#c2591a" stroke="#7c2d12" stroke-width="1.2"/>
+      <circle cx="4" cy="-7" r="4.8" fill="#c2591a" stroke="#7c2d12" stroke-width="1.2"/>
+      <ellipse cx="2.5" cy="-13.5" rx="1.6" ry="4.5" transform="rotate(-12 2.5 -13.5)" fill="#c2591a" stroke="#7c2d12" stroke-width="1"/>
+      <ellipse cx="5.5" cy="-13.5" rx="1.6" ry="4.5" transform="rotate(14 5.5 -13.5)" fill="#c2591a" stroke="#7c2d12" stroke-width="1"/>
+      <circle cx="5.8" cy="-7.8" r="1" fill="#0f172a"/>
+      <path d="M2,-1 L8,1" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-4,12 L-4,17 L3,17 M2,12 L2,17 L8,17" fill="none" stroke="#7c2d12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <path d="M48,78 C46,38 115,24 198,26 C276,28 326,56 328,118 C330,178 332,216 322,256 C312,286 248,292 178,286 C102,280 34,264 32,202 C30,148 50,116 48,78 Z" fill="#c5dca0" stroke="#4d7c0f" stroke-width="2"/>
+  <path d="M402,52 C432,26 510,24 566,54 C622,84 636,148 622,206 C608,264 532,294 468,286 C406,278 386,232 396,192 C406,154 374,142 374,110 C374,80 382,70 402,52 Z" fill="#c5dca0" stroke="#4d7c0f" stroke-width="2"/>
+  <use href="#roo" transform="translate(160,56) scale(0.85)"/>
+  <use href="#roo" transform="translate(225,58) scale(0.85)"/>
+  <use href="#roo" transform="translate(282,74) scale(0.85)"/>
+  <use href="#roo" transform="translate(102,92) scale(0.85)"/>
+  <use href="#roo" transform="translate(170,108) scale(0.85)"/>
+  <use href="#roo" transform="translate(235,114) scale(0.85)"/>
+  <use href="#roo" transform="translate(294,128) scale(0.85)"/>
+  <use href="#roo" transform="translate(78,162) scale(1.05)"/>
+  <use href="#roo" transform="translate(144,166) scale(0.85)"/>
+  <use href="#roo" transform="translate(206,168) scale(0.85)"/>
+  <use href="#roo" transform="translate(274,182) scale(0.85)"/>
+  <use href="#roo" transform="translate(124,232) scale(0.85)"/>
+  <use href="#roo" transform="translate(194,236) scale(0.85)"/>
+  <use href="#roo" transform="translate(268,248) scale(1.05)"/>
+  <use href="#roo" transform="translate(466,76) scale(0.95)"/>
+  <use href="#roo" transform="translate(438,152) scale(0.85)"/>
+  <use href="#roo" transform="translate(542,154) scale(1.15)"/>
+  <use href="#roo" transform="translate(492,234) scale(0.9)"/>
+  <text x="180" y="310" text-anchor="middle" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">左边的公园</text>
+  <text x="504" y="310" text-anchor="middle" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">右边的公园</text>
+</svg>

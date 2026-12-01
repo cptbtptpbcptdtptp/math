@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="758" height="338" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="344.0" y="24.0" width="72.0" height="72.0" fill="#F59E0B" stroke="#0F172A" stroke-width="2"/>
+  <line x1="380.0" y1="24.0" x2="380.0" y2="96.0" stroke="#0F172A" stroke-width="2"/>
+  <line x1="344.0" y1="24.0" x2="416.0" y2="96.0" stroke="#0F172A" stroke-width="2"/>
+  <line x1="380.0" y1="60.0" x2="416.0" y2="60.0" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="28.0,242.0 64.0,206.0 136.0,206.0 136.0,242.0 100.0,278.0 64.0,278.0" fill="#F59E0B" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="82.0" y="318" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">A</text>
+  <polygon points="187.5,278.0 289.3,278.0 314.7,252.5 289.3,227.1 263.8,252.5 238.4,227.1 212.9,252.5 187.5,227.1 162.0,252.5" fill="#F59E0B" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="238.4" y="318" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">B</text>
+  <polygon points="344.0,227.1 394.9,176.2 420.4,201.6 420.4,252.5 394.9,278.0" fill="#F59E0B" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="420.4,227.1 445.8,201.6 445.8,252.5" fill="#F59E0B" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="394.9" y="318" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">C</text>
+  <polygon points="510.0,278.0 582.0,278.0 618.0,242.0 582.0,242.0 582.0,206.0 546.0,206.0 546.0,242.0 474.0,242.0" fill="#F59E0B" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="546.0" y="318" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">D</text>
+  <polygon points="670.0,278.0 706.0,278.0 706.0,170.0 724.0,170.0 688.0,134.0 652.0,170.0 670.0,170.0" fill="#F59E0B" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="688.0" y="318" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">E</text>
+</svg>

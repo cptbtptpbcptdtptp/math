@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" width="560" height="270">
+  <rect x="2" y="2" width="556" height="266" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <style>.cap{font-family:system-ui,-apple-system,"PingFang SC",sans-serif;font-size:15px;font-weight:700;fill:#475569;text-anchor:middle;}</style>
+  <polygon points="97,194 139,194 139,152 97,152" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="97,152 139,152 160,134 118,134" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="139,194 160,176 160,134 139,152" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="97,152 139,152 139,110 97,110" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="97,110 139,110 160,92 118,92" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="139,152 160,134 160,92 139,110" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="139,194 181,194 181,152 139,152" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="139,152 181,152 202,134 160,134" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="181,194 202,176 202,134 181,152" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="76,212 118,212 118,170 76,170" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="76,170 118,170 139,152 97,152" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="118,212 139,194 139,152 118,170" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,176 384,176 384,134 342,134" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,134 384,134 405,116 363,116" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,176 405,158 405,116 384,134" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,134 384,134 384,92 342,92" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,92 384,92 405,74 363,74" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,134 405,116 405,74 384,92" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,92 384,92 384,50 342,50" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,50 384,50 405,32 363,32" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,92 405,74 405,32 384,50" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,176 426,176 426,134 384,134" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,134 426,134 447,116 405,116" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="426,176 447,158 447,116 426,134" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,134 426,134 426,92 384,92" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,92 426,92 447,74 405,74" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="426,134 447,116 447,74 426,92" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="426,176 468,176 468,134 426,134" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="426,134 468,134 489,116 447,116" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="468,176 489,158 489,116 468,134" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="321,194 363,194 363,152 321,152" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="321,152 363,152 384,134 342,134" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="363,194 384,176 384,134 363,152" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="321,152 363,152 363,110 321,110" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="321,110 363,110 384,92 342,92" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="363,152 384,134 384,92 363,110" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="300,212 342,212 342,170 300,170" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="300,170 342,170 363,152 321,152" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,212 363,194 363,152 342,170" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,212 384,212 384,170 342,170" fill="#DBEAFE" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="342,170 384,170 405,152 363,152" fill="#EFF6FF" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="384,212 405,194 405,152 384,170" fill="#93C5FD" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="128" y="246" class="cap">图 1</text>
+  <text x="400" y="246" class="cap">图 2</text>
+</svg>

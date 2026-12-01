@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 230" width="590" height="230">
+  <rect x="2" y="2" width="586" height="226" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="58" y="48" font-family="sans-serif" font-size="20" font-weight="600" fill="#1E293B">如果</text>
+  <rect x="110" y="23" width="32" height="32" fill="#22A83B" stroke="#0F172A" stroke-width="2"/>
+  <text x="155" y="48" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E293B">= 3 ，那么</text>
+  <circle cx="290" cy="39" r="17" fill="#D81B60" stroke="#0F172A" stroke-width="2"/>
+  <text x="320" y="48" font-family="sans-serif" font-size="22" font-weight="700" fill="#DC2626">= ?</text>
+  <rect x="35.0" y="178" width="240" height="8" rx="2" fill="#FB923C" stroke="#0F172A" stroke-width="1.8"/>
+  <polygon points="155,186 143,206 167,206" fill="#F97316" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="70" cy="161" r="17" fill="#D81B60" stroke="#0F172A" stroke-width="1.8"/>
+  <polygon points="108,144.6 89.0,178 127.0,178" fill="#FACC15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="89,111.6 70.0,145 108.0,145" fill="#FACC15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="202" cy="161" r="17" fill="#D81B60" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="222" y="144" width="34" height="34" fill="#22A83B" stroke="#0F172A" stroke-width="1.8"/>
+  <polygon points="239,110.6 220.0,144 258.0,144" fill="#FACC15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="315.0" y="178" width="240" height="8" rx="2" fill="#FB923C" stroke="#0F172A" stroke-width="1.8"/>
+  <polygon points="435,186 423,206 447,206" fill="#F97316" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="348" cy="161" r="17" fill="#D81B60" stroke="#0F172A" stroke-width="1.8"/>
+  <rect x="368" y="144" width="34" height="34" fill="#22A83B" stroke="#0F172A" stroke-width="1.8"/>
+  <polygon points="486,144.6 467.0,178 505.0,178" fill="#FACC15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="524,144.6 505.0,178 543.0,178" fill="#FACC15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="505,111.6 486.0,145 524.0,145" fill="#FACC15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

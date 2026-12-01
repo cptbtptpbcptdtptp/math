@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 382" width="404" height="382">
+  <rect width="404" height="382" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <style>text { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; } .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }</style>
+  <text x="202.0" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">金币迷宫 · 第 5 题（5×5｜共 14 枚金币）</text>
+  <text x="120.0" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">3</text>
+  <text x="168.0" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">2</text>
+  <text x="216.0" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">2</text>
+  <text x="264.0" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">3</text>
+  <text x="312.0" y="54" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">4</text>
+  <text x="358" y="96.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">0</text>
+  <text x="358" y="144.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">4</text>
+  <text x="358" y="192.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">5</text>
+  <text x="358" y="240.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">2</text>
+  <text x="358" y="288.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" class="mono">3</text>
+  <rect x="96" y="66" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="144" y="66" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="192" y="66" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="240" y="66" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="288" y="66" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="96" y="114" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="144" y="114" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="192" y="114" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="240" y="114" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="288" y="114" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="96" y="162" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="144" y="162" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="192" y="162" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="240" y="162" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="288" y="162" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="96" y="210" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="144" y="210" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="192" y="210" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="240" y="210" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="288" y="210" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="96" y="258" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="144" y="258" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="192" y="258" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="240" y="258" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="288" y="258" width="48" height="48" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="96" y="66" width="240" height="240" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="216.0" y1="312" x2="216.0" y2="329" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="216.0,336 210.5,327 221.5,327" fill="#d97706"/>
+  <text x="216.0" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">终点</text>
+  <text x="202.0" y="368" text-anchor="middle" font-size="11.5" fill="#475569">起点：？（请逆推）｜终点 → (第5行,第3列)</text>
+</svg>
