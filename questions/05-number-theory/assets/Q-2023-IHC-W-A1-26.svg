@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 232" width="500" height="232">
+  <rect x="2" y="2" width="496" height="228" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="20" y="18" width="460" height="196" rx="10" fill="#BAE6FD"/>
+  <rect x="20" y="106" width="460" height="108" rx="0" fill="#38BDF8" fill-opacity="0.65"/>
+  <ellipse cx="105" cy="52" rx="34" ry="14" fill="#FFFFFF" fill-opacity="0.9"/>
+  <ellipse cx="265" cy="44" rx="44" ry="16" fill="#FFFFFF" fill-opacity="0.9"/>
+  <ellipse cx="410" cy="56" rx="32" ry="13" fill="#FFFFFF" fill-opacity="0.9"/>
+  <ellipse cx="112" cy="158" rx="52" ry="20" fill="#22C55E" stroke="#15803D" stroke-width="2.2"/>
+  <polygon points="112,158 158,148 164,156" fill="#38BDF8"/>
+  <text x="112" y="198" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">A</text>
+  <ellipse cx="250" cy="158" rx="52" ry="20" fill="#22C55E" stroke="#15803D" stroke-width="2.2"/>
+  <polygon points="250,158 296,148 302,156" fill="#38BDF8"/>
+  <text x="250" y="198" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">B</text>
+  <ellipse cx="388" cy="158" rx="52" ry="20" fill="#22C55E" stroke="#15803D" stroke-width="2.2"/>
+  <polygon points="388,158 434,148 440,156" fill="#38BDF8"/>
+  <text x="388" y="198" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">C</text>
+  <g transform="translate(112,130)"><ellipse cx="0" cy="8" rx="22" ry="18" fill="#4ADE80" stroke="#166534" stroke-width="2"/><ellipse cx="0" cy="12" rx="13" ry="10" fill="#DCFCE7"/><circle cx="-11" cy="-10" r="8" fill="#4ADE80" stroke="#166534" stroke-width="2"/><circle cx="11" cy="-10" r="8" fill="#4ADE80" stroke="#166534" stroke-width="2"/><circle cx="-11" cy="-10" r="4" fill="#FFFFFF"/><circle cx="-11" cy="-10" r="2.2" fill="#0F172A"/><circle cx="11" cy="-10" r="4" fill="#FFFFFF"/><circle cx="11" cy="-10" r="2.2" fill="#0F172A"/><path d="M -8 1 Q 0 7 8 1" fill="none" stroke="#166534" stroke-width="2" stroke-linecap="round"/></g>
+</svg>

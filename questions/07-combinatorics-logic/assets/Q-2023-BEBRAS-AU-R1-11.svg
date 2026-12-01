@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 366" width="700" height="366">
+  <rect x="2" y="2" width="696" height="362" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="350" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">汉堡食材图例 与 4 个候选汉堡</text>
+  <rect x="20" y="42" width="660" height="58" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <path d="M 34 66 A 34 18 0 0 1 102 66 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/>
+  <circle cx="56" cy="56" r="1.5" fill="#FEF3C7"/><circle cx="72" cy="53" r="1.5" fill="#FEF3C7"/><circle cx="84" cy="58" r="1.5" fill="#FEF3C7"/>
+  <text x="68" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">面包</text>
+  <rect x="128" y="54" width="68" height="11" rx="5" fill="#57260D" stroke="#291005" stroke-width="1.4"/>
+  <text x="162" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">肉饼</text>
+  <path d="M 228 60 Q 238 54 247 60 T 265 60 T 284 60" fill="none" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="256" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">番茄酱</text>
+  <polygon points="315,58 350,54 385,58 350,64" fill="#FACC15" stroke="#A16207" stroke-width="1.4"/>
+  <text x="350" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">芝士</text>
+  <path d="M 410 60 Q 419 52 428 60 Q 436 52 444 60 Q 452 52 460 60 Q 469 52 478 60 L 476 65 L 412 65 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.3"/>
+  <text x="444" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">生菜</text>
+  <ellipse cx="522" cy="60" rx="12" ry="5" fill="#65A30D" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="552" cy="60" rx="12" ry="5" fill="#84CC16" stroke="#365314" stroke-width="1.3"/>
+  <text x="538" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">酸黄瓜</text>
+  <ellipse cx="632" cy="60" rx="28" ry="5.5" fill="none" stroke="#C084FC" stroke-width="3"/>
+  <ellipse cx="632" cy="60" rx="18" ry="3.2" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <text x="632" y="90" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">洋葱</text>
+  <rect x="34" y="114" width="140" height="236" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="104" y="136" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" fill="#B45309">(A)</text>
+  <path d="M 70 164 A 34 18 0 0 1 138 164 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/>
+  <circle cx="92" cy="154" r="1.5" fill="#FEF3C7"/><circle cx="108" cy="151" r="1.5" fill="#FEF3C7"/><circle cx="120" cy="156" r="1.5" fill="#FEF3C7"/>
+  <ellipse cx="104" cy="181" rx="28" ry="5.5" fill="none" stroke="#C084FC" stroke-width="3"/>
+  <ellipse cx="104" cy="181" rx="18" ry="3.2" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <ellipse cx="88" cy="204" rx="12" ry="5" fill="#65A30D" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="118" cy="204" rx="12" ry="5" fill="#84CC16" stroke="#365314" stroke-width="1.3"/>
+  <path d="M 70 227 Q 79 219 88 227 Q 96 219 104 227 Q 112 219 120 227 Q 129 219 138 227 L 136 232 L 72 232 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.3"/>
+  <polygon points="69,248 104,244 139,248 104,254" fill="#FACC15" stroke="#A16207" stroke-width="1.4"/>
+  <path d="M 76 273 Q 86 267 95 273 T 113 273 T 132 273" fill="none" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="70" y="290" width="68" height="11" rx="5" fill="#57260D" stroke="#291005" stroke-width="1.4"/>
+  <rect x="70" y="313" width="68" height="12" rx="5" fill="#D97706" stroke="#92400E" stroke-width="1.5"/>
+  <rect x="198" y="114" width="140" height="236" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="268" y="136" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" fill="#B45309">(B)</text>
+  <path d="M 234 164 A 34 18 0 0 1 302 164 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/>
+  <circle cx="256" cy="154" r="1.5" fill="#FEF3C7"/><circle cx="272" cy="151" r="1.5" fill="#FEF3C7"/><circle cx="284" cy="156" r="1.5" fill="#FEF3C7"/>
+  <ellipse cx="252" cy="181" rx="12" ry="5" fill="#65A30D" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="282" cy="181" rx="12" ry="5" fill="#84CC16" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="268" cy="204" rx="28" ry="5.5" fill="none" stroke="#C084FC" stroke-width="3"/>
+  <ellipse cx="268" cy="204" rx="18" ry="3.2" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <polygon points="233,225 268,221 303,225 268,231" fill="#FACC15" stroke="#A16207" stroke-width="1.4"/>
+  <path d="M 240 250 Q 250 244 259 250 T 277 250 T 296 250" fill="none" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="234" y="267" width="68" height="11" rx="5" fill="#57260D" stroke="#291005" stroke-width="1.4"/>
+  <path d="M 234 296 Q 243 288 252 296 Q 260 288 268 296 Q 276 288 284 296 Q 293 288 302 296 L 300 301 L 236 301 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.3"/>
+  <rect x="234" y="313" width="68" height="12" rx="5" fill="#D97706" stroke="#92400E" stroke-width="1.5"/>
+  <rect x="362" y="114" width="140" height="236" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="432" y="136" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" fill="#B45309">(C)</text>
+  <path d="M 398 164 A 34 18 0 0 1 466 164 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/>
+  <circle cx="420" cy="154" r="1.5" fill="#FEF3C7"/><circle cx="436" cy="151" r="1.5" fill="#FEF3C7"/><circle cx="448" cy="156" r="1.5" fill="#FEF3C7"/>
+  <path d="M 398 181 Q 407 173 416 181 Q 424 173 432 181 Q 440 173 448 181 Q 457 173 466 181 L 464 186 L 400 186 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.3"/>
+  <ellipse cx="416" cy="204" rx="12" ry="5" fill="#65A30D" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="446" cy="204" rx="12" ry="5" fill="#84CC16" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="432" cy="227" rx="28" ry="5.5" fill="none" stroke="#C084FC" stroke-width="3"/>
+  <ellipse cx="432" cy="227" rx="18" ry="3.2" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <path d="M 404 250 Q 414 244 423 250 T 441 250 T 460 250" fill="none" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+  <polygon points="397,271 432,267 467,271 432,277" fill="#FACC15" stroke="#A16207" stroke-width="1.4"/>
+  <rect x="398" y="290" width="68" height="11" rx="5" fill="#57260D" stroke="#291005" stroke-width="1.4"/>
+  <rect x="398" y="313" width="68" height="12" rx="5" fill="#D97706" stroke="#92400E" stroke-width="1.5"/>
+  <rect x="526" y="114" width="140" height="236" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="596" y="136" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" fill="#B45309">(D)</text>
+  <path d="M 562 164 A 34 18 0 0 1 630 164 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/>
+  <circle cx="584" cy="154" r="1.5" fill="#FEF3C7"/><circle cx="600" cy="151" r="1.5" fill="#FEF3C7"/><circle cx="612" cy="156" r="1.5" fill="#FEF3C7"/>
+  <ellipse cx="580" cy="181" rx="12" ry="5" fill="#65A30D" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="610" cy="181" rx="12" ry="5" fill="#84CC16" stroke="#365314" stroke-width="1.3"/>
+  <ellipse cx="596" cy="204" rx="28" ry="5.5" fill="none" stroke="#C084FC" stroke-width="3"/>
+  <ellipse cx="596" cy="204" rx="18" ry="3.2" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <path d="M 562 227 Q 571 219 580 227 Q 588 219 596 227 Q 604 219 612 227 Q 621 219 630 227 L 628 232 L 564 232 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.3"/>
+  <polygon points="561,248 596,244 631,248 596,254" fill="#FACC15" stroke="#A16207" stroke-width="1.4"/>
+  <path d="M 568 273 Q 578 267 587 273 T 605 273 T 624 273" fill="none" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="562" y="290" width="68" height="11" rx="5" fill="#57260D" stroke="#291005" stroke-width="1.4"/>
+  <rect x="562" y="313" width="68" height="12" rx="5" fill="#D97706" stroke="#92400E" stroke-width="1.5"/>
+</svg>

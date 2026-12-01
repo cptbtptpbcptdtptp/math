@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210">
+  <rect x="1" y="1" width="618" height="208" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Group 1: 2 rows -->
+  <circle cx="100.0" cy="124.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="86.5" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="113.5" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="100" y="185" text-anchor="middle" font-size="14" font-weight="600" fill="#475569" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">第 1 组</text>
+  <!-- Group 2: 3 rows -->
+  <circle cx="250.0" cy="101.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="236.5" cy="124.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="263.5" cy="124.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="223.0" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="250.0" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="277.0" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="250" y="185" text-anchor="middle" font-size="14" font-weight="600" fill="#475569" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">第 2 组</text>
+  <!-- Group 3: 4 rows -->
+  <circle cx="435.0" cy="77.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="421.5" cy="101.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="448.5" cy="101.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="408.0" cy="124.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="435.0" cy="124.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="462.0" cy="124.5" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="394.5" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="421.5" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="448.5" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="475.5" cy="148.0" r="10.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="435" y="185" text-anchor="middle" font-size="14" font-weight="600" fill="#475569" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">第 3 组</text>
+  <circle cx="542" cy="128" r="3.2" fill="#64748b"/>
+  <circle cx="558" cy="128" r="3.2" fill="#64748b"/>
+  <circle cx="574" cy="128" r="3.2" fill="#64748b"/>
+  <text x="558" y="185" text-anchor="middle" font-size="14" font-weight="600" fill="#64748b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">…… 第 5 组？</text>
+</svg>

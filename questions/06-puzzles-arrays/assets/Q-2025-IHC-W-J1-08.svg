@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="270" height="200">
+  <rect x="1" y="1" width="268" height="198" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="135" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">熊</text>
+  <text x="195" y="64" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">大</text>
+  <text x="75" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0f172a">+</text>
+  <text x="135" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">熊</text>
+  <text x="195" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">二</text>
+  <line x1="48" y1="130" x2="225" y2="130" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="75" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">二</text>
+  <text x="135" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">大</text>
+  <text x="195" y="168" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="28" font-weight="bold" fill="#0f172a">熊</text>
+</svg>

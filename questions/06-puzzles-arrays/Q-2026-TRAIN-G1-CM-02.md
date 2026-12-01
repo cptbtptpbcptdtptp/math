@@ -15,7 +15,7 @@ difficulty_score: 980
 reading_load: 中
 cognitive_traps: [忘记先处理0列封死空格, 从第3行1列起手误向下转而未看第1列总数为1]
 has_figure: true
-figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-02-fig1.png]
+figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-02-fig1.svg]
 verified_status: ai_dual_verified
 answer_source: Python程序唯一解验算
 related_archetype_ids: [Q-2026-TRAIN-G1-CM-01, Q-2026-TRAIN-G1-CM-03, Q-2026-TRAIN-G1-CM-04, Q-2026-TRAIN-G1-CM-05, Q-2026-TRAIN-G1-CM-06]
@@ -30,7 +30,7 @@ recall_tags: [A级阶梯母题, C1, C2, 金币迷宫, 0线索排雷]
 
 请找出阳阳从起点走到终点的唯一路线。
 
-![金币迷宫第2题题面](./assets/Q-2026-TRAIN-G1-CM-02-fig1.png)
+![金币迷宫第2题题面](./assets/Q-2026-TRAIN-G1-CM-02-fig1.svg)
 
 <!-- QUESTION_END_DELIMITER -->
 

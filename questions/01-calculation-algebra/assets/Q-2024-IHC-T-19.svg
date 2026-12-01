@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 198" width="240" height="198">
+  <rect x="1" y="1" width="238" height="196" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="52,32 37.3,57.9 66.7,57.9" fill="#FDE047" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="86" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#334155">＋</text>
+  <text x="116" y="56" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="26" font-weight="700" fill="#0F172A">2</text>
+  <text x="150" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#2563EB">＝</text>
+  <text x="184" y="56" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="26" font-weight="700" fill="#0F172A">7</text>
+  <polygon points="52.0,86.0 56.1,96.3 67.2,97.1 58.7,104.2 61.4,114.9 52.0,109.0 42.6,114.9 45.3,104.2 36.8,97.1 47.9,96.3" fill="#FB923C" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="86" y="110" text-anchor="middle" font-size="24" font-weight="700" fill="#334155">－</text>
+  <polygon points="118,88 103.3,113.9 132.7,113.9" fill="#FDE047" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <text x="154" y="110" text-anchor="middle" font-size="24" font-weight="700" fill="#2563EB">＝</text>
+  <text x="186" y="112" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="26" font-weight="700" fill="#0F172A">7</text>
+  <polygon points="52.0,142.0 56.1,152.3 67.2,153.1 58.7,160.2 61.4,170.9 52.0,165.0 42.6,170.9 45.3,160.2 36.8,153.1 47.9,152.3" fill="#FB923C" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="90" y="166" text-anchor="middle" font-size="24" font-weight="700" fill="#2563EB">＝</text>
+  <text x="128" y="168" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="26" font-weight="700" fill="#DC2626">？</text>
+</svg>

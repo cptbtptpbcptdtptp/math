@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298" width="640" height="298">
+  <rect x="2" y="2" width="636" height="294" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="320" y="34" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">6 件折叠好的衬衫 与 4 层抽屉柜</text>
+  <rect x="44" y="218" width="210" height="32" rx="8" fill="#93C5FD" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="54" y="188" width="76" height="30" rx="10" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="92" y="208" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#1D4ED8">床头枕</text>
+  <rect x="148" y="198" width="84" height="18" rx="4" fill="#1E3A8A" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="168" y1="207" x2="212" y2="207" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect x="148" y="178" width="84" height="18" rx="4" fill="#F97316" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="168" y1="187" x2="212" y2="187" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect x="148" y="158" width="84" height="18" rx="4" fill="#EC4899" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="168" y1="167" x2="212" y2="167" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect x="148" y="138" width="84" height="18" rx="4" fill="#7C3AED" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="168" y1="147" x2="212" y2="147" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect x="148" y="118" width="84" height="18" rx="4" fill="#3B82F6" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="168" y1="127" x2="212" y2="127" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <rect x="148" y="98" width="84" height="18" rx="4" fill="#22C55E" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="168" y1="107" x2="212" y2="107" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.5"/>
+  <text x="190" y="88" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">共 6 件衬衫</text>
+  <defs><marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/></marker></defs>
+  <line x1="268" y1="158" x2="314" y2="158" stroke="#64748B" stroke-width="2.5" marker-end="url(#arr1)"/>
+  <text x="291" y="146" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">每次 1 件</text>
+  <rect x="332" y="64" width="248" height="196" rx="10" fill="#D6C2AE" stroke="#78563A" stroke-width="2"/>
+  <rect x="346" y="74" width="150" height="38" rx="5" fill="#9A6638" stroke="#5C3A1E" stroke-width="1.5"/>
+  <polygon points="421.0,81.0 424.2,88.6 432.4,89.3 426.2,94.7 428.1,102.7 421.0,98.5 413.9,102.7 415.8,94.7 409.6,89.3 417.8,88.6" fill="#FBBF24" stroke="#78350F" stroke-width="1.2"/>
+  <text x="506" y="98" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">第 1 层 (A)</text>
+  <rect x="346" y="120" width="150" height="38" rx="5" fill="#9A6638" stroke="#5C3A1E" stroke-width="1.5"/>
+  <circle cx="421" cy="139" r="10.5" fill="#FBBF24" stroke="#78350F" stroke-width="1.2"/>
+  <text x="506" y="144" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">第 2 层 (B)</text>
+  <rect x="346" y="166" width="150" height="38" rx="5" fill="#9A6638" stroke="#5C3A1E" stroke-width="1.5"/>
+  <rect x="411.5" y="175.5" width="19" height="19" rx="2" fill="#FBBF24" stroke="#78350F" stroke-width="1.2"/>
+  <text x="506" y="190" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">第 3 层 (C)</text>
+  <rect x="346" y="212" width="150" height="38" rx="5" fill="#9A6638" stroke="#5C3A1E" stroke-width="1.5"/>
+  <path d="M 426 222 A 10 10 0 1 0 426 240 A 7.5 7.5 0 1 1 426 222 Z" fill="#FBBF24" stroke="#78350F" stroke-width="1.2"/>
+  <text x="506" y="236" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">第 4 层 (D)</text>
+  <text x="320" y="282" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#475569">规则：从最上层 ★ 依次往下放到 ☾，放完最底层后回到最上层重新开始</text>
+</svg>

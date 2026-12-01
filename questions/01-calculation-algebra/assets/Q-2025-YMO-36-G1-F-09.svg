@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210">
+  <rect x="1" y="1" width="438" height="208" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="90,32 75,58 105,58" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="138" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">+</text>
+  <polygon points="186,32 171,58 201,58" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="234" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">+</text>
+  <polygon points="282,32 267,58 297,58" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="330" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">=</text>
+  <text x="372" y="54" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">6</text>
+  <polygon points="90.0,90.5 94.0,100.5 104.7,101.2 96.5,108.1 99.1,118.5 90.0,112.8 80.9,118.5 83.5,108.1 75.3,101.2 86.0,100.5" fill="#fffbeb" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="138" y="114" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">+</text>
+  <polygon points="186.0,90.5 190.0,100.5 200.7,101.2 192.5,108.1 195.1,118.5 186.0,112.8 176.9,118.5 179.5,108.1 171.3,101.2 182.0,100.5" fill="#fffbeb" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="234" y="114" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">−</text>
+  <polygon points="282,92 267,118 297,118" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="330" y="114" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">=</text>
+  <text x="372" y="114" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">8</text>
+  <polygon points="90,152 75,178 105,178" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="138" y="174" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">+</text>
+  <rect x="173" y="153" width="26" height="26" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+  <text x="234" y="174" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">+</text>
+  <polygon points="282.0,150.5 286.0,160.5 296.7,161.2 288.5,168.1 291.1,178.5 282.0,172.8 272.9,178.5 275.5,168.1 267.3,161.2 278.0,160.5" fill="#fffbeb" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="330" y="174" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">=</text>
+  <text x="372" y="174" text-anchor="middle" font-size="24" font-weight="700" fill="#1e293b" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">10</text>
+</svg>

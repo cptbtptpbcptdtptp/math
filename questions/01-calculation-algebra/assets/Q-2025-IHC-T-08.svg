@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" width="500" height="130">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="496" height="126" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="85" cy="65" r="38" fill="#18A4E0" stroke="#0C7BB3" stroke-width="2"/>
+  <text x="85" y="75" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">18</text>
+  <circle cx="195" cy="65" r="38" fill="#18A4E0" stroke="#0C7BB3" stroke-width="2"/>
+  <text x="195" y="75" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">23</text>
+  <circle cx="305" cy="65" r="38" fill="#18A4E0" stroke="#0C7BB3" stroke-width="2"/>
+  <text x="305" y="75" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">26</text>
+  <circle cx="415" cy="65" r="38" fill="#18A4E0" stroke="#0C7BB3" stroke-width="2"/>
+  <text x="415" y="75" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF">24</text>
+</svg>

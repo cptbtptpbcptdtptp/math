@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 184" width="600" height="184">
+  <rect x="0" y="0" width="600" height="184" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="105,148 93,166 117,166" fill="#1E293B"/>
+  <rect x="29" y="143" width="152" height="6" rx="2" fill="#1E293B"/>
+  <rect x="41" y="117" width="30" height="26" fill="#A3E635" stroke="#1E293B" stroke-width="2"/>
+  <text x="56.0" y="136" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">A</text>
+  <rect x="41" y="91" width="30" height="26" fill="#A3E635" stroke="#1E293B" stroke-width="2"/>
+  <text x="56.0" y="110" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">A</text>
+  <rect x="139" y="117" width="30" height="26" fill="#F472B6" stroke="#1E293B" stroke-width="2"/>
+  <text x="154.0" y="136" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">B</text>
+  <polygon points="300,148 288,166 312,166" fill="#1E293B"/>
+  <rect x="224" y="143" width="152" height="6" rx="2" fill="#1E293B"/>
+  <rect x="236" y="117" width="30" height="26" fill="#67E8F9" stroke="#1E293B" stroke-width="2"/>
+  <text x="251.0" y="136" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">C</text>
+  <rect x="236" y="91" width="30" height="26" fill="#67E8F9" stroke="#1E293B" stroke-width="2"/>
+  <text x="251.0" y="110" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">C</text>
+  <rect x="236" y="65" width="30" height="26" fill="#A3E635" stroke="#1E293B" stroke-width="2"/>
+  <text x="251.0" y="84" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">A</text>
+  <rect x="334" y="117" width="30" height="26" fill="#F472B6" stroke="#1E293B" stroke-width="2"/>
+  <text x="349.0" y="136" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">B</text>
+  <polygon points="495,148 483,166 507,166" fill="#1E293B"/>
+  <rect x="419" y="143" width="152" height="6" rx="2" fill="#1E293B"/>
+  <rect x="431" y="117" width="30" height="26" fill="#F472B6" stroke="#1E293B" stroke-width="2"/>
+  <text x="446.0" y="136" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">B</text>
+  <rect x="431" y="91" width="30" height="26" fill="#A3E635" stroke="#1E293B" stroke-width="2"/>
+  <text x="446.0" y="110" font-family="Georgia, serif" font-size="17" font-style="italic" font-weight="bold" fill="#0F172A" text-anchor="middle">A</text>
+  <text x="541" y="132" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#0F172A" text-anchor="middle">?</text>
+</svg>

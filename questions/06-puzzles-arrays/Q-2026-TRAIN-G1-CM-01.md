@@ -15,7 +15,7 @@ difficulty_score: 900
 reading_load: 中
 cognitive_traps: [误以为可以斜着走, 忽略起点与终点格内各自带1枚金币]
 has_figure: true
-figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-01-fig1.png]
+figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-01-fig1.svg]
 verified_status: ai_dual_verified
 answer_source: Python程序唯一解验算
 related_archetype_ids: [Q-2026-TRAIN-G1-CM-02, Q-2026-TRAIN-G1-CM-03, Q-2026-TRAIN-G1-CM-04, Q-2026-TRAIN-G1-CM-05, Q-2026-TRAIN-G1-CM-06]
@@ -31,7 +31,7 @@ recall_tags: [A级阶梯母题, C1, 金币迷宫, 满行满列直推, 逻辑路�
 
 请找出阳阳从起点走到终点的唯一路线。
 
-![金币迷宫第1题题面](./assets/Q-2026-TRAIN-G1-CM-01-fig1.png)
+![金币迷宫第1题题面](./assets/Q-2026-TRAIN-G1-CM-01-fig1.svg)
 
 <!-- QUESTION_END_DELIMITER -->
 

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 185" width="680" height="185">
+  <rect x="1" y="1" width="678" height="183" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <rect id="sq" x="-6" y="-6" width="12" height="12" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+    <polygon id="tr" points="0,-7 7,6 -7,6" fill="#fef3c7" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle id="ci" cx="0" cy="0" r="6" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.6"/>
+  </defs>
+  <g transform="translate(74, 82)">
+    <ellipse cx="0" cy="0" rx="56" ry="44" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+    <use href="#sq" transform="translate(-20, -18)"/>
+    <use href="#ci" transform="translate(2, -18)"/>
+    <use href="#tr" transform="translate(24, -18)"/>
+    <use href="#sq" transform="translate(-32, 3)"/>
+    <use href="#tr" transform="translate(-10, 3)"/>
+    <use href="#tr" transform="translate(13, 3)"/>
+    <use href="#tr" transform="translate(35, 3)"/>
+    <use href="#ci" transform="translate(0, 23)"/>
+    <text x="0" y="76" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+  <g transform="translate(202, 82)">
+    <ellipse cx="0" cy="0" rx="56" ry="44" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+    <use href="#sq" transform="translate(-22, -20)"/>
+    <use href="#sq" transform="translate(2, -20)"/>
+    <use href="#tr" transform="translate(24, -20)"/>
+    <use href="#sq" transform="translate(-35, 0)"/>
+    <use href="#ci" transform="translate(-13, 0)"/>
+    <use href="#ci" transform="translate(11, 0)"/>
+    <use href="#sq" transform="translate(34, 0)"/>
+    <use href="#ci" transform="translate(-20, 21)"/>
+    <use href="#tr" transform="translate(2, 21)"/>
+    <use href="#ci" transform="translate(24, 21)"/>
+    <text x="0" y="76" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+  <g transform="translate(330, 82)">
+    <ellipse cx="0" cy="0" rx="56" ry="44" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+    <use href="#sq" transform="translate(-22, -21)"/>
+    <use href="#sq" transform="translate(0, -21)"/>
+    <use href="#tr" transform="translate(22, -21)"/>
+    <use href="#sq" transform="translate(-36, 0)"/>
+    <use href="#tr" transform="translate(-18, 0)"/>
+    <use href="#tr" transform="translate(0, 0)"/>
+    <use href="#tr" transform="translate(18, 0)"/>
+    <use href="#sq" transform="translate(36, 0)"/>
+    <use href="#ci" transform="translate(-20, 21)"/>
+    <use href="#ci" transform="translate(2, 21)"/>
+    <use href="#sq" transform="translate(24, 21)"/>
+    <text x="0" y="76" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+  <g transform="translate(458, 82)">
+    <ellipse cx="0" cy="0" rx="56" ry="44" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+    <use href="#tr" transform="translate(-22, -20)"/>
+    <use href="#sq" transform="translate(0, -20)"/>
+    <use href="#tr" transform="translate(22, -20)"/>
+    <use href="#sq" transform="translate(-34, 0)"/>
+    <use href="#tr" transform="translate(-12, 0)"/>
+    <use href="#ci" transform="translate(12, 0)"/>
+    <use href="#sq" transform="translate(34, 0)"/>
+    <use href="#sq" transform="translate(-16, 21)"/>
+    <use href="#sq" transform="translate(16, 21)"/>
+    <text x="0" y="76" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+  <g transform="translate(586, 82)">
+    <ellipse cx="0" cy="0" rx="56" ry="44" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+    <use href="#sq" transform="translate(-20, -19)"/>
+    <use href="#sq" transform="translate(4, -19)"/>
+    <use href="#tr" transform="translate(26, -19)"/>
+    <use href="#sq" transform="translate(-28, 2)"/>
+    <use href="#ci" transform="translate(0, 2)"/>
+    <use href="#sq" transform="translate(28, 2)"/>
+    <use href="#tr" transform="translate(-8, 22)"/>
+    <text x="0" y="76" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

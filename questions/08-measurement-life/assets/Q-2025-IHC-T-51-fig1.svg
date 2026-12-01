@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 315" width="520" height="315">
+  <rect x="2" y="2" width="516" height="311" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="34" y="96" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">放入前</text>
+  <text x="34" y="248" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">放入后</text>
+  <line x1="72" y1="98" x2="448" y2="98" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="125" y="38" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">A</text>
+  <path d="M 91.0 98 L 91.0 132 A 34.0 8.5 0 0 0 159.0 132 L 159.0 98 Z" fill="#BAE6FD" stroke="none"/>
+  <ellipse cx="125" cy="98" rx="34.0" ry="8.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <line x1="91.0" y1="54" x2="91.0" y2="132" stroke="#334155" stroke-width="2"/>
+  <line x1="159.0" y1="54" x2="159.0" y2="132" stroke="#334155" stroke-width="2"/>
+  <path d="M 91.0 132 A 34.0 8.5 0 0 0 159.0 132" fill="none" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="125" cy="54" rx="34.0" ry="8.5" fill="none" stroke="#334155" stroke-width="2"/><text x="260" y="38" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">B</text>
+  <path d="M 226.0 98 L 226.0 132 A 34.0 8.5 0 0 0 294.0 132 L 294.0 98 Z" fill="#BAE6FD" stroke="none"/>
+  <ellipse cx="260" cy="98" rx="34.0" ry="8.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <line x1="226.0" y1="54" x2="226.0" y2="132" stroke="#334155" stroke-width="2"/>
+  <line x1="294.0" y1="54" x2="294.0" y2="132" stroke="#334155" stroke-width="2"/>
+  <path d="M 226.0 132 A 34.0 8.5 0 0 0 294.0 132" fill="none" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="260" cy="54" rx="34.0" ry="8.5" fill="none" stroke="#334155" stroke-width="2"/><text x="395" y="38" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">C</text>
+  <path d="M 361.0 98 L 361.0 132 A 34.0 8.5 0 0 0 429.0 132 L 429.0 98 Z" fill="#BAE6FD" stroke="none"/>
+  <ellipse cx="395" cy="98" rx="34.0" ry="8.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <line x1="361.0" y1="54" x2="361.0" y2="132" stroke="#334155" stroke-width="2"/>
+  <line x1="429.0" y1="54" x2="429.0" y2="132" stroke="#334155" stroke-width="2"/>
+  <path d="M 361.0 132 A 34.0 8.5 0 0 0 429.0 132" fill="none" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="395" cy="54" rx="34.0" ry="8.5" fill="none" stroke="#334155" stroke-width="2"/>
+  <line x1="125" y1="150" x2="125" y2="180" stroke="#475569" stroke-width="2.2"/><polygon points="125,188 119.5,178 130.5,178" fill="#475569"/><line x1="260" y1="150" x2="260" y2="180" stroke="#475569" stroke-width="2.2"/><polygon points="260,188 254.5,178 265.5,178" fill="#475569"/><line x1="395" y1="150" x2="395" y2="180" stroke="#475569" stroke-width="2.2"/><polygon points="395,188 389.5,178 400.5,178" fill="#475569"/>
+  <path d="M 91.0 232 L 91.0 282 A 34.0 8.5 0 0 0 159.0 282 L 159.0 232 Z" fill="#BAE6FD" stroke="none"/>
+  <ellipse cx="125" cy="277" rx="26" ry="9" fill="#1E293B"/>
+  <path d="M 102 276 Q 125 265 148 276" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <ellipse cx="125" cy="232" rx="34.0" ry="8.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <line x1="91.0" y1="204" x2="91.0" y2="282" stroke="#334155" stroke-width="2"/>
+  <line x1="159.0" y1="204" x2="159.0" y2="282" stroke="#334155" stroke-width="2"/>
+  <path d="M 91.0 282 A 34.0 8.5 0 0 0 159.0 282" fill="none" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="125" cy="204" rx="34.0" ry="8.5" fill="none" stroke="#334155" stroke-width="2"/><path d="M 226.0 241 L 226.0 282 A 34.0 8.5 0 0 0 294.0 282 L 294.0 241 Z" fill="#BAE6FD" stroke="none"/>
+  <ellipse cx="260" cy="278.5" rx="22" ry="7.5" fill="#1E293B"/>
+  <path d="M 241 277.5 Q 260 268.0 279 277.5" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <ellipse cx="260" cy="241" rx="34.0" ry="8.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <line x1="226.0" y1="204" x2="226.0" y2="282" stroke="#334155" stroke-width="2"/>
+  <line x1="294.0" y1="204" x2="294.0" y2="282" stroke="#334155" stroke-width="2"/>
+  <path d="M 226.0 282 A 34.0 8.5 0 0 0 294.0 282" fill="none" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="260" cy="204" rx="34.0" ry="8.5" fill="none" stroke="#334155" stroke-width="2"/><path d="M 361.0 215 L 361.0 282 A 34.0 8.5 0 0 0 429.0 282 L 429.0 215 Z" fill="#BAE6FD" stroke="none"/>
+  <ellipse cx="395" cy="275.5" rx="30" ry="10.5" fill="#1E293B"/>
+  <path d="M 368 274.5 Q 395 262.0 422 274.5" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <ellipse cx="395" cy="215" rx="34.0" ry="8.5" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+  <line x1="361.0" y1="204" x2="361.0" y2="282" stroke="#334155" stroke-width="2"/>
+  <line x1="429.0" y1="204" x2="429.0" y2="282" stroke="#334155" stroke-width="2"/>
+  <path d="M 361.0 282 A 34.0 8.5 0 0 0 429.0 282" fill="none" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="395" cy="204" rx="34.0" ry="8.5" fill="none" stroke="#334155" stroke-width="2"/>
+</svg>

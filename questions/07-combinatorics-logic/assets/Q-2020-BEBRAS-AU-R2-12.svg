@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="678" height="408" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="340" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">6 种木头点心与 7 只海狸的可食用清单</text>
+  <rect x="34" y="44" width="96" height="46" rx="8" fill="#FEF3C7" stroke="#92400E" stroke-width="1.5"/>
+  <text x="82" y="64" text-anchor="middle" font-size="13.5" font-weight="800" fill="#92400E">白蜡木</text>
+  <text x="82" y="81" text-anchor="middle" font-size="11" fill="#475569">Ash</text>
+  <rect x="138" y="44" width="96" height="46" rx="8" fill="#FFEDD5" stroke="#C2410C" stroke-width="1.5"/>
+  <text x="186" y="64" text-anchor="middle" font-size="13.5" font-weight="800" fill="#C2410C">枫木</text>
+  <text x="186" y="81" text-anchor="middle" font-size="11" fill="#475569">Maple</text>
+  <rect x="242" y="44" width="96" height="46" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.5"/>
+  <text x="290" y="64" text-anchor="middle" font-size="13.5" font-weight="800" fill="#15803D">橡木</text>
+  <text x="290" y="81" text-anchor="middle" font-size="11" fill="#475569">Oak</text>
+  <rect x="346" y="44" width="96" height="46" rx="8" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.5"/>
+  <text x="394" y="64" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0369A1">桦木</text>
+  <text x="394" y="81" text-anchor="middle" font-size="11" fill="#475569">Birch</text>
+  <rect x="450" y="44" width="96" height="46" rx="8" fill="#F3E8FF" stroke="#7E22CE" stroke-width="1.5"/>
+  <text x="498" y="64" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7E22CE">杨木</text>
+  <text x="498" y="81" text-anchor="middle" font-size="11" fill="#475569">Poplar</text>
+  <rect x="554" y="44" width="96" height="46" rx="8" fill="#FCE7F3" stroke="#BE185D" stroke-width="1.5"/>
+  <text x="602" y="64" text-anchor="middle" font-size="13.5" font-weight="800" fill="#BE185D">柳木</text>
+  <text x="602" y="81" text-anchor="middle" font-size="11" fill="#475569">Willow</text>
+  <rect x="56" y="108" width="568" height="280" rx="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.8"/>
+  <rect x="56" y="108" width="568" height="35" rx="10" fill="#0369A1"/>
+  <rect x="56" y="128" width="568" height="15" fill="#0369A1"/>
+  <text x="161" y="131" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">海狸姓名</text>
+  <text x="444" y="131" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">可以安心食用的木头种类（不过敏）</text>
+  <line x1="266" y1="108" x2="266" y2="388" stroke="#CBD5E1" stroke-width="1.4"/>
+  <line x1="56" y1="143" x2="624" y2="143" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="166" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">安 (Ann)</text>
+  <text x="286" y="166" font-size="13.5" font-weight="600" fill="#334155">柳木、橡木、白蜡木、枫木</text>
+  <rect x="57" y="178" width="566" height="35" fill="#F8FAFC"/>
+  <line x1="56" y1="178" x2="624" y2="178" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="201" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">本杰明 (Benjamin)</text>
+  <text x="286" y="201" font-size="13.5" font-weight="600" fill="#334155">柳木、橡木、杨木</text>
+  <line x1="56" y1="213" x2="624" y2="213" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="236" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">塞西尔 (Cecil)</text>
+  <text x="286" y="236" font-size="13.5" font-weight="600" fill="#334155">橡木</text>
+  <rect x="57" y="248" width="566" height="35" fill="#F8FAFC"/>
+  <line x1="56" y1="248" x2="624" y2="248" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="271" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">丹尼 (Danny)</text>
+  <text x="286" y="271" font-size="13.5" font-weight="600" fill="#334155">白蜡木、桦木</text>
+  <line x1="56" y1="283" x2="624" y2="283" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="306" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">艾玛 (Emma)</text>
+  <text x="286" y="306" font-size="13.5" font-weight="600" fill="#334155">柳木、枫木、桦木</text>
+  <rect x="57" y="318" width="566" height="35" fill="#F8FAFC"/>
+  <line x1="56" y1="318" x2="624" y2="318" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="341" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">弗雷德 (Fred)</text>
+  <text x="286" y="341" font-size="13.5" font-weight="600" fill="#334155">橡木、白蜡木</text>
+  <line x1="56" y1="353" x2="624" y2="353" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="161" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">乔治 (George)</text>
+  <text x="286" y="376" font-size="13.5" font-weight="600" fill="#334155">杨木、枫木</text>
+</svg>

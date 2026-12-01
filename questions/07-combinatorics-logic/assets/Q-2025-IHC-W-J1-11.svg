@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 356" width="496" height="356">
+  <rect x="1" y="1" width="494" height="354" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="126" cy="58" r="38" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="208" cy="184" r="132" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="100" cy="164" r="56" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="158" cy="216" r="70" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="152" cy="286" r="50" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="236" cy="136" r="44" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="326" cy="252" r="80" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <circle cx="390" cy="150" r="80" fill="none" stroke="#0f172a" stroke-width="2.1"/>
+  <polygon points="114.0,32.0 117.1,39.7 125.4,40.3 119.0,45.6 121.1,53.7 114.0,49.3 106.9,53.7 109.0,45.6 102.6,40.3 110.9,39.7" fill="#ec008c" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="240.0,110.0 243.1,117.7 251.4,118.3 245.0,123.6 247.1,131.7 240.0,127.3 232.9,131.7 235.0,123.6 228.6,118.3 236.9,117.7" fill="#ec008c" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="152.0,246.0 155.1,253.7 163.4,254.3 157.0,259.6 159.1,267.7 152.0,263.3 144.9,267.7 147.0,259.6 140.6,254.3 148.9,253.7" fill="#ec008c" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="292.0,230.0 295.1,237.7 303.4,238.3 297.0,243.6 299.1,251.7 292.0,247.3 284.9,251.7 287.0,243.6 280.6,238.3 288.9,237.7" fill="#ec008c" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="326.0,52.0 329.1,59.7 337.4,60.3 331.0,65.6 333.1,73.7 326.0,69.3 318.9,73.7 321.0,65.6 314.6,60.3 322.9,59.7" fill="#ec008c" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

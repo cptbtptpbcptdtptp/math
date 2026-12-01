@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 165" width="620" height="165">
+  <rect x="0.5" y="0.5" width="619" height="164" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="69.0" y="36" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle">第1幅</text>
+  <line x1="45.0" y1="110.0" x2="91.0" y2="110.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="91.5" cy="110.0" r="3.4" fill="#dc2626"/>
+  <line x1="43.5" y1="107.4" x2="66.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="66.8" cy="67.1" r="3.4" fill="#dc2626"/>
+  <line x1="94.5" y1="107.4" x2="71.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="71.2" cy="67.1" r="3.4" fill="#dc2626"/>
+  <text x="69.0" y="142" font-family="sans-serif" font-size="15" fill="#334155" text-anchor="middle">3根</text>
+  <text x="188.5" y="36" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle">第2幅</text>
+  <line x1="151.0" y1="110.0" x2="197.0" y2="110.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="197.5" cy="110.0" r="3.4" fill="#dc2626"/>
+  <line x1="149.5" y1="107.4" x2="172.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="172.8" cy="67.1" r="3.4" fill="#dc2626"/>
+  <line x1="200.5" y1="107.4" x2="177.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="177.2" cy="67.1" r="3.4" fill="#dc2626"/>
+  <line x1="178.0" y1="63.2" x2="224.0" y2="63.2" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="224.5" cy="63.2" r="3.4" fill="#dc2626"/>
+  <line x1="203.5" y1="107.4" x2="226.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="226.8" cy="67.1" r="3.4" fill="#dc2626"/>
+  <text x="188.5" y="142" font-family="sans-serif" font-size="15" fill="#334155" text-anchor="middle">5根</text>
+  <text x="336.0" y="36" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle">第3幅</text>
+  <line x1="285.0" y1="110.0" x2="331.0" y2="110.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="331.5" cy="110.0" r="3.4" fill="#dc2626"/>
+  <line x1="283.5" y1="107.4" x2="306.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="306.8" cy="67.1" r="3.4" fill="#dc2626"/>
+  <line x1="334.5" y1="107.4" x2="311.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="311.2" cy="67.1" r="3.4" fill="#dc2626"/>
+  <line x1="312.0" y1="63.2" x2="358.0" y2="63.2" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="358.5" cy="63.2" r="3.4" fill="#dc2626"/>
+  <line x1="337.5" y1="107.4" x2="360.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="360.8" cy="67.1" r="3.4" fill="#dc2626"/>
+  <line x1="339.0" y1="110.0" x2="385.0" y2="110.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="385.5" cy="110.0" r="3.4" fill="#dc2626"/>
+  <line x1="388.5" y1="107.4" x2="365.5" y2="67.6" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="365.2" cy="67.1" r="3.4" fill="#dc2626"/>
+  <text x="336.0" y="142" font-family="sans-serif" font-size="15" fill="#334155" text-anchor="middle">7根</text>
+  <text x="434" y="92" font-family="sans-serif" font-size="24" font-weight="bold" fill="#64748b" text-anchor="middle">……</text>
+  <text x="530" y="36" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155" text-anchor="middle">第10幅</text>
+  <rect x="476" y="56" width="108" height="58" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.6"/>
+  <text x="530" y="142" font-family="sans-serif" font-size="15" font-weight="bold" fill="#b45309" text-anchor="middle">? 根</text>
+</svg>

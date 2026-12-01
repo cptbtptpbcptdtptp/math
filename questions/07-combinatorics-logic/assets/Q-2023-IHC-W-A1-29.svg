@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 192" width="716" height="192">
+  <rect x="2" y="2" width="712" height="188" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M 28 138 Q 28 44 82 36 Q 136 44 136 138 Z" fill="#B45309" stroke="#44403C" stroke-width="2.2"/>
+  <path d="M 62 138 L 62 96 A 20 24 0 0 1 102 96 L 102 138 Z" fill="#292524"/>
+  <polygon points="82,46 70,68 94,68" fill="none" stroke="#0F172A" stroke-width="3.2" stroke-linejoin="round"/>
+  <g transform="translate(120,108)"><rect x="-4" y="2" width="8" height="24" fill="#78350F"/><circle cx="0" cy="-8" r="18" fill="#22C55E" stroke="#15803D" stroke-width="1.8"/><circle cx="-11" cy="-1" r="12" fill="#4ADE80" stroke="#15803D" stroke-width="1.5"/><circle cx="11" cy="-2" r="12" fill="#16A34A" stroke="#15803D" stroke-width="1.5"/></g>
+  <text x="82" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">A</text>
+  <path d="M 166 138 Q 166 44 220 36 Q 274 44 274 138 Z" fill="#D97706" stroke="#44403C" stroke-width="2.2"/>
+  <path d="M 200 138 L 200 96 A 20 24 0 0 1 240 96 L 240 138 Z" fill="#292524"/>
+  <circle cx="224" cy="58" r="11" fill="none" stroke="#0F172A" stroke-width="3.2"/>
+  <text x="220" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">B</text>
+  <path d="M 304 138 Q 304 44 358 36 Q 412 44 412 138 Z" fill="#A8A29E" stroke="#44403C" stroke-width="2.2"/>
+  <path d="M 338 138 L 338 96 A 20 24 0 0 1 378 96 L 378 138 Z" fill="#292524"/>
+  <polygon points="322.0,89.0 324.8,97.2 333.3,95.5 327.5,102.0 333.3,108.5 324.8,106.8 322.0,115.0 319.2,106.8 310.7,108.5 316.5,102.0 310.7,95.5 319.2,97.2" fill="none" stroke="#0F172A" stroke-width="2.6" stroke-linejoin="round"/>
+  <g transform="translate(396,108)"><rect x="-4" y="2" width="8" height="24" fill="#78350F"/><circle cx="0" cy="-8" r="18" fill="#22C55E" stroke="#15803D" stroke-width="1.8"/><circle cx="-11" cy="-1" r="12" fill="#4ADE80" stroke="#15803D" stroke-width="1.5"/><circle cx="11" cy="-2" r="12" fill="#16A34A" stroke="#15803D" stroke-width="1.5"/></g>
+  <text x="358" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">C</text>
+  <path d="M 442 138 Q 442 44 496 36 Q 550 44 550 138 Z" fill="#CBD5E1" stroke="#44403C" stroke-width="2.2"/>
+  <path d="M 476 138 L 476 96 A 20 24 0 0 1 516 96 L 516 138 Z" fill="#292524"/>
+  <polygon points="461,92 449,114 473,114" fill="none" stroke="#0F172A" stroke-width="3.2" stroke-linejoin="round"/>
+  <text x="496" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">D</text>
+  <path d="M 580 138 Q 580 44 634 36 Q 688 44 688 138 Z" fill="#F59E0B" stroke="#44403C" stroke-width="2.2"/>
+  <path d="M 614 138 L 614 96 A 20 24 0 0 1 654 96 L 654 138 Z" fill="#292524"/>
+  <rect x="650" y="56" width="22" height="14" fill="none" stroke="#0F172A" stroke-width="3.2"/>
+  <g transform="translate(598,108)"><rect x="-4" y="2" width="8" height="24" fill="#78350F"/><circle cx="0" cy="-8" r="18" fill="#22C55E" stroke="#15803D" stroke-width="1.8"/><circle cx="-11" cy="-1" r="12" fill="#4ADE80" stroke="#15803D" stroke-width="1.5"/><circle cx="11" cy="-2" r="12" fill="#16A34A" stroke="#15803D" stroke-width="1.5"/></g>
+  <text x="634" y="172" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">E</text>
+</svg>

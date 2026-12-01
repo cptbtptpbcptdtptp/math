@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 156" width="712" height="156">
+  <rect x="2" y="2" width="708" height="152" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="24" y="24" width="76" height="108" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="43.0,64 46.0,42 59.0,54" fill="#64748B" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="81.0,64 78.0,42 65.0,54" fill="#64748B" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="62.0" cy="68" r="18" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="56.0" cy="65" r="2.6" fill="#0F172A"/><circle cx="68.0" cy="65" r="2.6" fill="#0F172A"/>
+  <polygon points="59.0,71 65.0,71 62.0,74" fill="#F43F5E"/>
+  <line x1="38.0" y1="70" x2="51.0" y2="72" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="38.0" y1="76" x2="51.0" y2="75" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="73.0" y1="72" x2="86.0" y2="70" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="73.0" y1="75" x2="86.0" y2="76" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="62.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">猫</text>
+  <rect x="108" y="24" width="76" height="108" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="130.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="130.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <circle cx="162.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="162.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <ellipse cx="146.0" cy="70" rx="15" ry="13" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+  <circle cx="141.0" cy="67" r="2.2" fill="#0F172A"/><circle cx="151.0" cy="67" r="2.2" fill="#0F172A"/>
+  <circle cx="146.0" cy="74" r="3.2" fill="#F43F5E"/>
+  <text x="146.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#B45309">鼠</text>
+  <rect x="192" y="24" width="76" height="108" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="214.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="214.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <circle cx="246.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="246.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <ellipse cx="230.0" cy="70" rx="15" ry="13" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+  <circle cx="225.0" cy="67" r="2.2" fill="#0F172A"/><circle cx="235.0" cy="67" r="2.2" fill="#0F172A"/>
+  <circle cx="230.0" cy="74" r="3.2" fill="#F43F5E"/>
+  <text x="230.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#B45309">鼠</text>
+  <rect x="276" y="24" width="76" height="108" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="295.0,64 298.0,42 311.0,54" fill="#64748B" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="333.0,64 330.0,42 317.0,54" fill="#64748B" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="314.0" cy="68" r="18" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="308.0" cy="65" r="2.6" fill="#0F172A"/><circle cx="320.0" cy="65" r="2.6" fill="#0F172A"/>
+  <polygon points="311.0,71 317.0,71 314.0,74" fill="#F43F5E"/>
+  <line x1="290.0" y1="70" x2="303.0" y2="72" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="290.0" y1="76" x2="303.0" y2="75" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="325.0" y1="72" x2="338.0" y2="70" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="325.0" y1="75" x2="338.0" y2="76" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="314.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">猫</text>
+  <rect x="360" y="24" width="76" height="108" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="382.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="382.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <circle cx="414.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="414.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <ellipse cx="398.0" cy="70" rx="15" ry="13" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+  <circle cx="393.0" cy="67" r="2.2" fill="#0F172A"/><circle cx="403.0" cy="67" r="2.2" fill="#0F172A"/>
+  <circle cx="398.0" cy="74" r="3.2" fill="#F43F5E"/>
+  <text x="398.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#B45309">鼠</text>
+  <rect x="444" y="24" width="76" height="108" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="466.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="466.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <circle cx="498.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="498.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <ellipse cx="482.0" cy="70" rx="15" ry="13" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+  <circle cx="477.0" cy="67" r="2.2" fill="#0F172A"/><circle cx="487.0" cy="67" r="2.2" fill="#0F172A"/>
+  <circle cx="482.0" cy="74" r="3.2" fill="#F43F5E"/>
+  <text x="482.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#B45309">鼠</text>
+  <rect x="528" y="24" width="76" height="108" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+  <circle cx="550.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="550.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <circle cx="582.0" cy="54" r="10" fill="#D97706" stroke="#78350F" stroke-width="1.8"/>
+  <circle cx="582.0" cy="54" r="5.5" fill="#FDE68A"/>
+  <ellipse cx="566.0" cy="70" rx="15" ry="13" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+  <circle cx="561.0" cy="67" r="2.2" fill="#0F172A"/><circle cx="571.0" cy="67" r="2.2" fill="#0F172A"/>
+  <circle cx="566.0" cy="74" r="3.2" fill="#F43F5E"/>
+  <text x="566.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#B45309">鼠</text>
+  <rect x="612" y="24" width="76" height="108" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <polygon points="631.0,64 634.0,42 647.0,54" fill="#64748B" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="669.0,64 666.0,42 653.0,54" fill="#64748B" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="650.0" cy="68" r="18" fill="#94A3B8" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="644.0" cy="65" r="2.6" fill="#0F172A"/><circle cx="656.0" cy="65" r="2.6" fill="#0F172A"/>
+  <polygon points="647.0,71 653.0,71 650.0,74" fill="#F43F5E"/>
+  <line x1="626.0" y1="70" x2="639.0" y2="72" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="626.0" y1="76" x2="639.0" y2="75" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="661.0" y1="72" x2="674.0" y2="70" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="661.0" y1="75" x2="674.0" y2="76" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="650.0" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Hiragino Sans GB, Arial, sans-serif" font-size="18" font-weight="700" fill="#1D4ED8">猫</text>
+</svg>

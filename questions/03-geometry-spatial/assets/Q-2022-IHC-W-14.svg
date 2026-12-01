@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 652 174" width="652" height="174">
+  <rect x="2" y="2" width="648" height="170" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(78,74)">
+    <polygon points="0.0,-52.0 49.5,-16.1 30.6,42.1 -30.6,42.1 -49.5,-16.1" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+    <line x1="-30.7" y1="-10.0" x2="37.6" y2="12.2" stroke="#573B26" stroke-width="2.4" stroke-linecap="round"/>
+    <polyline points="30.0,3.4 37.6,12.2 26.2,14.8" fill="none" stroke="#573B26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-38.6" cy="-12.5" r="8.5" fill="#FEF08A" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="0.0" cy="-40.6" r="8.5" fill="#FB7185" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="38.6" cy="-12.5" r="8.5" fill="#4ADE80" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="9.0" cy="34.5" r="8.5" fill="#38BDF8" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-9.0" cy="34.5" r="8.5" fill="#8B5CF6" stroke="#1E293B" stroke-width="1.6"/>
+    <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="middle">A</text>
+  </g>
+  <g transform="translate(202,74)">
+    <polygon points="0.0,-52.0 49.5,-16.1 30.6,42.1 -30.6,42.1 -49.5,-16.1" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+    <line x1="0.0" y1="-32.2" x2="0.0" y2="39.5" stroke="#573B26" stroke-width="2.4" stroke-linecap="round"/>
+    <polyline points="6.0,29.5 0.0,39.5 -6.0,29.5" fill="none" stroke="#573B26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0.0" cy="-40.6" r="8.5" fill="#FEF08A" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="38.6" cy="-12.5" r="8.5" fill="#FB7185" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="23.8" cy="32.8" r="8.5" fill="#4ADE80" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-30.0" cy="19.2" r="8.5" fill="#38BDF8" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-35.6" cy="2.1" r="8.5" fill="#8B5CF6" stroke="#1E293B" stroke-width="1.6"/>
+    <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="middle">B</text>
+  </g>
+  <g transform="translate(326,74)">
+    <polygon points="0.0,-52.0 49.5,-16.1 30.6,42.1 -30.6,42.1 -49.5,-16.1" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+    <line x1="-19.0" y1="26.1" x2="23.2" y2="-32.0" stroke="#573B26" stroke-width="2.4" stroke-linecap="round"/>
+    <polyline points="12.5,-27.4 23.2,-32.0 22.2,-20.4" fill="none" stroke="#573B26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-23.8" cy="32.8" r="8.5" fill="#FEF08A" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-38.6" cy="-12.5" r="8.5" fill="#FB7185" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="0.0" cy="-40.6" r="8.5" fill="#4ADE80" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="35.6" cy="2.1" r="8.5" fill="#38BDF8" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="30.0" cy="19.2" r="8.5" fill="#8B5CF6" stroke="#1E293B" stroke-width="1.6"/>
+    <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="middle">C</text>
+  </g>
+  <g transform="translate(450,74)">
+    <polygon points="0.0,-52.0 49.5,-16.1 30.6,42.1 -30.6,42.1 -49.5,-16.1" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+    <line x1="30.7" y1="-10.0" x2="-37.6" y2="12.2" stroke="#573B26" stroke-width="2.4" stroke-linecap="round"/>
+    <polyline points="-26.2,14.8 -37.6,12.2 -30.0,3.4" fill="none" stroke="#573B26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="38.6" cy="-12.5" r="8.5" fill="#FEF08A" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="23.8" cy="32.8" r="8.5" fill="#FB7185" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-23.8" cy="32.8" r="8.5" fill="#4ADE80" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-27.6" cy="-22.6" r="8.5" fill="#38BDF8" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-13.0" cy="-33.2" r="8.5" fill="#8B5CF6" stroke="#1E293B" stroke-width="1.6"/>
+    <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="middle">D</text>
+  </g>
+  <g transform="translate(574,74)">
+    <polygon points="0.0,-52.0 49.5,-16.1 30.6,42.1 -30.6,42.1 -49.5,-16.1" fill="#FFFFFF" stroke="#F472B6" stroke-width="2"/>
+    <line x1="19.0" y1="26.1" x2="-23.2" y2="-32.0" stroke="#573B26" stroke-width="2.4" stroke-linecap="round"/>
+    <polyline points="-22.2,-20.4 -23.2,-32.0 -12.5,-27.4" fill="none" stroke="#573B26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="23.8" cy="32.8" r="8.5" fill="#FEF08A" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-23.8" cy="32.8" r="8.5" fill="#FB7185" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="-38.6" cy="-12.5" r="8.5" fill="#4ADE80" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="13.0" cy="-33.2" r="8.5" fill="#8B5CF6" stroke="#1E293B" stroke-width="1.6"/>
+    <circle cx="27.6" cy="-22.6" r="8.5" fill="#38BDF8" stroke="#1E293B" stroke-width="1.6"/>
+    <text x="0" y="76" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="middle">E</text>
+  </g>
+</svg>

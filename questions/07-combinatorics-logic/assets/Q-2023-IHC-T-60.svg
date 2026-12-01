@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 246" width="520" height="246">
+<rect x="1" y="1" width="518" height="244" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<path d="M 95 62 L 57 62 A 38 38 0 0 1 95 24 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 95 62 L 95 24 A 38 38 0 0 1 133 62 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 95 62 L 133 62 A 38 38 0 0 1 95 100 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 95 62 L 95 100 A 38 38 0 0 1 57 62 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="95" cy="62" r="38" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<path d="M 210 62 L 172 62 A 38 38 0 0 1 210 24 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 210 62 L 210 24 A 38 38 0 0 1 248 62 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 210 62 L 248 62 A 38 38 0 0 1 210 100 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 210 62 L 210 100 A 38 38 0 0 1 172 62 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="210" cy="62" r="38" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<path d="M 325 62 L 287 62 A 38 38 0 0 1 325 24 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 325 62 L 325 24 A 38 38 0 0 1 363 62 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 325 62 L 363 62 A 38 38 0 0 1 325 100 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 325 62 L 325 100 A 38 38 0 0 1 287 62 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="325" cy="62" r="38" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="430" y="78" text-anchor="middle" font-family="serif" font-size="44" font-weight="700" fill="#0F172A">?</text>
+<path d="M 85 168 L 49 168 A 36 36 0 0 1 85 132 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 85 168 L 85 132 A 36 36 0 0 1 121 168 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 85 168 L 121 168 A 36 36 0 0 1 85 204 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 85 168 L 85 204 A 36 36 0 0 1 49 168 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="85" cy="168" r="36" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="85" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">A</text>
+<path d="M 203 168 L 167 168 A 36 36 0 0 1 203 132 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 203 168 L 203 132 A 36 36 0 0 1 239 168 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 203 168 L 239 168 A 36 36 0 0 1 203 204 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 203 168 L 203 204 A 36 36 0 0 1 167 168 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="203" cy="168" r="36" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="203" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">B</text>
+<path d="M 321 168 L 285 168 A 36 36 0 0 1 321 132 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 321 168 L 321 132 A 36 36 0 0 1 357 168 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 321 168 L 357 168 A 36 36 0 0 1 321 204 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 321 168 L 321 204 A 36 36 0 0 1 285 168 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="321" cy="168" r="36" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="321" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">C</text>
+<path d="M 439 168 L 403 168 A 36 36 0 0 1 439 132 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 439 168 L 439 132 A 36 36 0 0 1 475 168 Z" fill="#DB2777" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 439 168 L 475 168 A 36 36 0 0 1 439 204 Z" fill="#FDE047" stroke="#0F172A" stroke-width="2.2"/>
+<path d="M 439 168 L 439 204 A 36 36 0 0 1 403 168 Z" fill="#0284C7" stroke="#0F172A" stroke-width="2.2"/>
+<circle cx="439" cy="168" r="36" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+<text x="439" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">D</text>
+</svg>

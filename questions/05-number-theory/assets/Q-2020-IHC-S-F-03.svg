@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" width="520" height="170">
+  <rect x="1" y="1" width="518" height="168" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <!-- Road -->
+  <rect x="44" y="102" width="432" height="18" rx="4" fill="#94A3B8"/>
+  <rect x="44" y="102" width="432" height="5" fill="#334155"/>
+  <!-- Station markers -->
+  <circle cx="80" cy="111" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="430" cy="111" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+  <text x="80" y="146" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#0F172A">西站</text>
+  <text x="430" y="146" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#0F172A">东站</text>
+  <!-- Yellow car at East Station facing left -->
+  <g transform="translate(382, 42)">
+    <path d="M18,22 L28,6 L72,6 L82,22 Z" fill="#FACC15" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M24,22 L32,10 L50,10 L50,22 Z" fill="#BAE6FD" stroke="#334155" stroke-width="1.5"/>
+    <path d="M54,10 L69,10 L76,22 L54,22 Z" fill="#BAE6FD" stroke="#334155" stroke-width="1.5"/>
+    <rect x="4" y="22" width="88" height="24" rx="7" fill="#FACC15" stroke="#334155" stroke-width="2.2"/>
+    <rect x="4" y="28" width="8" height="7" rx="2" fill="#FEF08A" stroke="#334155" stroke-width="1.2"/>
+    <rect x="85" y="28" width="7" height="7" rx="2" fill="#F87171" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="24" cy="48" r="10" fill="#334155"/>
+    <circle cx="24" cy="48" r="4.5" fill="#E2E8F0"/>
+    <circle cx="72" cy="48" r="10" fill="#334155"/>
+    <circle cx="72" cy="48" r="4.5" fill="#E2E8F0"/>
+  </g>
+</svg>

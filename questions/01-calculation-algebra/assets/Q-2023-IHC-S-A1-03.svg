@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect x="2" y="2" width="476" height="296" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Upper & Lower Wings -->
+  <path d="M 232 135 C 185 60, 85 55, 58 88 C 44 105, 84 150, 128 168 C 110 198, 124 252, 166 258 C 204 264, 224 220, 232 185 Z"
+        fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 228 142 C 188 86, 114 78, 92 98 C 82 108, 112 142, 146 158 C 134 184, 144 226, 174 232 C 198 236, 218 205, 228 178"
+        fill="none" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Right Upper & Lower Wings -->
+  <path d="M 248 135 C 295 60, 395 55, 422 88 C 436 105, 396 150, 352 168 C 370 198, 356 252, 314 258 C 276 264, 256 220, 248 185 Z"
+        fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 252 142 C 292 86, 366 78, 388 98 C 398 108, 368 142, 334 158 C 346 184, 336 226, 306 232 C 282 236, 262 205, 252 178"
+        fill="none" stroke="#64748B" stroke-width="1.5"/>
+  <!-- Antennae -->
+  <path d="M 237 104 Q 225 65, 206 54" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 243 104 Q 255 65, 274 54" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="206" cy="54" r="3" fill="#1E293B"/>
+  <circle cx="274" cy="54" r="3" fill="#1E293B"/>
+  <!-- Body -->
+  <ellipse cx="240" cy="112" rx="7" ry="9" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <ellipse cx="240" cy="166" rx="8" ry="46" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+  <line x1="233" y1="145" x2="247" y2="145" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="232" y1="162" x2="248" y2="162" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="233" y1="179" x2="247" y2="179" stroke="#1E293B" stroke-width="1.4"/>
+  <!-- Hearts Left: 3, ?, 4 -->
+  <path d="M 132 132.4 C 104.4 116.3, 102.1 93.3, 119.35 93.3 C 127.4 93.3, 132 100.2, 132 103.65 C 132 100.2, 136.6 93.3, 144.65 93.3 C 161.9 93.3, 159.6 116.3, 132 132.4 Z" fill="#FF5C8D" stroke="#1E293B" stroke-width="2"/>
+  <text x="132" y="113" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 186 164.4 C 158.4 148.3, 156.1 125.3, 173.35 125.3 C 181.4 125.3, 186 132.2, 186 135.65 C 186 132.2, 190.6 125.3, 198.65 125.3 C 215.9 125.3, 213.6 148.3, 186 164.4 Z" fill="#FF5C8D" stroke="#1E293B" stroke-width="2"/>
+  <text x="186" y="145" font-family="Arial, sans-serif" font-size="20" font-weight="800" fill="#111827" text-anchor="middle" dominant-baseline="central">?</text>
+  <path d="M 186 222.4 C 158.4 206.3, 156.1 183.3, 173.35 183.3 C 181.4 183.3, 186 190.2, 186 193.65 C 186 190.2, 190.6 183.3, 198.65 183.3 C 215.9 183.3, 213.6 206.3, 186 222.4 Z" fill="#FF5C8D" stroke="#1E293B" stroke-width="2"/>
+  <text x="186" y="203" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">4</text>
+  <!-- Hearts Right: 6, 7, 9 -->
+  <path d="M 348 132.4 C 320.4 116.3, 318.1 93.3, 335.35 93.3 C 343.4 93.3, 348 100.2, 348 103.65 C 348 100.2, 352.6 93.3, 360.65 93.3 C 377.9 93.3, 375.6 116.3, 348 132.4 Z" fill="#FF5C8D" stroke="#1E293B" stroke-width="2"/>
+  <text x="348" y="113" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">6</text>
+  <path d="M 294 164.4 C 266.4 148.3, 264.1 125.3, 281.35 125.3 C 289.4 125.3, 294 132.2, 294 135.65 C 294 132.2, 298.6 125.3, 306.65 125.3 C 323.9 125.3, 321.6 148.3, 294 164.4 Z" fill="#FF5C8D" stroke="#1E293B" stroke-width="2"/>
+  <text x="294" y="145" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">7</text>
+  <path d="M 294 222.4 C 266.4 206.3, 264.1 183.3, 281.35 183.3 C 289.4 183.3, 294 190.2, 294 193.65 C 294 190.2, 298.6 183.3, 306.65 183.3 C 323.9 183.3, 321.6 206.3, 294 222.4 Z" fill="#FF5C8D" stroke="#1E293B" stroke-width="2"/>
+  <text x="294" y="203" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle" dominant-baseline="central">9</text>
+
+</svg>

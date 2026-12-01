@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 362" width="700" height="362">
+  <rect x="2" y="2" width="696" height="358" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="350" y="28" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#334155">四个小花园（绿色=草地格，灰色=石块不可走，乌龟每格只走 1 次）</text>
+  <rect x="22" y="40" width="308" height="142" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="34" y="64" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(A)</text>
+  <rect x="68" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="104" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="140" y="60" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="158.0" cy="78.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="176" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="212" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="248" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="284" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="68" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="104" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="140" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="176" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="212" y="96" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="230.0" cy="114.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="248" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="284" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="68" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="104" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="140" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="176" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="212" y="132" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="230.0" cy="150.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="248" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="284" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="158.0" cy="114.0" r="11" fill="#15803d" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="158.0" cy="102.0" r="4.5" fill="#16a34a"/>
+  <text x="158.0" y="118.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">龟</text>
+  <rect x="360" y="40" width="308" height="142" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="372" y="64" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(B)</text>
+  <rect x="406" y="60" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="424.0" cy="78.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="442" y="60" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="460.0" cy="78.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="478" y="60" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="496.0" cy="78.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="514" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="550" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="586" y="60" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="406" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="442" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="478" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="514" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="550" y="96" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="568.0" cy="114.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="586" y="96" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="406" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="442" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="478" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="514" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="550" y="132" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="568.0" cy="150.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="586" y="132" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="496.0" cy="114.0" r="11" fill="#15803d" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="496.0" cy="102.0" r="4.5" fill="#16a34a"/>
+  <text x="496.0" y="118.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">龟</text>
+  <rect x="22" y="198" width="308" height="142" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="34" y="222" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(C)</text>
+  <rect x="68" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="104" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="140" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="176" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="212" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="248" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="68" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="104" y="254" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="122.0" cy="272.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="140" y="254" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="158.0" cy="272.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="176" y="254" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="194.0" cy="272.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="212" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="248" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="68" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="104" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="140" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="176" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="212" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="248" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="158.0" cy="236.0" r="11" fill="#15803d" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="158.0" cy="224.0" r="4.5" fill="#16a34a"/>
+  <text x="158.0" y="240.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">龟</text>
+  <rect x="360" y="198" width="308" height="142" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.8"/>
+  <text x="372" y="222" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(D)</text>
+  <rect x="406" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="442" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="478" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="514" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="550" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="586" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="622" y="218" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="406" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="442" y="254" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="460.0" cy="272.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="478" y="254" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="496.0" cy="272.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="514" y="254" width="36" height="36" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.2"/>
+  <ellipse cx="532.0" cy="272.0" rx="10" ry="6" fill="#64748b"/>
+  <rect x="550" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="586" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="622" y="254" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="406" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="442" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="478" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="514" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="550" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="586" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <rect x="622" y="290" width="36" height="36" fill="#bef264" stroke="#65a30d" stroke-width="1.5"/>
+  <circle cx="496.0" cy="236.0" r="11" fill="#15803d" stroke="#ffffff" stroke-width="1.8"/>
+  <circle cx="496.0" cy="224.0" r="4.5" fill="#16a34a"/>
+  <text x="496.0" y="240.0" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">龟</text>
+</svg>

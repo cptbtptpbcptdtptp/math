@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect x="1" y="1" width="298" height="218" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Column headers -->
+  <text x="64" y="54" text-anchor="middle" font-size="26" font-family="sans-serif" font-weight="bold" fill="#2563eb">+</text>
+  <text x="142" y="54" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold" fill="#1e293b">10</text>
+  <text x="226" y="54" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold" fill="#1e293b">7</text>
+
+  <!-- Row headers -->
+  <text x="64" y="114" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold" fill="#1e293b">5</text>
+  <text x="64" y="176" text-anchor="middle" font-size="26" font-family="sans-serif" font-weight="bold" fill="#dc2626">?</text>
+
+  <!-- 2x2 result grid -->
+  <rect x="100" y="74" width="168" height="124" rx="4" fill="#f8fafc" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="184" y1="74" x2="184" y2="198" stroke="#1e293b" stroke-width="2"/>
+  <line x1="100" y1="136" x2="268" y2="136" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Cell values -->
+  <text x="142" y="114" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold" fill="#1e293b">15</text>
+  <text x="226" y="114" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold" fill="#1e293b">12</text>
+  <text x="142" y="176" text-anchor="middle" font-size="24" font-family="sans-serif" font-weight="bold" fill="#1e293b">14</text>
+
+  <!-- Star in bottom-right cell (226, 167) -->
+  <polygon points="226,147 231.8,160.5 246.5,161.8 235.2,171.2 238.7,185.5 226,177.8 213.3,185.5 216.8,171.2 205.5,161.8 220.2,160.5"
+           fill="#fbbf24" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

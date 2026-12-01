@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 208" width="600" height="208">
+<rect x="1" y="1" width="598" height="206" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="20" y="18" width="175" height="66" rx="4" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<rect x="212" y="18" width="175" height="66" rx="4" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<rect x="404" y="18" width="175" height="66" rx="4" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<line x1="52" y1="26" x2="52" y2="52" stroke="#0F172A" stroke-width="2.2"/>
+<line x1="40" y1="37" x2="64" y2="37" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="52,52 40,76 64,76" fill="#0284C7" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="107" y1="26" x2="107" y2="52" stroke="#0F172A" stroke-width="2.2"/>
+<line x1="95" y1="37" x2="119" y2="37" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="107,52 95,76 119,76" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="150,26 174,26 162,50" fill="#0284C7" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="162,52 150,76 174,76" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="234" y="26" width="20" height="20" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="244.0,50.0 255.4,58.3 251.1,71.7 236.9,71.7 232.6,58.3" fill="#0284C7" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="289" y="26" width="20" height="20" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="299.0,50.0 310.4,58.3 306.1,71.7 291.9,71.7 287.6,58.3" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="354.0,50.0 342.6,41.7 346.9,28.3 361.1,28.3 365.4,41.7" fill="#0284C7" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="354.0,51.0 365.4,59.3 361.1,72.7 346.9,72.7 342.6,59.3" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="422" y="28" width="32" height="12" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="438,46 446,57 441,57 441,73 435,73 435,57 430,57" fill="#0284C7" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<rect x="478" y="28" width="32" height="12" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="494,46 502,57 497,57 497,73 491,73 491,57 486,57" fill="#F97316" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="548" y="64" text-anchor="middle" font-family="serif" font-size="36" font-weight="700" fill="#0F172A">?</text>
+<rect x="79" y="114" width="32" height="12" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="95,132 103,143 98,143 98,159 92,159 92,143 87,143" fill="#0284C7" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<rect x="199" y="114" width="32" height="12" fill="#F97316" stroke="#0F172A" stroke-width="2.2"/>
+<polygon points="215,132 223,143 218,143 218,159 212,159 212,143 207,143" fill="#F97316" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<polygon points="335,134 343,123 338,123 338,107 332,107 332,123 327,123" fill="#F97316" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<polygon points="335,136 343,147 338,147 338,163 332,163 332,147 327,147" fill="#F97316" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<polygon points="455,134 463,123 458,123 458,107 452,107 452,123 447,123" fill="#0284C7" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<polygon points="455,136 463,147 458,147 458,163 452,163 452,147 447,147" fill="#F97316" stroke="#0F172A" stroke-width="2.0" stroke-linejoin="round"/>
+<text x="95" y="190" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">A</text>
+<text x="215" y="190" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">B</text>
+<text x="335" y="190" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">C</text>
+<text x="455" y="190" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">D</text>
+</svg>

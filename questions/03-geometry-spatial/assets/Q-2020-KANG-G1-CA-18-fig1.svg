@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect x="0.5" y="0.5" width="639" height="339" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <defs>
+    <!-- Canonical sans-serif glyph '2' centered at (0,0), head top-curved, flat horizontal bottom bar -->
+    <path id="glyph-2" d="M-8,-7 C-8,-15 8,-15 8,-7 C8,-1 0,4 -9,12 L9,12"
+          fill="none" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="glyph-3" d="M-7,-11 C-2,-15 8,-14 8,-7 C8,-2 3,0 -1,0 C4,0 9,3 9,8 C9,14 -2,15 -8,11"
+          fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="glyph-4" d="M5,13 L5,-13 L-9,4 L9,4"
+          fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <marker id="fold-arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <polygon points="0,0 7,3 0,6" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <!-- Step 0: Initial 2x2 square paper -->
+  <g transform="translate(274, 16)">
+    <rect x="0" y="0" width="46" height="46" fill="#CBD5E1" stroke="#1E293B" stroke-width="2"/>
+    <rect x="46" y="0" width="46" height="46" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+    <rect x="0" y="46" width="46" height="46" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+    <rect x="46" y="46" width="46" height="46" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+    <text x="23" y="32" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1E293B" text-anchor="middle">1</text>
+    <!-- Top-right: 2 rotated -90 deg (head points left toward center vertical crease, flat bar on right) -->
+    <use href="#glyph-2" transform="translate(69, 23) rotate(-90) scale(0.95)"/>
+    <!-- Bottom-left: 4 rotated 180 deg -->
+    <use href="#glyph-4" transform="translate(23, 69) rotate(180) scale(0.95)"/>
+    <!-- Bottom-right: 3 rotated 90 deg -->
+    <use href="#glyph-3" transform="translate(69, 69) rotate(90) scale(0.95)"/>
+  </g>
+
+  <!-- Folding steps row -->
+  <!-- Fold 1: Bottom half folds up behind top half -->
+  <g transform="translate(106, 134)">
+    <polygon points="10,0 50,0 58,36 18,36" fill="#CBD5E1" stroke="#1E293B" stroke-width="1.8"/>
+    <polygon points="50,0 90,0 98,36 58,36" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+    <polygon points="18,36 58,36 50,72 10,72" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <polygon points="58,36 98,36 90,72 50,72" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <path d="M4,62 Q-12,36 4,10" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#fold-arr)"/>
+    <text x="52" y="92" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">① 上下对折（折向背面）</text>
+  </g>
+
+  <!-- Fold 2: Right half folds left behind left half -->
+  <g transform="translate(278, 152)">
+    <rect x="0" y="0" width="42" height="42" fill="#CBD5E1" stroke="#1E293B" stroke-width="1.8"/>
+    <rect x="42" y="0" width="42" height="42" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+    <path d="M68,-6 Q42,-22 18,-6" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#fold-arr)"/>
+    <text x="42" y="74" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">② 左右对折（折向背面）</text>
+  </g>
+
+  <!-- Final folded state showing upright 1 -->
+  <g transform="translate(460, 150)">
+    <text x="-38" y="28" font-family="sans-serif" font-size="20" font-weight="bold" fill="#64748B">→</text>
+    <rect x="0" y="0" width="46" height="46" fill="#CBD5E1" stroke="#1E293B" stroke-width="2.2"/>
+    <text x="23" y="32" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1E293B" text-anchor="middle">1</text>
+    <text x="23" y="76" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">最终正面</text>
+  </g>
+
+  <line x1="36" y1="248" x2="604" y2="248" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+  <!-- Options (A)-(E) -->
+  <!-- (A): upright 2 -->
+  <g transform="translate(84, 294)">
+    <text x="-38" y="6" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(A)</text>
+    <rect x="-12" y="-24" width="48" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+    <use href="#glyph-2" transform="translate(12, 0)"/>
+  </g>
+  <!-- (B): upside-down 2 (rotate 180) -->
+  <g transform="translate(198, 294)">
+    <text x="-38" y="6" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(B)</text>
+    <rect x="-12" y="-24" width="48" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+    <use href="#glyph-2" transform="translate(12, 0) rotate(180)"/>
+  </g>
+  <!-- (C): unmirrored original orientation (rotate -90) -->
+  <g transform="translate(312, 294)">
+    <text x="-38" y="6" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(C)</text>
+    <rect x="-12" y="-24" width="48" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+    <use href="#glyph-2" transform="translate(12, 0) rotate(-90)"/>
+  </g>
+  <!-- (D): EXACT horizontal mirror of top-right 2: scale(-1,1) rotate(-90) (CORRECT) -->
+  <g transform="translate(426, 294)">
+    <text x="-38" y="6" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(D)</text>
+    <rect x="-12" y="-24" width="48" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+    <use href="#glyph-2" transform="translate(12, 0) scale(-1, 1) rotate(-90)"/>
+  </g>
+  <!-- (E): pure clockwise 90 deg rotation (wrong chirality distractor) -->
+  <g transform="translate(540, 294)">
+    <text x="-38" y="6" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(E)</text>
+    <rect x="-12" y="-24" width="48" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+    <use href="#glyph-2" transform="translate(12, 0) rotate(90)"/>
+  </g>
+</svg>

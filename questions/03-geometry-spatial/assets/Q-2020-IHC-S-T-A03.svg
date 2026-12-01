@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360">
+  <rect x="0.75" y="0.75" width="698.5" height="358.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="306.0,22.0 306.0,110.0 350.0,66.0" fill="#FF3B30" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="306.0,110.0 394.0,110.0 350.0,66.0" fill="#78F046" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="350.0,22.0 394.0,22.0 394.0,66.0" fill="#FF9526" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="306.0,22.0 350.0,22.0 328.0,44.0" fill="#FF2D7A" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="328.0,44.0 350.0,22.0 372.0,44.0 350.0,66.0" fill="#FFF026" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="350.0,66.0 372.0,44.0 372.0,88.0" fill="#2DE1FC" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="372.0,44.0 394.0,66.0 394.0,110.0 372.0,88.0" fill="#2E6BFF" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="24.0,250.4 79.2,250.4 51.6,222.8" fill="#78F046" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="51.6,222.8 90.6,222.8 90.6,261.8" fill="#FF3B30" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="24.0,222.8 37.8,209.0 51.6,222.8 37.8,236.6" fill="#FFF026" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="24.0,222.8 24.0,195.2 37.8,209.0" fill="#FF2D7A" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="51.6,222.8 51.6,195.2 37.8,209.0" fill="#2E6BFF" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="90.6,222.8 110.1,222.8 90.6,242.3" fill="#2DE1FC" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="90.6,222.8 110.1,222.8 110.1,203.3" fill="#FF9526" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="164.0,178.0 186.0,178.0 164.0,200.0" fill="#FF2D7A" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="186.0,178.0 203.6,195.6 181.6,217.6 164.0,200.0" fill="#FFF026" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="203.6,195.6 225.6,217.6 203.6,239.6 181.6,217.6" fill="#2E6BFF" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="225.6,195.6 225.6,239.6 181.6,239.6" fill="#FF3B30" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="225.6,239.6 203.6,239.6 225.6,261.6" fill="#2DE1FC" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="225.6,217.6 225.6,261.6 269.6,261.6" fill="#78F046" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="359.5,148.0 375.2,163.8 359.5,179.5 343.8,163.8" fill="#FFF026" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="359.5,179.5 359.5,211.0 343.8,195.2" fill="#2DE1FC" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="359.5,179.5 375.2,195.2 375.2,226.8 359.5,211.0" fill="#2E6BFF" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="343.8,195.2 343.8,258.2 375.2,226.8" fill="#FF3B30" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="343.8,258.2 375.2,258.2 375.2,226.8" fill="#FF9526" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="343.8,195.2 312.2,195.2 343.8,226.8" fill="#78F046" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="305.5,179.5 337.0,179.5 328.0,195.2 314.5,195.2" fill="#FF2D7A" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="428.0,167.8 447.5,167.8 447.5,148.2 428.0,148.2" fill="#FFF026" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="467.0,187.2 467.0,148.2 428.0,187.2" fill="#FF3B30" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="467.0,187.2 506.0,187.2 467.0,226.2" fill="#78F046" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="506.0,187.2 506.0,214.8 478.4,214.8" fill="#FF9526" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="506.0,187.2 506.0,167.8 525.5,167.8" fill="#FF2D7A" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="467.0,226.2 486.5,206.8 486.5,226.2 467.0,245.8" fill="#2E6BFF" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="467.0,245.8 467.0,265.2 447.5,265.2" fill="#2DE1FC" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="611.0,152.0 633.0,152.0 611.0,174.0" fill="#FF2D7A" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="633.0,152.0 633.0,174.0 611.0,174.0" fill="#2DE1FC" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="622.0,174.0 591.2,204.8 652.8,204.8" fill="#78F046" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="591.2,204.8 635.2,204.8 591.2,248.8" fill="#FF3B30" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="591.2,248.8 591.2,226.8 569.2,204.8 569.2,226.8" fill="#2E6BFF" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="613.2,226.8 628.6,211.4 644.0,226.8 628.6,242.2" fill="#FFF026" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="628.6,242.2 644.0,226.8 644.0,257.6" fill="#FF9526" stroke="#334155" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="80" y="340" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">A</text>
+  <text x="212" y="340" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">B</text>
+  <text x="355" y="340" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">C</text>
+  <text x="480" y="340" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">D</text>
+  <text x="618" y="340" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B">E</text>
+</svg>

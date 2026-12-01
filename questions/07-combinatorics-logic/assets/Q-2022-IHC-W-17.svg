@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 456" width="600" height="456">
+  <rect x="2" y="2" width="596" height="452" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="126" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="139.0" cy="37.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="152" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="165.0" cy="37.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="178" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="37.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="126" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="152" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="178" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="63.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="126" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="152" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="178" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="89.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <text x="224" y="63" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <rect x="246" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="37.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="298" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="311.0" cy="37.0" r="7.2" fill="#EC4899"/>
+  <rect x="246" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="63.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="285.0" cy="63.0" r="7.2" fill="#EC4899"/>
+  <rect x="298" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="246" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="272" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="298" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="344" y="63" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <rect x="366" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="392" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="405.0" cy="37.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="418" y="24" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="366" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="379.0" cy="63.0" r="7.2" fill="#EC4899"/>
+  <rect x="392" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="405.0" cy="63.0" r="7.2" fill="#EC4899"/>
+  <rect x="418" y="50" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="431.0" cy="63.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="366" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="392" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="418" y="76" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="431.0" cy="89.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="126" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="152" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="178" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="126" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="139.0" cy="159.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="152" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="165.0" cy="159.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="178" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="126" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="152" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="178" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="185.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <text x="224" y="159" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <rect x="246" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="133.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="298" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="246" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="159.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="285.0" cy="159.0" r="7.2" fill="#EC4899"/>
+  <rect x="298" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="246" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="185.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="298" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="344" y="159" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <rect x="366" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="379.0" cy="133.0" r="7.2" fill="#EC4899"/>
+  <rect x="392" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="418" y="120" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="366" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="392" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="418" y="146" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="366" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="379.0" cy="185.0" r="7.2" fill="#EC4899"/>
+  <rect x="392" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="418" y="172" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="431.0" cy="185.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="126" y="216" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="152" y="216" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="178" y="216" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="229.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="126" y="242" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="152" y="242" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="165.0" cy="255.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="178" y="242" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="255.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="126" y="268" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="139.0" cy="281.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="152" y="268" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="165.0" cy="281.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="178" y="268" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="191.0" cy="281.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <text x="224" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <rect x="246" y="216" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="229.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="216" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="298" y="216" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="311.0" cy="229.0" r="7.2" fill="#EC4899"/>
+  <rect x="246" y="242" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="272" y="242" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="285.0" cy="255.0" r="7.2" fill="#EC4899"/>
+  <rect x="298" y="242" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="246" y="268" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="259.0" cy="281.0" r="7.2" fill="#EC4899"/>
+  <rect x="272" y="268" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="298" y="268" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="311.0" cy="281.0" r="7.2" fill="#EC4899"/>
+  <text x="344" y="255" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="405" y="255" font-family="Georgia, serif" font-size="38" font-weight="700" fill="#DC2626" text-anchor="middle" dominant-baseline="central">?</text>
+  <line x1="28" y1="318" x2="572" y2="318" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="34" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="47.0" cy="351.0" r="7.2" fill="#EC4899"/>
+  <rect x="60" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="86" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="34" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="60" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="86" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="99.0" cy="377.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="34" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="60" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="73.0" cy="403.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="86" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="99.0" cy="403.0" r="7.2" fill="#EC4899"/>
+  <text x="73" y="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">A</text>
+  <rect x="146" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="159.0" cy="351.0" r="7.2" fill="#EC4899"/>
+  <rect x="172" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="198" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="146" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="172" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="185.0" cy="377.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="198" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="211.0" cy="377.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="146" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="172" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="185.0" cy="403.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="198" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="185" y="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">B</text>
+  <rect x="258" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="271.0" cy="351.0" r="7.2" fill="#EC4899"/>
+  <rect x="284" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="310" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="258" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="284" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="310" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="323.0" cy="377.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="258" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="284" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="297.0" cy="403.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="310" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="297" y="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">C</text>
+  <rect x="370" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="383.0" cy="351.0" r="7.2" fill="#EC4899"/>
+  <rect x="396" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="422" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="370" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="396" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="422" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="370" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="396" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="409.0" cy="403.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="422" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="435.0" cy="403.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <text x="409" y="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">D</text>
+  <rect x="482" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="495.0" cy="351.0" r="7.2" fill="#EC4899"/>
+  <rect x="508" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="534" y="338" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="482" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="508" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="521.0" cy="377.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="534" y="364" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="547.0" cy="377.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="482" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="495.0" cy="403.0" r="7.2" fill="#EC4899"/>
+  <rect x="508" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <circle cx="521.0" cy="403.0" r="7.2" fill="none" stroke="#EC4899" stroke-width="2.2"/>
+  <rect x="534" y="390" width="26" height="26" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="521" y="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">E</text>
+</svg>

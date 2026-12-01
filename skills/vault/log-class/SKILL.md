@@ -1,14 +1,14 @@
 ---
 name: log-class
-description: 前后台解耦录入每周课外奥数培训课或今日培训题（支持照片、PDF、Word 文档、网址或口述主题）：前台秒级判断专题归属、知识点技能点与学习巩固意图；后台子智能体异步完成原图拷贝、单题查重、程序/双盲求解与长篇档案更新。当用户上传培训班讲义、告知本周奥数课主题或记录今日培训进度时使用。
+description: 前后台解耦录入每周课外奥数培训课或今日培训题（支持照片、PDF、Word 文档、网址或文字描述）：前台秒级判断专题归属、知识点技能点与学习巩固意图；后台子智能体异步完成 md + svg 标准化转化（不保存原始拍照冗余）、单题查重、程序/双盲求解与长篇档案更新。当用户上传培训班讲义、告知本周奥数课主题或记录今日培训进度时使用。
 ---
 
-记录每周课外奥数培训课进度与今日培训题，采用**「前台秒级分诊 + 后台异步精算落盘」**：严格执行日常课堂记录与 `S/A` 真题金库分流，同步更新 [`profile/skill-tree-status.md`](../../../profile/skill-tree-status.md)，并零等待主动引导强化学习闭环。
+记录每周课外奥数培训课进度与今日培训题，采用**「前台秒级分诊 + 后台异步精算落盘」**：严格执行日常课堂记录与 `S/A` 真题金库分流，把可用于学习推荐的培训记录归档，并零等待主动引导强化学习闭环。
 
 ## 一、 前台极速分诊（零阻塞秒回）
 
 1. **快速理解与技能点归类**：
-   - 快速读取 **手拍照片、讲义 PDF、Word 文档（`.docx`）、网页链接或口述主题/错题**，辨明：
+   - 快速读取 **手拍照片、讲义 PDF、Word 文档（`.docx`）、网页链接或文字描述的主题/错题**，辨明：
      - 属于非 `S/A` 级培训讲义 / 随堂题（分流至 `profile/`，不污染 `S/A` 金库）；
      - 共多少题、涉及哪个共同专题或梯度结构，以及主关联的 `skill_id`（对照 [`reference/skill-tree.md`](../../../reference/skill-tree.md)）与底层 **母题 (`Archetype`)**。
 2. **绝不在前台死锁算题（除非用户点名要）**：
@@ -23,8 +23,9 @@ description: 前后台解耦录入每周课外奥数培训课或今日培训题�
 
 ## 二、 后台异步落盘流水线（Background Subagent 静默完成）
 
-1. **原图有序存档与单题查重分流**：将原图拷入 `profile/daily-logs/assets/`，逐题对照 [`QUALITY-GATE.md`](../ingest-paper/QUALITY-GATE.md) 与 `questions/INDEX.jsonl` 查重（命中历年原题直接引用 `question_id`；夹杂全新 `S/A` 真题按 [`ingest-paper`](../ingest-paper/SKILL.md) 入金库；其余普通讲义/随堂题只写 `profile/`）。
+1. **`md + svg` 转化与单题查重分流（零原图冗余）**：**严禁把原始拍照图片、PDF 或扫描件拷入 `profile/daily-logs/assets/` 造成冗余资产**；直接将输入解析为结构化 `.md` 与干净 `.svg` 题图（若有），逐题对照 [`QUALITY-GATE.md`](../ingest-paper/QUALITY-GATE.md) 与 `questions/INDEX.jsonl` 查重（命中历年原题直接引用 `question_id`；符合 `S/A` 准入标准按 [`ingest-paper`](../ingest-paper/SKILL.md) 入金库并在日志中直接链接其 `.svg`；其余普通讲义/随堂题只写 `profile/`）。
 2. **程序/双盲验算与档案更新**：
    - 在后台完成每题严谨求解/程序校验与破题分析，写入 `profile/daily-logs/YYYY-MM-DD.md`；
-   - 更新 `profile/training-log.md`、`profile/student-overview.md`，并在 [`profile/skill-tree-status.md`](../../../profile/skill-tree-status.md) 中把首次接触的 `⚪ 未解锁` 技能点推进至 `🟡 待实测 (20%)`（已做错项挂 `profile/mistake-memory-ledger.md`）；
+   - 在 `profile/.write.lock` 上用 Python `fcntl.flock(..., LOCK_EX)` 协调课堂日志和 `profile/training-log.md` 的读改写。持锁后读当前文件，保留其他归档，再以同目录临时文件和 `os.replace` 发布。周记的领域列先写主 `skill_id`，后写跨点，用于 14 天滚动推荐。
+   - 释放锁后，用 `record_result --stdin` 提交已完成的普通随堂题（`inline-daily`）或入库题作答。技能段位、作答历史与错题由 CLI 按证据更新。
    - 运行 `bash scripts/check-vault.sh` 确认零报错后向主对话回调完成。

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 268" width="700" height="268">
+  <rect x="2" y="2" width="696" height="264" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polyline points="38.0,67.4 59.2,78.2 80.4,88.1 101.6,93.6 122.8,92.5 144.0,85.3 165.2,74.6 186.4,64.4 207.6,58.6 228.8,59.2 250.0,66.1 271.2,76.7 292.4,87.0 313.6,93.2 335,84 438,76 460.0,72.0 481.2,69.4 502.4,67.3 523.6,66.1 544.8,66.2 566.0,67.3" fill="none" stroke="#94a3b8" stroke-width="2.2"/>
+  <circle cx="38.0" cy="67.4" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="59.2" cy="78.2" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="80.4" cy="88.1" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="101.6" cy="93.6" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="122.8" cy="92.5" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="144.0" cy="85.3" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="165.2" cy="74.6" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="186.4" cy="64.4" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="207.6" cy="58.6" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="228.8" cy="59.2" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="250.0" cy="66.1" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="271.2" cy="76.7" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="292.4" cy="87.0" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="313.6" cy="93.2" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="460.0" cy="72.0" r="10.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="481.2" cy="69.4" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="502.4" cy="67.3" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="523.6" cy="66.1" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="544.8" cy="66.2" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="566.0" cy="67.3" r="10.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <path d="M 332 46 L 444 46 Q 450 76 444 108 L 332 108 Q 326 76 332 46 Z" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="388" y="84" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#64748b">?</text>
+  <line x1="24" y1="138" x2="676" y2="138" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="54" y="184" text-anchor="end" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#334155">(A)</text>
+  <circle cx="78" cy="178" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="100" cy="178" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="122" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="144" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="261" y="184" text-anchor="end" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#334155">(B)</text>
+  <circle cx="285" cy="178" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="307" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="329" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="461" y="184" text-anchor="end" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#334155">(C)</text>
+  <circle cx="485" cy="178" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="507" cy="178" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="529" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="551" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="573" cy="178" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="141" y="238" text-anchor="end" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#334155">(D)</text>
+  <circle cx="165" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="187" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="209" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="231" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="253" cy="232" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="386" y="238" text-anchor="end" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700" fill="#334155">(E)</text>
+  <circle cx="410" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="432" cy="232" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="454" cy="232" r="9.5" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="476" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="498" cy="232" r="9.5" fill="#0f172a" stroke="#0f172a" stroke-width="1.8"/>
+</svg>

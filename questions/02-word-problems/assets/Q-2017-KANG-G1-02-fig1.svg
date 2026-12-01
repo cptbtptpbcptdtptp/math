@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <rect x="1" y="1" width="458" height="298" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Continuous non-self-intersecting string crossing x + y = 390 exactly 8 times => 9 pieces -->
+  <path d="M 218,188
+           C 212,202 195,198 188,185
+           C 178,166 196,148 214,154
+           C 234,160 245,184 236,204
+           C 224,230 184,234 162,212
+           C 138,188 144,140 174,118
+           C 202,98 238,108 264,132
+           C 278,144 282,140 274,126
+           C 264,110 250,104 260,92
+           C 272,78 286,92 298,106
+           C 312,122 326,112 316,96
+           C 304,78 296,68 308,56
+           C 320,44 336,56 346,74
+           C 366,110 366,188 338,224
+           C 318,250 286,248 278,224"
+        fill="none" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="218" cy="188" r="2.8" fill="#1e293b"/>
+  <circle cx="278" cy="224" r="2.8" fill="#1e293b"/>
+
+  <!-- Scissor cut line: x + y = 390 -->
+  <line x1="126" y1="264" x2="355" y2="35" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="7,5"/>
+
+  <!-- Scissors icon -->
+  <g transform="translate(112, 266) rotate(-45)">
+    <line x1="-2" y1="0" x2="26" y2="-5" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="-2" y1="0" x2="26" y2="5" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="6" cy="0" r="2" fill="#94a3b8"/>
+    <circle cx="-11" cy="-8" r="7.5" fill="none" stroke="#334155" stroke-width="2.4"/>
+    <circle cx="-11" cy="8" r="7.5" fill="none" stroke="#334155" stroke-width="2.4"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 594" width="680" height="594">
+  <rect x="1" y="1" width="678" height="592" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="366" cy="110" r="88" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <circle cx="302" cy="154" r="62" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <circle cx="268" cy="96" r="44" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <circle cx="304" cy="138" r="32" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <circle cx="298" cy="190" r="44" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <circle cx="129.4" cy="349.6" r="42.2" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="106.3" cy="310.2" r="29.9" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="124" y="414" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">A</text>
+  <circle cx="342.0" cy="336.0" r="59.8" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="299.9" cy="355.0" r="21.8" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="340" y="414" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">B</text>
+  <circle cx="560.1" cy="314.2" r="21.8" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="556.0" cy="349.6" r="29.9" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="556" y="414" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">C</text>
+  <circle cx="230.0" cy="496.0" r="42.2" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="231.4" cy="485.1" r="21.8" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="230" y="574" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">D</text>
+  <circle cx="447.3" cy="498.7" r="42.2" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <circle cx="473.1" cy="472.9" r="21.8" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <text x="450" y="574" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">E</text>
+</svg>

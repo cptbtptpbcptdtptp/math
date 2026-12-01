@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 184" width="560" height="184">
+  <rect x="0" y="0" width="560" height="184" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="84" cy="86" r="56" fill="#FDE047" stroke="#1E293B" stroke-width="2"/>
+  <text x="84" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">原圆形纸</text>
+  <path d="M 152,86 L 172,86 M 166,81 L 172,86 L 166,91" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 186,108 A 56,56 0 0 1 298,108 Z" fill="#FDE047" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="242" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">对折1次</text>
+  <path d="M 310,86 L 330,86 M 324,81 L 330,86 L 324,91" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 398,108 L 342,108 A 56,56 0 0 1 398,52 Z" fill="#FDE047" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <text x="374" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">对折2次</text>
+  <path d="M 416,86 L 436,86 M 430,81 L 436,86 L 430,91" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 456,108 L 528,108 A 72,72 0 0 0 506.9,57.1 Z" fill="#FDE047" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="498.5,80.4 501.0,86.9 508.0,87.3 502.6,91.7 504.4,98.5 498.5,94.7 492.6,98.5 494.4,91.7 489.0,87.3 496.0,86.9" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="492" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">对折3次并剪☆</text>
+</svg>

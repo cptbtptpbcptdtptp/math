@@ -1,0 +1,725 @@
+{
+  "exact_reprints": [],
+  "papers": {
+    "PAPER-2006-2013-KANG-G1-ARCHIVE": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2014-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2015-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2016-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2017-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2018-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2019-KANG-G1-CA": {
+      "base_points": 18.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "fixed",
+        "wrong_penalty_value": 1.0
+      }
+    },
+    "PAPER-2020-BEBRAS-AU-R1-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2020-BEBRAS-AU-R2-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2020-KANG-G1-CA": {
+      "base_points": 18.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "fixed",
+        "wrong_penalty_value": 1.0
+      }
+    },
+    "PAPER-2020-YMO-29-G1-FINAL": {
+      "slots": {
+        "9": {
+          "canonical_qid": null,
+          "evidence": "前者少了首项 1，后者空格在 21 之后，官答 34。",
+          "reference_qids": [
+            "Q-2022-IHC-S-T-07",
+            "Q-2025-IHC-T-03"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2020-YMO-29-G1-PRELIM": {
+      "slots": {
+        "12": {
+          "canonical_qid": "Q-2021-YMO-31-P-13",
+          "evidence": "16 厘米、对折两次、每隔 1 厘米剪、问 1 厘米段数，官答 10。",
+          "reference_qids": [
+            "Q-2021-YMO-31-P-13"
+          ],
+          "state": "exact_reuse"
+        },
+        "13": {
+          "canonical_qid": "Q-2022-IHC-T-70",
+          "evidence": "骰子可见点数与两组对面和相同，求后面，官答 5。",
+          "reference_qids": [
+            "Q-2022-IHC-T-70"
+          ],
+          "state": "exact_reuse"
+        },
+        "18": {
+          "canonical_qid": "Q-2025-IHC-T-29",
+          "evidence": "同一三层墙角堆叠，求总块数，官答 10。",
+          "reference_qids": [
+            "Q-2025-IHC-T-29"
+          ],
+          "state": "exact_reuse"
+        },
+        "4": {
+          "canonical_qid": null,
+          "evidence": "卷单数列止于空格，题卡空格后另有 29。",
+          "reference_qids": [
+            "Q-2025-IHC-T-02"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2020-YMO-30-G1-FINAL": {
+      "slots": {
+        "11": {
+          "canonical_qid": null,
+          "evidence": "原卷带 100 元答 32，题卡带 60 元答 22。",
+          "reference_qids": [
+            "Q-2021-IHC-T-32"
+          ],
+          "state": "variant_only"
+        },
+        "12": {
+          "canonical_qid": null,
+          "evidence": "原卷 30 个移 3 个，题卡 28 个移 4 个，虽同得 18。",
+          "reference_qids": [
+            "Q-2021-IHC-T-44"
+          ],
+          "state": "variant_only"
+        },
+        "16": {
+          "canonical_qid": null,
+          "evidence": "原卷 19 名，题卡 18 名。",
+          "reference_qids": [
+            "Q-2021-IHC-W-01"
+          ],
+          "state": "variant_only"
+        },
+        "23": {
+          "canonical_qid": null,
+          "evidence": "原卷问 5 的对面等于 2，题卡问 4 的对面等于 1。",
+          "reference_qids": [
+            "Q-2024-IHC-T-61"
+          ],
+          "state": "variant_only"
+        },
+        "8": {
+          "canonical_qid": null,
+          "evidence": "21 只求第 11 位，题卡 29 只求第 15 位。",
+          "reference_qids": [
+            "Q-2022-IHC-T-11"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2020-YMO-30-G1-PRELIM": {
+      "slots": {
+        "7": {
+          "canonical_qid": "Q-2024-IHC-T-34",
+          "evidence": "两段路线 4 条与 2 条，问经公园到学校的走法，官答 8。",
+          "reference_qids": [
+            "Q-2024-IHC-T-34"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2021-BEBRAS-AU-R1-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2021-BEBRAS-AU-R2-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2021-IHC-G1-TRAIN-A": {
+      "slots": {
+        "11": {
+          "canonical_qid": "Q-2024-IHC-T-77",
+          "evidence": "同一五边形顺时针翻滚图及待填位置，官答 A。",
+          "reference_qids": [
+            "Q-2024-IHC-T-77"
+          ],
+          "state": "exact_reuse"
+        },
+        "14": {
+          "canonical_qid": "Q-2024-IHC-T-65",
+          "evidence": "同一组 10 cm 等水面容器图，求装水最多者，官答 A。",
+          "reference_qids": [
+            "Q-2024-IHC-T-65"
+          ],
+          "state": "exact_reuse"
+        },
+        "2": {
+          "canonical_qid": "Q-2024-IHC-T-76",
+          "evidence": "同一雪花蜂窝缺口，官答 7。",
+          "reference_qids": [
+            "Q-2024-IHC-T-76"
+          ],
+          "state": "exact_reuse"
+        },
+        "20": {
+          "canonical_qid": "Q-2025-IHC-T-39",
+          "evidence": "同一 H 和 O 的四等份图及选项，官答 D。",
+          "reference_qids": [
+            "Q-2025-IHC-T-39"
+          ],
+          "state": "exact_reuse"
+        },
+        "21": {
+          "canonical_qid": "Q-2025-IHC-T-62",
+          "evidence": "同一内外圈数字排列，问与 11 对齐者，官答 4。",
+          "reference_qids": [
+            "Q-2025-IHC-T-62"
+          ],
+          "state": "exact_reuse"
+        },
+        "22": {
+          "canonical_qid": "Q-2024-IHC-T-95",
+          "evidence": "鸡鸭鹅兔同距离与所求，官答 6 米。",
+          "reference_qids": [
+            "Q-2024-IHC-T-95"
+          ],
+          "state": "exact_reuse"
+        },
+        "40": {
+          "canonical_qid": "Q-2024-IHC-T-58",
+          "evidence": "同一数字卡片 1、4、5、8，求两位数最大差，官答 71。",
+          "reference_qids": [
+            "Q-2024-IHC-T-58"
+          ],
+          "state": "exact_reuse"
+        },
+        "49": {
+          "canonical_qid": "Q-2023-IHC-T-57",
+          "evidence": "同一弧形缺口大长方形与候选补块，官答 B。",
+          "reference_qids": [
+            "Q-2023-IHC-T-57"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2021-IHC-G1-TRAIN-B": {
+      "slots": {
+        "54": {
+          "canonical_qid": "Q-2024-IHC-T-33",
+          "evidence": "同一雪花六角星图，求三角形数，官答 44。",
+          "reference_qids": [
+            "Q-2024-IHC-T-33"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2021-IHC-SUMMER-TEAM-DF": {
+      "slots": {
+        "43": {
+          "canonical_qid": null,
+          "evidence": "前者少了首项 1；后者空位不同且答 34。",
+          "reference_qids": [
+            "Q-2022-IHC-S-T-07",
+            "Q-2025-IHC-T-03"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2021-KANG-G1-CA": {
+      "base_points": 18.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2021-YMO-31-G1-PRELIM": {
+      "slots": {
+        "11": {
+          "canonical_qid": "Q-2025-IHC-T-42",
+          "evidence": "同一组六连方，求可折成立方体的个数，官答 4。",
+          "reference_qids": [
+            "Q-2025-IHC-T-42"
+          ],
+          "state": "exact_reuse"
+        },
+        "15": {
+          "canonical_qid": "Q-2020-IHC-S-I-11",
+          "evidence": "同一七朵向日葵及相同空位，官答 13（对应题卡 C）。",
+          "reference_qids": [
+            "Q-2020-IHC-S-I-11"
+          ],
+          "state": "exact_reuse"
+        },
+        "7": {
+          "canonical_qid": null,
+          "evidence": "卷单数列止于空格，题卡空格后另有 30、38。",
+          "reference_qids": [
+            "Q-2022-IHC-T-64"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2021-YMO-32-G1-PRELIM": {
+      "slots": {
+        "2": {
+          "canonical_qid": "Q-2025-IHC-T-05",
+          "evidence": "同一八项奇数和算式，官答 80。",
+          "reference_qids": [
+            "Q-2025-IHC-T-05"
+          ],
+          "state": "exact_reuse"
+        },
+        "6": {
+          "canonical_qid": "Q-2025-IHC-T-29",
+          "evidence": "同一三层墙角立方体堆叠，官答 10。",
+          "reference_qids": [
+            "Q-2025-IHC-T-29"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2022-BEBRAS-AU-R1-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2022-BEBRAS-AU-R2-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2022-IHC-G1-TRAIN-A": {
+      "slots": {
+        "10": {
+          "canonical_qid": "Q-2024-IHC-T-95",
+          "evidence": "角色改名，距离关系与 5、3、2 的数值不变，同问首尾，官答 6。",
+          "reference_qids": [
+            "Q-2024-IHC-T-95"
+          ],
+          "state": "exact_reuse"
+        },
+        "2": {
+          "canonical_qid": "Q-2024-IHC-T-20",
+          "evidence": "同一算式 8□3=6□2□1，三个符号位置相同，官答 −、−、＋。",
+          "reference_qids": [
+            "Q-2024-IHC-T-20"
+          ],
+          "state": "exact_reuse"
+        },
+        "21": {
+          "canonical_qid": "Q-2024-IHC-T-36",
+          "evidence": "同一三层错位长方形图，官答 10。",
+          "reference_qids": [
+            "Q-2024-IHC-T-36"
+          ],
+          "state": "exact_reuse"
+        },
+        "32": {
+          "canonical_qid": "Q-2021-IHC-S-I-09",
+          "evidence": "同一空心蜂巢框，求缺失六边形，官答 26。",
+          "reference_qids": [
+            "Q-2021-IHC-S-I-09"
+          ],
+          "state": "exact_reuse"
+        },
+        "36": {
+          "canonical_qid": "Q-2024-IHC-T-89",
+          "evidence": "同一四个两位数，问移动一根可变双数的选项，官答 D。",
+          "reference_qids": [
+            "Q-2024-IHC-T-89"
+          ],
+          "state": "exact_reuse"
+        },
+        "43": {
+          "canonical_qid": "Q-2025-IHC-T-77",
+          "evidence": "人物仅同音改名，楼层条件与所求一致，官答 5。",
+          "reference_qids": [
+            "Q-2025-IHC-T-77"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2022-IHC-G1-TRAIN-B": {
+      "slots": {
+        "71": {
+          "canonical_qid": "Q-2024-IHC-T-35",
+          "evidence": "同一数字 1、3、5 可重复组成两位数，官答 9。",
+          "reference_qids": [
+            "Q-2024-IHC-T-35"
+          ],
+          "state": "exact_reuse"
+        },
+        "72": {
+          "canonical_qid": null,
+          "evidence": "原题要求填四个空，存在左右对称解；题卡只问中心。",
+          "reference_qids": [
+            "Q-2024-IHC-T-98"
+          ],
+          "state": "variant_only"
+        },
+        "81": {
+          "canonical_qid": "Q-2024-IHC-T-61",
+          "evidence": "同一阶梯展开图，求 4 的对面，官答 1。",
+          "reference_qids": [
+            "Q-2024-IHC-T-61"
+          ],
+          "state": "exact_reuse"
+        },
+        "83": {
+          "canonical_qid": "Q-2024-IHC-T-74",
+          "evidence": "同一四层无接缝角落堆叠，求总块数，官答 20。",
+          "reference_qids": [
+            "Q-2024-IHC-T-74"
+          ],
+          "state": "exact_reuse"
+        },
+        "86": {
+          "canonical_qid": "Q-2024-IHC-T-38",
+          "evidence": "同一有向图，从 A 到 F，官答 7。",
+          "reference_qids": [
+            "Q-2024-IHC-T-38"
+          ],
+          "state": "exact_reuse"
+        },
+        "88": {
+          "canonical_qid": "Q-2024-IHC-T-96",
+          "evidence": "同一数轴起点与跳幅，问相遇点，官答 12。",
+          "reference_qids": [
+            "Q-2024-IHC-T-96"
+          ],
+          "state": "exact_reuse"
+        },
+        "91": {
+          "canonical_qid": "Q-2024-IHC-T-99",
+          "evidence": "同一火柴数字定义，求减法等式最少根数，官答 12。",
+          "reference_qids": [
+            "Q-2024-IHC-T-99"
+          ],
+          "state": "exact_reuse"
+        },
+        "96": {
+          "canonical_qid": null,
+          "evidence": "原卷问水与奶多少的关系，题卡分别求两种液体的杯数。",
+          "reference_qids": [
+            "Q-2024-IHC-T-42"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2022-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2023-BEBRAS-AU-R1-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2023-BEBRAS-AU-R2-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2023-IHC-G1-TRAIN-A": {
+      "slots": {
+        "17": {
+          "canonical_qid": "Q-2024-IHC-T-47",
+          "evidence": "同一 3 千米路线及 2 千米折返，问总路程，官答 7 千米。",
+          "reference_qids": [
+            "Q-2024-IHC-T-47"
+          ],
+          "state": "exact_reuse"
+        },
+        "25": {
+          "canonical_qid": "Q-2024-IHC-T-41",
+          "evidence": "同一两人持有 9、7 本并交换 3、2 本，问小青总数，官答 8。",
+          "reference_qids": [
+            "Q-2024-IHC-T-41"
+          ],
+          "state": "exact_reuse"
+        },
+        "40": {
+          "canonical_qid": null,
+          "evidence": "原卷另问四天合计，题卡只问第 4 天。",
+          "reference_qids": [
+            "Q-2024-IHC-T-40"
+          ],
+          "state": "variant_only"
+        },
+        "5": {
+          "canonical_qid": "Q-2022-KANG-G1-13",
+          "evidence": "同一两座房子与五数和 20 的条件及空位，官答 9（题卡 D）。",
+          "reference_qids": [
+            "Q-2022-KANG-G1-13"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2023-IHC-G1-TRAIN-B": {
+      "slots": {
+        "55": {
+          "canonical_qid": "Q-2025-IHC-T-29",
+          "evidence": "同一三层墙角立方体，官答 10。",
+          "reference_qids": [
+            "Q-2025-IHC-T-29"
+          ],
+          "state": "exact_reuse"
+        },
+        "59": {
+          "canonical_qid": "Q-2024-IHC-T-70",
+          "evidence": "同一交错砖墙及缺口，官答 9。",
+          "reference_qids": [
+            "Q-2024-IHC-T-70"
+          ],
+          "state": "exact_reuse"
+        },
+        "69": {
+          "canonical_qid": "Q-2024-IHC-T-73",
+          "evidence": "底色变化与拼图形状、匹配关系无关，选项及官答同为 B。",
+          "reference_qids": [
+            "Q-2024-IHC-T-73"
+          ],
+          "state": "exact_reuse"
+        },
+        "71": {
+          "canonical_qid": "Q-2022-KANG-G1-12",
+          "evidence": "同一三角点阵面积比较，官答 A。",
+          "reference_qids": [
+            "Q-2022-KANG-G1-12"
+          ],
+          "state": "exact_reuse"
+        },
+        "90": {
+          "canonical_qid": "Q-2022-KANG-G1-04",
+          "evidence": "同一 4×4 布局，问补哪一格，官答 D。",
+          "reference_qids": [
+            "Q-2022-KANG-G1-04"
+          ],
+          "state": "exact_reuse"
+        },
+        "91": {
+          "canonical_qid": null,
+          "evidence": "A/C 选项换位，官方选项字母不同。",
+          "reference_qids": [
+            "Q-2022-KANG-G1-09"
+          ],
+          "state": "variant_only"
+        }
+      }
+    },
+    "PAPER-2023-IHC-SUMMER-A1": {
+      "slots": {
+        "9": {
+          "canonical_qid": "Q-2025-YMO-36-G1-F-06",
+          "evidence": "同为对折两次从中间剪开，求段数，官答 5。",
+          "reference_qids": [
+            "Q-2025-YMO-36-G1-F-06"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2023-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2023-YMO-34-G1-PRELIM": {
+      "slots": {
+        "12": {
+          "canonical_qid": "Q-2022-IHC-T-69",
+          "evidence": "同一递进空心方形点阵，问所有点，官答 41。",
+          "reference_qids": [
+            "Q-2022-IHC-T-69"
+          ],
+          "state": "exact_reuse"
+        },
+        "14": {
+          "canonical_qid": "Q-2021-IHC-S-I-09",
+          "evidence": "同一正六边形蜂巢空缺图，官答 26。",
+          "reference_qids": [
+            "Q-2021-IHC-S-I-09"
+          ],
+          "state": "exact_reuse"
+        },
+        "9": {
+          "canonical_qid": "Q-2021-IHC-T-37",
+          "evidence": "同问两位数各位和为 8 的总数，官答 8。",
+          "reference_qids": [
+            "Q-2021-IHC-T-37"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2024-BEBRAS-AU-R1-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2024-BEBRAS-AU-R2-MP": {
+      "collection_kind": "curated_selection"
+    },
+    "PAPER-2024-IHC-G1-TRAIN-A": {
+      "slots": {
+        "49": {
+          "canonical_qid": "Q-2025-IHC-T-85",
+          "evidence": "相同三人及三条比较关系，求最大与最小，官答芳芳和阳阳。",
+          "reference_qids": [
+            "Q-2025-IHC-T-85"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2024-IHC-G1-TRAIN-B": {
+      "slots": {
+        "55": {
+          "canonical_qid": null,
+          "evidence": "原卷问第 100 个，题卡问第 50 个。",
+          "reference_qids": [
+            "Q-2022-IHC-W-26"
+          ],
+          "state": "variant_only"
+        },
+        "62": {
+          "canonical_qid": "Q-2025-IHC-S-A1-21",
+          "evidence": "同一火柴棒排三角形图及第 10 幅，官答 21。",
+          "reference_qids": [
+            "Q-2025-IHC-S-A1-21"
+          ],
+          "state": "exact_reuse"
+        },
+        "81": {
+          "canonical_qid": "Q-2022-IHC-S-I-11",
+          "evidence": "同一立交管道与起终点，求左转次数，官答 9。",
+          "reference_qids": [
+            "Q-2022-IHC-S-I-11"
+          ],
+          "state": "exact_reuse"
+        },
+        "83": {
+          "canonical_qid": "Q-2025-IHC-T-10",
+          "evidence": "同一两行三列不等式图，填写全部 1–6，唯一解上 4、5、6 下 3、2、1。",
+          "reference_qids": [
+            "Q-2025-IHC-T-10"
+          ],
+          "state": "exact_reuse"
+        },
+        "86": {
+          "canonical_qid": "Q-2025-IHC-T-59",
+          "evidence": "同一三人、三色及三条排除条件，唯一解红、蓝、白。",
+          "reference_qids": [
+            "Q-2025-IHC-T-59"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2024-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2025-IHC-G1-TRAIN-A": {
+      "slots": {
+        "43": {
+          "canonical_qid": "Q-2021-IHC-S-I-03",
+          "evidence": "同一环形月相图及待填选项，官答 C。",
+          "reference_qids": [
+            "Q-2021-IHC-S-I-03"
+          ],
+          "state": "exact_reuse"
+        },
+        "49": {
+          "canonical_qid": "Q-2025-YMO-36-G1-F-06",
+          "evidence": "同样对折两次后从中间剪开，官答 5 段。",
+          "reference_qids": [
+            "Q-2025-YMO-36-G1-F-06"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    },
+    "PAPER-2025-KANG-G1-FELIX": {
+      "base_points": 15.0,
+      "scoring_rule": {
+        "unanswered_points": 0.0,
+        "wrong_penalty_mode": "proportional",
+        "wrong_penalty_value": 0.25
+      }
+    },
+    "PAPER-2025-YMO-36-G1-PRELIM": {
+      "slots": {
+        "10": {
+          "canonical_qid": "Q-2021-YMO-32-P-13",
+          "evidence": "同一 4×5 网格，求所有正方形，官答 40。",
+          "reference_qids": [
+            "Q-2021-YMO-32-P-13"
+          ],
+          "state": "exact_reuse"
+        },
+        "6": {
+          "canonical_qid": "Q-2020-IHC-S-F-25",
+          "evidence": "同一楼梯连加式、数字顺序和所求，官答 105。",
+          "reference_qids": [
+            "Q-2020-IHC-S-F-25"
+          ],
+          "state": "exact_reuse"
+        }
+      }
+    }
+  },
+  "v": "1"
+}

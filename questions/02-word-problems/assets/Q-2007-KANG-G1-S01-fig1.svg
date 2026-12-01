@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 146" width="660" height="146">
+  <rect x="2" y="2" width="656" height="142" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="58,60 64,34 80,50" fill="#f97316" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="106,60 100,34 84,50" fill="#f97316" stroke="#334155" stroke-width="1.8"/>
+  <ellipse cx="82" cy="68" rx="25" ry="21" fill="#fb923c" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="66,70 82,89 98,70" fill="#fff7ed"/>
+  <circle cx="74" cy="64" r="2.6" fill="#0f172a"/>
+  <circle cx="90" cy="64" r="2.6" fill="#0f172a"/>
+  <circle cx="82" cy="75" r="3.2" fill="#0f172a"/>
+  <circle cx="180" cy="66" r="9" fill="#92400e" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="232" cy="66" r="9" fill="#92400e" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="180" cy="66" r="4.5" fill="#fed7aa"/>
+  <circle cx="232" cy="66" r="4.5" fill="#fed7aa"/>
+  <circle cx="206" cy="68" r="23" fill="#92400e" stroke="#334155" stroke-width="1.8"/>
+  <ellipse cx="206" cy="73" rx="17" ry="14" fill="#fed7aa"/>
+  <circle cx="199" cy="64" r="2.6" fill="#0f172a"/>
+  <circle cx="213" cy="64" r="2.6" fill="#0f172a"/>
+  <path d="M 200 75 Q 206 81 212 75" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="320" cy="38" rx="7" ry="18" transform="rotate(-12 320 38)" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+  <ellipse cx="340" cy="38" rx="7" ry="18" transform="rotate(12 340 38)" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+  <ellipse cx="320" cy="39" rx="3.2" ry="11" transform="rotate(-12 320 39)" fill="#fda4af"/>
+  <ellipse cx="340" cy="39" rx="3.2" ry="11" transform="rotate(12 340 39)" fill="#fda4af"/>
+  <circle cx="330" cy="70" r="21" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="323" cy="67" r="2.6" fill="#0f172a"/>
+  <circle cx="337" cy="67" r="2.6" fill="#0f172a"/>
+  <ellipse cx="330" cy="74" rx="3.5" ry="2.4" fill="#f43f5e"/>
+  <path d="M 325 80 Q 330 84 335 80" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <path d="M 430 84 Q 426 58 438 48 L 470 48 Q 482 58 478 84 Z" fill="#b45309" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="454" cy="70" r="19" fill="#fde68a" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="432,52 422,44 424,58" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/>
+  <polygon points="432,52 440,43 442,56" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/>
+  <polygon points="476,52 486,44 484,58" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/>
+  <polygon points="476,52 468,43 466,56" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/>
+  <circle cx="448" cy="68" r="2.4" fill="#0f172a"/>
+  <circle cx="460" cy="68" r="2.4" fill="#0f172a"/>
+  <path d="M 448 76 Q 454 82 460 76" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="559" cy="50" r="9.5" fill="#b45309" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="597" cy="50" r="9.5" fill="#b45309" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="559" cy="50" r="4.8" fill="#fcd34d"/>
+  <circle cx="597" cy="50" r="4.8" fill="#fcd34d"/>
+  <circle cx="578" cy="70" r="22" fill="#d97706" stroke="#334155" stroke-width="1.8"/>
+  <ellipse cx="578" cy="77" rx="10" ry="8" fill="#fef3c7"/>
+  <circle cx="570" cy="65" r="2.6" fill="#0f172a"/>
+  <circle cx="586" cy="65" r="2.6" fill="#0f172a"/>
+  <ellipse cx="578" cy="74" rx="3.8" ry="2.6" fill="#0f172a"/>
+  <text x="82" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#334155">(A) 小狐狸</text>
+  <text x="206" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#334155">(B) 小猴子</text>
+  <text x="330" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#334155">(C) 小兔子</text>
+  <text x="454" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#334155">(D) 布娃娃</text>
+  <text x="578" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#334155">(E) 小泰迪熊</text>
+</svg>

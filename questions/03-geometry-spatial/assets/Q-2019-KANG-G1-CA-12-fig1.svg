@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 715 162" width="715" height="162">
+  <rect x="0" y="0" width="715" height="162" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g transform="translate(22, 112)">
+    <polygon points="0,0 28,0 28,-28 0,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="0,-28 28,-28 40,-38 12,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 40,-10 40,-38 28,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 56,0 56,-28 28,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 56,-28 68,-38 40,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 68,-10 68,-38 56,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 84,0 84,-28 56,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,-28 84,-28 96,-38 68,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="84,0 96,-10 96,-38 84,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="84,0 112,0 112,-28 84,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="84,-28 112,-28 124,-38 96,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="112,0 124,-10 124,-38 112,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="42.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+  <g transform="translate(174, 118)">
+    <polygon points="12,-10 40,-10 40,-38 12,-38" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="12,-38 40,-38 52,-48 24,-48" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="40,-10 52,-20 52,-48 40,-38" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="40,-10 68,-10 68,-38 40,-38" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="40,-38 68,-38 80,-48 52,-48" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="68,-10 80,-20 80,-48 68,-38" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="68,-10 96,-10 96,-38 68,-38" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="68,-38 96,-38 108,-48 80,-48" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="96,-10 108,-20 108,-48 96,-38" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 84,0 84,-28 56,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,-28 84,-28 96,-38 68,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="84,0 96,-10 96,-38 84,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="42.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+  <g transform="translate(318, 112)">
+    <polygon points="0,0 28,0 28,-28 0,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="0,-28 28,-28 40,-38 12,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 40,-10 40,-38 28,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="0,-28 28,-28 28,-56 0,-56" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="0,-56 28,-56 40,-66 12,-66" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 40,-38 40,-66 28,-56" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 56,0 56,-28 28,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 56,-28 68,-38 40,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 68,-10 68,-38 56,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 56,-28 56,-56 28,-56" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-56 56,-56 68,-66 40,-66" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,-28 68,-38 68,-66 56,-56" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="42.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+  <g transform="translate(444, 118)">
+    <polygon points="12,-10 40,-10 40,-38 12,-38" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="12,-38 40,-38 52,-48 24,-48" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="40,-10 52,-20 52,-48 40,-38" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="40,-10 68,-10 68,-38 40,-38" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="40,-38 68,-38 80,-48 52,-48" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="68,-10 80,-20 80,-48 68,-38" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 56,0 56,-28 28,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 56,-28 68,-38 40,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 68,-10 68,-38 56,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 84,0 84,-28 56,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,-28 84,-28 96,-38 68,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="84,0 96,-10 96,-38 84,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="42.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+  <g transform="translate(584, 112)">
+    <polygon points="0,0 28,0 28,-28 0,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="0,-28 28,-28 40,-38 12,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 40,-10 40,-38 28,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,0 56,0 56,-28 28,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 56,-28 68,-38 40,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 68,-10 68,-38 56,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-28 56,-28 56,-56 28,-56" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="28,-56 56,-56 68,-66 40,-66" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,-28 68,-38 68,-66 56,-56" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,0 84,0 84,-28 56,-28" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="56,-28 84,-28 96,-38 68,-38" fill="#7dd3fc" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <polygon points="84,0 96,-10 96,-38 84,-28" fill="#0284c7" stroke="#0f172a" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="42.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 246" width="720" height="246" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect x="1" y="1" width="718" height="244" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="275" y="47" text-anchor="end" font-size="15" font-weight="600" fill="#334155">硬纸板形状：</text>
+  <rect x="290" y="44" width="22" height="22" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="312" y="44" width="22" height="22" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="334" y="44" width="22" height="22" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="312" y="22" width="22" height="22" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="28" y1="88" x2="692" y2="88" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="34" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="55" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="76" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="97" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="55" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="76" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="97" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="118" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="84" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">(A)</text>
+  <rect x="174" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="195" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="216" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="237" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="174" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="195" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="216" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="174" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="214" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">(B)</text>
+  <rect x="304" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="325" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="346" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="325" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="346" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="325" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="346" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="367" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="344" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">(C)</text>
+  <rect x="436" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="457" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="478" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="436" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="457" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="478" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="499" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="436" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="476" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">(D)</text>
+  <rect x="574" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="574" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="574" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="574" y="114" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="595" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="595" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="595" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="595" y="114" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="616" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="616" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="616" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="616" y="114" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="637" y="177" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="637" y="156" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="637" y="135" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <rect x="637" y="114" width="21" height="21" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="614" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">(E)</text>
+</svg>

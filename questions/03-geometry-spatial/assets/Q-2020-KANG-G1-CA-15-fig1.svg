@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect x="0.5" y="0.5" width="259" height="219" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <g transform="translate(130, 108)">
+    <!-- Top face -->
+    <polygon points="0,-74 68,-38 0,-2 -68,-38" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Left-front face -->
+    <polygon points="-68,-38 0,-2 0,78 -68,42" fill="#F1F5F9" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Right-front face -->
+    <polygon points="0,-2 68,-38 68,42 0,78" fill="#E2E8F0" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Numbers -->
+    <text x="0" y="-29" font-family="sans-serif" font-size="30" font-weight="bold" fill="#1E293B" text-anchor="middle" transform="scale(1, 0.78) translate(0, -10)">5</text>
+    <text x="-34" y="34" font-family="sans-serif" font-size="32" font-weight="bold" fill="#1E293B" text-anchor="middle">4</text>
+    <text x="34" y="34" font-family="sans-serif" font-size="32" font-weight="bold" fill="#1E293B" text-anchor="middle">8</text>
+  </g>
+</svg>

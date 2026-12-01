@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310">
+  <rect x="0" y="0" width="400" height="310" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="132" y="42" text-anchor="end" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">单个标准块：</text>
+  <polygon points="148,16 148,72 204,72" fill="#2563eb" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="172,108 284,108 284,164 228,164 228,276 116,276 116,220 172,220" fill="#f8fafc" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="116,220 116,276 172,276" fill="#2563eb" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+</svg>

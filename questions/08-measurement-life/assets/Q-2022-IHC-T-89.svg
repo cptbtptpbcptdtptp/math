@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 360" width="550" height="360">
+  <rect x="1" y="1" width="548" height="358" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M 57,100.0 L 145,100.0 L 145,122 Q 145,129 137,129 L 65,129 Q 57,129 57,122 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="57" y1="100.0" x2="145" y2="100.0" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="71" y1="112.0" x2="91" y2="112.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="105" y1="116.0" x2="129" y2="116.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <path d="M 49,22 L 55,28 L 55,120 Q 55,130 65,130 L 137,130 Q 147,130 147,120 L 147,22 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="142" y1="122.5" x2="147" y2="122.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="115.0" x2="147" y2="115.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="119.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1</text>
+  <line x1="142" y1="107.5" x2="147" y2="107.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="100.0" x2="147" y2="100.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="104.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <line x1="142" y1="92.5" x2="147" y2="92.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="85.0" x2="147" y2="85.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="89.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="142" y1="77.5" x2="147" y2="77.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="70.0" x2="147" y2="70.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="74.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4</text>
+  <line x1="142" y1="62.5" x2="147" y2="62.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="55.0" x2="147" y2="55.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="59.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5</text>
+  <line x1="142" y1="47.5" x2="147" y2="47.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="40.0" x2="147" y2="40.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="44.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6</text>
+  <text x="101.0" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>(A)</text>
+  <line x1="101" y1="164" x2="101" y2="196" stroke="#1e293b" stroke-width="3"/>
+  <polygon points="94,192 108,192 101,204" fill="#1e293b"/>
+  <path d="M 227,92.5 L 315,92.5 L 315,122 Q 315,129 307,129 L 235,129 Q 227,129 227,122 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="227" y1="92.5" x2="315" y2="92.5" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="241" y1="104.5" x2="261" y2="104.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="275" y1="108.5" x2="299" y2="108.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="241" y1="118.5" x2="261" y2="118.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="275" y1="122.5" x2="299" y2="122.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <path d="M 219,22 L 225,28 L 225,120 Q 225,130 235,130 L 307,130 Q 317,130 317,120 L 317,22 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="312" y1="122.5" x2="317" y2="122.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="115.0" x2="317" y2="115.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="119.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1</text>
+  <line x1="312" y1="107.5" x2="317" y2="107.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="100.0" x2="317" y2="100.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="104.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <line x1="312" y1="92.5" x2="317" y2="92.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="85.0" x2="317" y2="85.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="89.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="312" y1="77.5" x2="317" y2="77.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="70.0" x2="317" y2="70.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="74.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4</text>
+  <line x1="312" y1="62.5" x2="317" y2="62.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="55.0" x2="317" y2="55.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="59.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5</text>
+  <line x1="312" y1="47.5" x2="317" y2="47.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="40.0" x2="317" y2="40.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="44.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6</text>
+  <text x="271.0" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>(B)</text>
+  <line x1="271" y1="164" x2="271" y2="196" stroke="#1e293b" stroke-width="3"/>
+  <polygon points="264,192 278,192 271,204" fill="#1e293b"/>
+  <path d="M 397,92.5 L 485,92.5 L 485,122 Q 485,129 477,129 L 405,129 Q 397,129 397,122 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="397" y1="92.5" x2="485" y2="92.5" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="411" y1="104.5" x2="431" y2="104.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="445" y1="108.5" x2="469" y2="108.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="411" y1="118.5" x2="431" y2="118.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="445" y1="122.5" x2="469" y2="122.5" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <path d="M 389,22 L 395,28 L 395,120 Q 395,130 405,130 L 477,130 Q 487,130 487,120 L 487,22 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="482" y1="122.5" x2="487" y2="122.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="115.0" x2="487" y2="115.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="119.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1</text>
+  <line x1="482" y1="107.5" x2="487" y2="107.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="100.0" x2="487" y2="100.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="104.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <line x1="482" y1="92.5" x2="487" y2="92.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="85.0" x2="487" y2="85.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="89.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="482" y1="77.5" x2="487" y2="77.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="70.0" x2="487" y2="70.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="74.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4</text>
+  <line x1="482" y1="62.5" x2="487" y2="62.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="55.0" x2="487" y2="55.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="59.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5</text>
+  <line x1="482" y1="47.5" x2="487" y2="47.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="40.0" x2="487" y2="40.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="44.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6</text>
+  <text x="441.0" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>(C)</text>
+  <line x1="441" y1="164" x2="441" y2="196" stroke="#1e293b" stroke-width="3"/>
+  <polygon points="434,192 448,192 441,204" fill="#1e293b"/>
+  <path d="M 57,247.0 L 145,247.0 L 145,314 Q 145,321 137,321 L 65,321 Q 57,321 57,314 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="57" y1="247.0" x2="145" y2="247.0" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="71" y1="259.0" x2="91" y2="259.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="105" y1="263.0" x2="129" y2="263.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="71" y1="273.0" x2="91" y2="273.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="105" y1="277.0" x2="129" y2="277.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="71" y1="289.0" x2="91" y2="289.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="105" y1="293.0" x2="129" y2="293.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <path d="M 49,214 L 55,220 L 55,312 Q 55,322 65,322 L 137,322 Q 147,322 147,312 L 147,214 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="142" y1="314.5" x2="147" y2="314.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="307.0" x2="147" y2="307.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="311.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1</text>
+  <line x1="142" y1="299.5" x2="147" y2="299.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="292.0" x2="147" y2="292.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="296.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <line x1="142" y1="284.5" x2="147" y2="284.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="277.0" x2="147" y2="277.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="281.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="142" y1="269.5" x2="147" y2="269.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="262.0" x2="147" y2="262.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="266.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4</text>
+  <line x1="142" y1="254.5" x2="147" y2="254.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="247.0" x2="147" y2="247.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="251.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5</text>
+  <line x1="142" y1="239.5" x2="147" y2="239.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="138" y1="232.0" x2="147" y2="232.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="157" y="236.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6</text>
+  <text x="101.0" y="344" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>(A)</text>
+  <path d="M 227,232.0 L 315,232.0 L 315,314 Q 315,321 307,321 L 235,321 Q 227,321 227,314 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="227" y1="232.0" x2="315" y2="232.0" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="241" y1="244.0" x2="261" y2="244.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="275" y1="248.0" x2="299" y2="248.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="241" y1="258.0" x2="261" y2="258.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="275" y1="262.0" x2="299" y2="262.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="241" y1="274.0" x2="261" y2="274.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="275" y1="278.0" x2="299" y2="278.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <path d="M 219,214 L 225,220 L 225,312 Q 225,322 235,322 L 307,322 Q 317,322 317,312 L 317,214 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="312" y1="314.5" x2="317" y2="314.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="307.0" x2="317" y2="307.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="311.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1</text>
+  <line x1="312" y1="299.5" x2="317" y2="299.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="292.0" x2="317" y2="292.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="296.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <line x1="312" y1="284.5" x2="317" y2="284.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="277.0" x2="317" y2="277.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="281.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="312" y1="269.5" x2="317" y2="269.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="262.0" x2="317" y2="262.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="266.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4</text>
+  <line x1="312" y1="254.5" x2="317" y2="254.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="247.0" x2="317" y2="247.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="251.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5</text>
+  <line x1="312" y1="239.5" x2="317" y2="239.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="308" y1="232.0" x2="317" y2="232.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="327" y="236.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6</text>
+  <text x="271.0" y="344" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>(B)</text>
+  <path d="M 397,247.0 L 485,247.0 L 485,314 Q 485,321 477,321 L 405,321 Q 397,321 397,314 Z" fill="#bae6fd" stroke="none"/>
+  <line x1="397" y1="247.0" x2="485" y2="247.0" stroke="#0284c7" stroke-width="1.8"/>
+  <line x1="411" y1="259.0" x2="431" y2="259.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="445" y1="263.0" x2="469" y2="263.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="411" y1="273.0" x2="431" y2="273.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="445" y1="277.0" x2="469" y2="277.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <line x1="411" y1="289.0" x2="431" y2="289.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="6,6"/>
+  <line x1="445" y1="293.0" x2="469" y2="293.0" stroke="#0369a1" stroke-width="1" stroke-dasharray="7,5"/>
+  <path d="M 389,214 L 395,220 L 395,312 Q 395,322 405,322 L 477,322 Q 487,322 487,312 L 487,214 Z" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <line x1="482" y1="314.5" x2="487" y2="314.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="307.0" x2="487" y2="307.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="311.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>1</text>
+  <line x1="482" y1="299.5" x2="487" y2="299.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="292.0" x2="487" y2="292.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="296.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <line x1="482" y1="284.5" x2="487" y2="284.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="277.0" x2="487" y2="277.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="281.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="482" y1="269.5" x2="487" y2="269.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="262.0" x2="487" y2="262.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="266.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>4</text>
+  <line x1="482" y1="254.5" x2="487" y2="254.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="247.0" x2="487" y2="247.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="251.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>5</text>
+  <line x1="482" y1="239.5" x2="487" y2="239.5" stroke="#475569" stroke-width="1.1"/>
+  <line x1="478" y1="232.0" x2="487" y2="232.0" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="497" y="236.0" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>6</text>
+  <text x="441.0" y="344" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>(C)</text>
+  <rect x="28" y="281" width="494" height="19" rx="4" fill="#2563eb"/>
+</svg>

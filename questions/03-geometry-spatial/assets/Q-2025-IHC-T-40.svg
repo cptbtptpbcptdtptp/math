@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 198" width="446" height="198">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="442" height="194" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="36" y="28" width="48" height="48" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="60" y="61" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">1</text>
+  <rect x="36" y="76" width="48" height="48" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="60" y="109" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">2</text>
+  <rect x="84" y="76" width="48" height="48" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="108" y="109" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">3</text>
+  <rect x="132" y="76" width="48" height="48" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="156" y="109" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">4</text>
+  <rect x="180" y="76" width="48" height="48" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="204" y="109" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">5</text>
+  <rect x="180" y="124" width="48" height="48" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="204" y="157" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">6</text>
+  <line x1="252" y1="100" x2="296" y2="100" stroke="#475569" stroke-width="2.6"/>
+  <polygon points="296,93 310,100 296,107" fill="#475569"/>
+  <polygon points="336.0,78.0 358.0,60.0 414.0,60.0 392.0,78.0" fill="#FEFCE8" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="392.0,78.0 414.0,60.0 414.0,116.0 392.0,134.0" fill="#A3E635" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="336.0" y="78.0" width="56.0" height="56.0" fill="#FACC15" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

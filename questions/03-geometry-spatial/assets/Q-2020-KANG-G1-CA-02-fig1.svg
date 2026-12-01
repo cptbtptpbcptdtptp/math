@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280">
+  <rect x="0.5" y="0.5" width="659" height="279" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <defs>
+    <g id="full-kangaroo">
+      <rect x="0" y="0" width="140" height="140" fill="#FFFBEB"/>
+      <rect x="0" y="126" width="140" height="14" fill="#DCFCE7"/>
+      <path d="M68,98 Q36,118 10,104 Q6,114 20,122 Q48,132 76,110 Z" fill="#D97706" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M58,64 Q76,56 96,76 Q106,96 98,114 Q84,124 62,116 Q50,102 58,64 Z" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+      <ellipse cx="90" cy="96" rx="10" ry="15" transform="rotate(-10 90 96)" fill="#FEF3C7"/>
+      <path d="M78,72 Q82,48 92,42 L106,46 Q102,60 98,74 Z" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+      <ellipse cx="104" cy="38" rx="18" ry="12" transform="rotate(8 104 38)" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+      <ellipse cx="89" cy="20" rx="5.5" ry="14" transform="rotate(-18 89 20)" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+      <ellipse cx="89" cy="20" rx="2.5" ry="9" transform="rotate(-18 89 20)" fill="#FDE68A"/>
+      <ellipse cx="101" cy="18" rx="5.5" ry="14" transform="rotate(10 101 18)" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+      <ellipse cx="101" cy="18" rx="2.5" ry="9" transform="rotate(10 101 18)" fill="#FDE68A"/>
+      <circle cx="108" cy="36" r="2.5" fill="#1E293B"/>
+      <circle cx="121" cy="40" r="2.8" fill="#451A03"/>
+      <path d="M111,44 Q116,47 120,44" fill="none" stroke="#451A03" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M96,80 L114,84 L112,90" fill="none" stroke="#78350F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M78,112 L84,128 L108,128" fill="none" stroke="#78350F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M92,110 L98,128 L120,128" fill="none" stroke="#78350F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <clipPath id="clip-tl"><rect x="0" y="0" width="70" height="70"/></clipPath>
+    <clipPath id="clip-tr"><rect x="70" y="0" width="70" height="70"/></clipPath>
+    <clipPath id="clip-bl"><rect x="0" y="70" width="70" height="70"/></clipPath>
+    <clipPath id="clip-br"><rect x="70" y="70" width="70" height="70"/></clipPath>
+  </defs>
+  <g transform="translate(476, 42)">
+    <text x="70" y="-12" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">打乱的四块拼图</text>
+    <g transform="translate(0, 0)">
+      <g transform="translate(-70, -70)" clip-path="url(#clip-br)"><use href="#full-kangaroo"/></g>
+      <rect x="0" y="0" width="70" height="70" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="52" y="2" width="16" height="16" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="60" y="15" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">1</text>
+    </g>
+    <g transform="translate(70, 0)">
+      <g transform="translate(0, -70)" clip-path="url(#clip-bl)"><use href="#full-kangaroo"/></g>
+      <rect x="0" y="0" width="70" height="70" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="52" y="2" width="16" height="16" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="60" y="15" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">2</text>
+    </g>
+    <g transform="translate(0, 70)">
+      <g transform="translate(-70, 0)" clip-path="url(#clip-tr)"><use href="#full-kangaroo"/></g>
+      <rect x="0" y="0" width="70" height="70" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="52" y="2" width="16" height="16" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="60" y="15" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">3</text>
+    </g>
+    <g transform="translate(70, 70)">
+      <g transform="translate(0, 0)" clip-path="url(#clip-tl)"><use href="#full-kangaroo"/></g>
+      <rect x="0" y="0" width="70" height="70" fill="none" stroke="#334155" stroke-width="1.8"/>
+      <rect x="52" y="2" width="16" height="16" rx="3" fill="#ffffff" fill-opacity="0.9"/>
+      <text x="60" y="15" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1E293B" text-anchor="middle">4</text>
+    </g>
+    <rect x="0" y="0" width="140" height="140" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  </g>
+  <text x="228" y="30" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155" text-anchor="middle">拼图方案选项</text>
+  <g transform="translate(60, 50)">
+    <text x="-30" y="40" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(A)</text>
+    <rect x="0" y="0" width="68" height="68" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="34" y1="0" x2="34" y2="68" stroke="#475569" stroke-width="1.4"/>
+    <line x1="0" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.4"/>
+    <g font-family="sans-serif" font-size="17" font-weight="bold" fill="#1E293B" text-anchor="middle">
+      <text x="17" y="23">4</text><text x="51" y="23">3</text>
+      <text x="17" y="57">2</text><text x="51" y="57">1</text>
+    </g>
+  </g>
+  <g transform="translate(200, 50)">
+    <text x="-30" y="40" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(B)</text>
+    <rect x="0" y="0" width="68" height="68" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="34" y1="0" x2="34" y2="68" stroke="#475569" stroke-width="1.4"/>
+    <line x1="0" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.4"/>
+    <g font-family="sans-serif" font-size="17" font-weight="bold" fill="#1E293B" text-anchor="middle">
+      <text x="17" y="23">3</text><text x="51" y="23">4</text>
+      <text x="17" y="57">2</text><text x="51" y="57">1</text>
+    </g>
+  </g>
+  <g transform="translate(340, 50)">
+    <text x="-30" y="40" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(C)</text>
+    <rect x="0" y="0" width="68" height="68" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="34" y1="0" x2="34" y2="68" stroke="#475569" stroke-width="1.4"/>
+    <line x1="0" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.4"/>
+    <g font-family="sans-serif" font-size="17" font-weight="bold" fill="#1E293B" text-anchor="middle">
+      <text x="17" y="23">2</text><text x="51" y="23">1</text>
+      <text x="17" y="57">4</text><text x="51" y="57">3</text>
+    </g>
+  </g>
+  <g transform="translate(130, 154)">
+    <text x="-30" y="40" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(D)</text>
+    <rect x="0" y="0" width="68" height="68" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="34" y1="0" x2="34" y2="68" stroke="#475569" stroke-width="1.4"/>
+    <line x1="0" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.4"/>
+    <g font-family="sans-serif" font-size="17" font-weight="bold" fill="#1E293B" text-anchor="middle">
+      <text x="17" y="23">4</text><text x="51" y="23">3</text>
+      <text x="17" y="57">1</text><text x="51" y="57">2</text>
+    </g>
+  </g>
+  <g transform="translate(274, 154)">
+    <text x="-30" y="40" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(E)</text>
+    <rect x="0" y="0" width="68" height="68" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="34" y1="0" x2="34" y2="68" stroke="#475569" stroke-width="1.4"/>
+    <line x1="0" y1="34" x2="68" y2="34" stroke="#475569" stroke-width="1.4"/>
+    <g font-family="sans-serif" font-size="17" font-weight="bold" fill="#1E293B" text-anchor="middle">
+      <text x="17" y="23">3</text><text x="51" y="23">4</text>
+      <text x="17" y="57">1</text><text x="51" y="57">2</text>
+    </g>
+  </g>
+</svg>

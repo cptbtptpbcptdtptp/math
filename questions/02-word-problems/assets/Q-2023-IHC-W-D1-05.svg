@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260">
+  <rect x="1" y="1" width="718" height="258" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="14" y="14" width="692" height="232" rx="10" fill="#F0F9FF"/>
+  <text x="26" y="192" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#64748B">…</text>
+  <text x="678" y="192" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#64748B">…</text>
+  <line x1="20" y1="226" x2="700" y2="226" stroke="#64748B" stroke-width="4"/>
+  <line x1="30" y1="224" x2="30" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="52" y1="224" x2="52" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="74" y1="224" x2="74" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="96" y1="224" x2="96" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="118" y1="224" x2="118" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="140" y1="224" x2="140" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="162" y1="224" x2="162" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="184" y1="224" x2="184" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="206" y1="224" x2="206" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="228" y1="224" x2="228" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="250" y1="224" x2="250" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="272" y1="224" x2="272" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="294" y1="224" x2="294" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="316" y1="224" x2="316" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="338" y1="224" x2="338" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="360" y1="224" x2="360" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="382" y1="224" x2="382" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="404" y1="224" x2="404" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="426" y1="224" x2="426" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="448" y1="224" x2="448" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="470" y1="224" x2="470" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="492" y1="224" x2="492" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="514" y1="224" x2="514" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="536" y1="224" x2="536" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="558" y1="224" x2="558" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="580" y1="224" x2="580" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="602" y1="224" x2="602" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="624" y1="224" x2="624" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="646" y1="224" x2="646" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="668" y1="224" x2="668" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="690" y1="224" x2="690" y2="233" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="38" y1="192" x2="52" y2="192" stroke="#334155" stroke-width="4" stroke-dasharray="4,3"/>
+  <g>
+    <ellipse cx="83.0" cy="136" rx="13" ry="16" fill="#94A3B8" stroke="#475569" stroke-width="1.8"/><circle cx="99.0" cy="136" r="18" fill="#CBD5E1" stroke="#475569" stroke-width="1.8"/><path d="M85.0,142 Q73.0,150 77.0,160" fill="none" stroke="#64748B" stroke-width="6" stroke-linecap="round"/><circle cx="94.0" cy="132" r="2.5" fill="#1E293B"/>
+    <rect x="52" y="158" width="94" height="52" rx="8" fill="#EF4444" stroke="#1E293B" stroke-width="2"/>
+    <rect x="60" y="168" width="78" height="28" rx="5" fill="#FEE2E2"/>
+    <text x="99.0" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">大象</text>
+    <circle cx="74" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="74" cy="214" r="4" fill="#FDE047"/>
+    <circle cx="124" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="124" cy="214" r="4" fill="#FDE047"/>
+  </g>
+  <line x1="146" y1="192" x2="156" y2="192" stroke="#334155" stroke-width="5"/>
+  <g>
+    <rect x="196.0" y="122" width="14" height="44" rx="5" fill="#FBBF24" stroke="#B45309" stroke-width="1.8"/><circle cx="201.0" cy="116" r="13" fill="#FBBF24" stroke="#B45309" stroke-width="1.8"/><line x1="197.0" y1="104" x2="195.0" y2="96" stroke="#92400E" stroke-width="2.5"/><line x1="206.0" y1="104" x2="208.0" y2="96" stroke="#92400E" stroke-width="2.5"/><circle cx="195.0" cy="95" r="2.5" fill="#92400E"/><circle cx="208.0" cy="95" r="2.5" fill="#92400E"/><circle cx="197.0" cy="114" r="2.3" fill="#1E293B"/><circle cx="203.0" cy="138" r="3" fill="#B45309"/><circle cx="205.0" cy="150" r="2.5" fill="#B45309"/>
+    <rect x="156" y="158" width="94" height="52" rx="8" fill="#3B82F6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="164" y="168" width="78" height="28" rx="5" fill="#DBEAFE"/>
+    <text x="203.0" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">长颈鹿</text>
+    <circle cx="178" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="178" cy="214" r="4" fill="#FDE047"/>
+    <circle cx="228" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="228" cy="214" r="4" fill="#FDE047"/>
+  </g>
+  <line x1="250" y1="192" x2="260" y2="192" stroke="#334155" stroke-width="5"/>
+  <g>
+    <circle cx="293.0" cy="120" r="6" fill="#FB923C" stroke="#C2410C" stroke-width="1.8"/><circle cx="321.0" cy="120" r="6" fill="#FB923C" stroke="#C2410C" stroke-width="1.8"/><circle cx="307.0" cy="136" r="18" fill="#FB923C" stroke="#C2410C" stroke-width="1.8"/><path d="M301.0,122 L313.0,122 M307.0,122 L307.0,129" stroke="#7C2D12" stroke-width="2"/><circle cx="301.0" cy="135" r="2.5" fill="#1E293B"/><circle cx="313.0" cy="135" r="2.5" fill="#1E293B"/><polygon points="303.0,141 311.0,141 307.0,145" fill="#7C2D12"/>
+    <rect x="260" y="158" width="94" height="52" rx="8" fill="#F59E0B" stroke="#1E293B" stroke-width="2"/>
+    <rect x="268" y="168" width="78" height="28" rx="5" fill="#FEF3C7"/>
+    <text x="307.0" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">老虎</text>
+    <circle cx="282" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="282" cy="214" r="4" fill="#FDE047"/>
+    <circle cx="332" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="332" cy="214" r="4" fill="#FDE047"/>
+  </g>
+  <line x1="354" y1="192" x2="364" y2="192" stroke="#334155" stroke-width="5"/>
+  <g>
+    <path d="M401.0,164 L401.0,126 Q401.0,114 415.0,118 L425.0,128 L419.0,164 Z" fill="#A16207" stroke="#713F12" stroke-width="1.8"/><path d="M399.0,120 Q393.0,134 400.0,152" fill="none" stroke="#451A03" stroke-width="5" stroke-linecap="round"/><circle cx="413.0" cy="128" r="2.4" fill="#1E293B"/>
+    <rect x="364" y="158" width="94" height="52" rx="8" fill="#14B8A6" stroke="#1E293B" stroke-width="2"/>
+    <rect x="372" y="168" width="78" height="28" rx="5" fill="#CCFBF1"/>
+    <text x="411.0" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">小马</text>
+    <circle cx="386" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="386" cy="214" r="4" fill="#FDE047"/>
+    <circle cx="436" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="436" cy="214" r="4" fill="#FDE047"/>
+  </g>
+  <line x1="458" y1="192" x2="468" y2="192" stroke="#334155" stroke-width="5"/>
+  <g>
+    <path d="M517.0,164 Q527.0,140 513.0,116" fill="none" stroke="#F472B6" stroke-width="8" stroke-linecap="round"/><circle cx="511.0" cy="114" r="11" fill="#F472B6" stroke="#BE185D" stroke-width="1.8"/><path d="M501.0,114 L492.0,118 L501.0,121 Z" fill="#1E293B"/><circle cx="508.0" cy="112" r="2.2" fill="#1E293B"/><ellipse cx="519.0" cy="156" rx="18" ry="11" fill="#F472B6" stroke="#BE185D" stroke-width="1.6"/>
+    <rect x="468" y="158" width="94" height="52" rx="8" fill="#EC4899" stroke="#1E293B" stroke-width="2"/>
+    <rect x="476" y="168" width="78" height="28" rx="5" fill="#FCE7F3"/>
+    <text x="515.0" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">火烈鸟</text>
+    <circle cx="490" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="490" cy="214" r="4" fill="#FDE047"/>
+    <circle cx="540" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="540" cy="214" r="4" fill="#FDE047"/>
+  </g>
+  <line x1="562" y1="192" x2="572" y2="192" stroke="#334155" stroke-width="5"/>
+  <line x1="666" y1="192" x2="680" y2="192" stroke="#334155" stroke-width="4" stroke-dasharray="4,3"/>
+  <g>
+    <ellipse cx="603.0" cy="128" rx="6" ry="4" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/><ellipse cx="635.0" cy="128" rx="6" ry="4" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/><circle cx="619.0" cy="138" r="18" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/><circle cx="611.0" cy="130" r="6" fill="#475569"/><ellipse cx="619.0" cy="146" rx="12" ry="7" fill="#FBCFE8" stroke="#DB2777" stroke-width="1.2"/><circle cx="613.0" cy="135" r="2.2" fill="#1E293B"/><circle cx="625.0" cy="135" r="2.2" fill="#1E293B"/>
+    <rect x="572" y="158" width="94" height="52" rx="8" fill="#6366F1" stroke="#1E293B" stroke-width="2"/>
+    <rect x="580" y="168" width="78" height="28" rx="5" fill="#E0E7FF"/>
+    <text x="619.0" y="188" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="bold" fill="#1E293B">奶牛</text>
+    <circle cx="594" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="594" cy="214" r="4" fill="#FDE047"/>
+    <circle cx="644" cy="214" r="10" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+    <circle cx="644" cy="214" r="4" fill="#FDE047"/>
+  </g>
+  <text x="58" y="38" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#0369A1">← 车头前进方向</text>
+  <g>
+    <rect x="74" y="48" width="194" height="38" rx="18" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/>
+    <polygon points="186,86 202,86 198,99" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2"/>
+    <line x1="187" y1="86" x2="201" y2="86" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="171" y="73" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="bold" fill="#0F172A">我后面有 18 个小动物。</text>
+  </g>
+  <g>
+    <rect x="466" y="48" width="192" height="38" rx="18" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.2"/>
+    <polygon points="518,86 534,86 516,100" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.2"/>
+    <line x1="519" y1="86" x2="533" y2="86" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="562" y="73" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="bold" fill="#0F172A">我前面有 8 个小动物。</text>
+  </g>
+</svg>

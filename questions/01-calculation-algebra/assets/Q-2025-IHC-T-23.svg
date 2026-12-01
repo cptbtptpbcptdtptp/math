@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 296" width="348" height="296">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="344" height="292" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="50" y="24" width="248" height="248" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="112" y1="24" x2="112" y2="272" stroke="#0F172A" stroke-width="1.6"/>
+  <line x1="50" y1="86" x2="298" y2="86" stroke="#0F172A" stroke-width="1.6"/>
+  <line x1="174" y1="24" x2="174" y2="272" stroke="#0F172A" stroke-width="1.6"/>
+  <line x1="50" y1="148" x2="298" y2="148" stroke="#0F172A" stroke-width="1.6"/>
+  <line x1="236" y1="24" x2="236" y2="272" stroke="#0F172A" stroke-width="1.6"/>
+  <line x1="50" y1="210" x2="298" y2="210" stroke="#0F172A" stroke-width="1.6"/>
+  <line x1="50" y1="24" x2="112" y2="86" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="143.0" y="64.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">18</text>
+  <text x="205.0" y="64.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">10</text>
+  <rect x="238.0" y="26.0" width="58" height="58" fill="#FEF2F2"/>
+  <text x="267.0" y="64.0" text-anchor="middle" font-size="24" font-weight="700" fill="#DC2626">③</text>
+  <rect x="52.0" y="88.0" width="58" height="58" fill="#FEF2F2"/>
+  <text x="81.0" y="126.0" text-anchor="middle" font-size="24" font-weight="700" fill="#DC2626">①</text>
+  <text x="81.0" y="188.0" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">16</text>
+  <rect x="52.0" y="212.0" width="58" height="58" fill="#FEF2F2"/>
+  <text x="81.0" y="250.0" text-anchor="middle" font-size="24" font-weight="700" fill="#DC2626">②</text>
+  <ellipse cx="145.0" cy="123.0" rx="14" ry="10" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="136.0" cy="112.0" r="9" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="128.0,112.0 121.0,115.0 128.0,117.0" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <circle cx="133.0" cy="110.0" r="1.8" fill="#0F172A"/>
+  <circle cx="205.0" cy="117.0" r="15" fill="#FEF08A" stroke="#0369A1" stroke-width="1.6"/>
+  <path d="M 194.0 107.0 Q 203.0 117.0 194.0 127.0" fill="none" stroke="#0284C7" stroke-width="5"/>
+  <path d="M 216.0 107.0 Q 207.0 117.0 216.0 127.0" fill="none" stroke="#F59E0B" stroke-width="5"/>
+  <circle cx="205.0" cy="117.0" r="15" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="267.0" cy="117.0" r="15" fill="#FEF08A" stroke="#0369A1" stroke-width="1.6"/>
+  <path d="M 256.0 107.0 Q 265.0 117.0 256.0 127.0" fill="none" stroke="#0284C7" stroke-width="5"/>
+  <path d="M 278.0 107.0 Q 269.0 117.0 278.0 127.0" fill="none" stroke="#F59E0B" stroke-width="5"/>
+  <circle cx="267.0" cy="117.0" r="15" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <ellipse cx="145.0" cy="185.0" rx="14" ry="10" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="136.0" cy="174.0" r="9" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="128.0,174.0 121.0,177.0 128.0,179.0" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <circle cx="133.0" cy="172.0" r="1.8" fill="#0F172A"/>
+  <polygon points="205.0,179.0 219.0,179.0 213.7,190.0" fill="#EF4444" stroke="#1E293B" stroke-width="1.1"/>
+  <polygon points="205.0,179.0 205.0,193.0 194.0,187.7" fill="#3B82F6" stroke="#1E293B" stroke-width="1.1"/>
+  <polygon points="205.0,179.0 191.0,179.0 196.3,168.0" fill="#22C55E" stroke="#1E293B" stroke-width="1.1"/>
+  <polygon points="205.0,179.0 205.0,165.0 216.0,170.3" fill="#F59E0B" stroke="#1E293B" stroke-width="1.1"/>
+  <circle cx="205.0" cy="179.0" r="3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2"/>
+  <ellipse cx="269.0" cy="185.0" rx="14" ry="10" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="260.0" cy="174.0" r="9" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="252.0,174.0 245.0,177.0 252.0,179.0" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <circle cx="257.0" cy="172.0" r="1.8" fill="#0F172A"/>
+  <ellipse cx="145.0" cy="247.0" rx="14" ry="10" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="136.0" cy="236.0" r="9" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+  <polygon points="128.0,236.0 121.0,239.0 128.0,241.0" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <circle cx="133.0" cy="234.0" r="1.8" fill="#0F172A"/>
+  <circle cx="205.0" cy="241.0" r="15" fill="#FEF08A" stroke="#0369A1" stroke-width="1.6"/>
+  <path d="M 194.0 231.0 Q 203.0 241.0 194.0 251.0" fill="none" stroke="#0284C7" stroke-width="5"/>
+  <path d="M 216.0 231.0 Q 207.0 241.0 216.0 251.0" fill="none" stroke="#F59E0B" stroke-width="5"/>
+  <circle cx="205.0" cy="241.0" r="15" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="267.0,241.0 281.0,241.0 275.7,252.0" fill="#EF4444" stroke="#1E293B" stroke-width="1.1"/>
+  <polygon points="267.0,241.0 267.0,255.0 256.0,249.7" fill="#3B82F6" stroke="#1E293B" stroke-width="1.1"/>
+  <polygon points="267.0,241.0 253.0,241.0 258.3,230.0" fill="#22C55E" stroke="#1E293B" stroke-width="1.1"/>
+  <polygon points="267.0,241.0 267.0,227.0 278.0,232.3" fill="#F59E0B" stroke="#1E293B" stroke-width="1.1"/>
+  <circle cx="267.0" cy="241.0" r="3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2"/>
+</svg>

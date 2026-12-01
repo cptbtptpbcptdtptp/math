@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210">
+  <rect x="4" y="4" width="752" height="202" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="380" y="28" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#64748b" text-anchor="middle">提示：看清每位小朋友是「面对我们（能看到笑脸）」还是「背对着我们（看到后脑勺）」</text>
+  <path d="M 104,104 Q 135.0,122 166,104" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 104,104 Q 135.0,122 166,104" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 202,104 Q 233.0,122 264,104" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 202,104 Q 233.0,122 264,104" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 300,104 Q 331.0,122 362,104" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 300,104 Q 331.0,122 362,104" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 398,104 Q 429.0,122 460,104" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 398,104 Q 429.0,122 460,104" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 496,104 Q 527.0,122 558,104" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 496,104 Q 527.0,122 558,104" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 594,104 Q 625.0,122 656,104" fill="none" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 594,104 Q 625.0,122 656,104" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 68,104 L 40,94" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 692,104 L 720,94" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(86, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <polygon points="-13,-8 13,-8 22,44 -22,44" fill="#38bdf8" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="-24" cy="-24" r="9" fill="#eab308" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="24" cy="-24" r="9" fill="#eab308" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="0" cy="-28" r="19" fill="#fde68a" stroke="#1e293b" stroke-width="1.6"/>
+    <path d="M -19,-32 C -17,-50 17,-50 19,-32 Q 0,-38 -19,-32 Z" fill="#eab308" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="-6.5" cy="-28" r="2.2" fill="#0f172a"/><circle cx="6.5" cy="-28" r="2.2" fill="#0f172a"/>
+    <path d="M -5,-20 Q 0,-15 5,-20" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(184, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <rect x="-15" y="-8" width="30" height="32" rx="4" fill="#16a34a" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="-15" y="22" width="13" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="2" y="22" width="13" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="0" cy="-28" r="19" fill="#fde68a" stroke="#1e293b" stroke-width="1.6"/>
+    <path d="M -19,-32 C -17,-50 17,-50 19,-32 Q 0,-38 -19,-32 Z" fill="#1e293b" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="-6.5" cy="-28" r="2.2" fill="#0f172a"/><circle cx="6.5" cy="-28" r="2.2" fill="#0f172a"/>
+    <path d="M -5,-20 Q 0,-15 5,-20" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(282, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <polygon points="-13,-8 13,-8 22,44 -22,44" fill="#334155" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M -20,-34 C -20,-52 20,-52 20,-34 L 22,2 Q 0,8 -22,2 Z" fill="#facc15" stroke="#1e293b" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(380, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <rect x="-15" y="-8" width="30" height="32" rx="4" fill="#60a5fa" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="-15" y="22" width="13" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="2" y="22" width="13" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="0" cy="-28" r="19" fill="#fde68a" stroke="#1e293b" stroke-width="1.6"/>
+    <path d="M -19,-32 C -17,-50 17,-50 19,-32 Q 0,-38 -19,-32 Z" fill="#92400e" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="-6.5" cy="-28" r="2.2" fill="#0f172a"/><circle cx="6.5" cy="-28" r="2.2" fill="#0f172a"/>
+    <path d="M -5,-20 Q 0,-15 5,-20" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(478, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <polygon points="-13,-8 13,-8 22,44 -22,44" fill="#ec4899" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="-24" cy="-24" r="9" fill="#5c2d0c" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="24" cy="-24" r="9" fill="#5c2d0c" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="0" cy="-28" r="20" fill="#5c2d0c" stroke="#1e293b" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(576, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <rect x="-15" y="-8" width="30" height="32" rx="4" fill="#0ea5e9" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="-15" y="22" width="13" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="2" y="22" width="13" height="24" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="0" cy="-28" r="20" fill="#ca8a04" stroke="#1e293b" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(674, 105)">
+    <line x1="-8" y1="42" x2="-8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <line x1="8" y1="42" x2="8" y2="72" stroke="#fcd34d" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-10" cy="74" rx="7" ry="4" fill="#334155"/><ellipse cx="10" cy="74" rx="7" ry="4" fill="#334155"/>
+    <polygon points="-13,-8 13,-8 22,44 -22,44" fill="#4ade80" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="-22" y="-42" width="44" height="40" rx="14" fill="#78350f" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="0" cy="-28" r="19" fill="#fde68a" stroke="#1e293b" stroke-width="1.6"/>
+    <path d="M -19,-32 C -17,-50 17,-50 19,-32 Q 0,-38 -19,-32 Z" fill="#78350f" stroke="#1e293b" stroke-width="1.4"/>
+    <circle cx="-6.5" cy="-28" r="2.2" fill="#0f172a"/><circle cx="6.5" cy="-28" r="2.2" fill="#0f172a"/>
+    <path d="M -5,-20 Q 0,-15 5,-20" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

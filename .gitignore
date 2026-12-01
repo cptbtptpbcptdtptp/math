@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 *.tmp
 *.bak
+.tmp-ingest/
+.cache/
+profile/.write.lock

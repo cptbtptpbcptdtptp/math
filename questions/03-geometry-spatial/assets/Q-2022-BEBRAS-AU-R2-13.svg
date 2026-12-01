@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380">
+  <rect x="2" y="2" width="696" height="376" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="350" y="28" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">恐龙迪诺从 A 到 B（某座火山喷发时，与它直接相连的道路全部封闭）</text>
+  <line x1="72" y1="74" x2="196" y2="74" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="72" y1="74" x2="196" y2="74" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="196" y1="74" x2="368" y2="74" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="196" y1="74" x2="368" y2="74" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="196" y1="74" x2="196" y2="200" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="196" y1="74" x2="196" y2="200" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="196" y1="200" x2="122" y2="266" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="196" y1="200" x2="122" y2="266" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="196" y1="200" x2="278" y2="256" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="196" y1="200" x2="278" y2="256" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="122" y1="266" x2="278" y2="256" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="122" y1="266" x2="278" y2="256" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="122" y1="266" x2="368" y2="320" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="122" y1="266" x2="368" y2="320" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="368" y1="74" x2="278" y2="256" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="368" y1="74" x2="278" y2="256" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="368" y1="74" x2="368" y2="320" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="368" y1="74" x2="368" y2="320" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="368" y1="74" x2="472" y2="206" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="368" y1="74" x2="472" y2="206" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="472" y1="80" x2="472" y2="206" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="472" y1="80" x2="472" y2="206" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="472" y1="80" x2="558" y2="206" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="472" y1="80" x2="558" y2="206" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="472" y1="206" x2="558" y2="206" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="472" y1="206" x2="558" y2="206" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="472" y1="206" x2="368" y2="320" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="472" y1="206" x2="368" y2="320" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="368" y1="320" x2="558" y2="206" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="368" y1="320" x2="558" y2="206" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <line x1="558" y1="206" x2="626" y2="206" stroke="#e7d9c9" stroke-width="11" stroke-linecap="round"/>
+  <line x1="558" y1="206" x2="626" y2="206" stroke="#94a3b8" stroke-width="4" stroke-dasharray="2,14" stroke-linecap="round"/>
+  <circle cx="196" cy="74" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.8"/>
+  <circle cx="368" cy="74" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.8"/>
+  <circle cx="196" cy="200" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.8"/>
+  <circle cx="122" cy="266" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.8"/>
+  <circle cx="558" cy="206" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.8"/>
+  <ellipse cx="278" cy="266" rx="30" ry="11" fill="#e7d9c9"/>
+  <polygon points="254,266 268,236 288,236 302,266" fill="#785a46" stroke="#451a03" stroke-width="1.6"/>
+  <polygon points="268,236 288,236 290,244 266,244" fill="#ef4444"/>
+  <text x="278" y="263" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">1</text>
+  <ellipse cx="472" cy="216" rx="30" ry="11" fill="#e7d9c9"/>
+  <polygon points="448,216 462,186 482,186 496,216" fill="#785a46" stroke="#451a03" stroke-width="1.6"/>
+  <polygon points="462,186 482,186 484,194 460,194" fill="#ef4444"/>
+  <text x="472" y="213" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">2</text>
+  <ellipse cx="472" cy="90" rx="30" ry="11" fill="#e7d9c9"/>
+  <polygon points="448,90 462,60 482,60 496,90" fill="#785a46" stroke="#451a03" stroke-width="1.6"/>
+  <polygon points="462,60 482,60 484,68 460,68" fill="#ef4444"/>
+  <text x="472" y="87" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">3</text>
+  <ellipse cx="368" cy="330" rx="30" ry="11" fill="#e7d9c9"/>
+  <polygon points="344,330 358,300 378,300 392,330" fill="#785a46" stroke="#451a03" stroke-width="1.6"/>
+  <polygon points="358,300 378,300 380,308 356,308" fill="#ef4444"/>
+  <text x="368" y="327" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">4</text>
+  <circle cx="72" cy="74" r="20" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <text x="72" y="81" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">A</text>
+  <circle cx="626" cy="206" r="20" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+  <text x="626" y="213" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">B</text>
+</svg>

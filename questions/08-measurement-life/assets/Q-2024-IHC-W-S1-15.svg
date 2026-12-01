@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 286" width="376" height="286">
+  <rect x="0" y="0" width="376" height="286" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <line x1="115" y1="28" x2="339" y2="28" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="115" y1="28" x2="115" y2="252" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="115" y1="84" x2="339" y2="84" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="171" y1="28" x2="171" y2="252" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="115" y1="140" x2="339" y2="140" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="227" y1="28" x2="227" y2="252" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="115" y1="196" x2="339" y2="196" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="283" y1="28" x2="283" y2="252" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="115" y1="252" x2="339" y2="252" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="339" y1="28" x2="339" y2="252" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M 115.0,196.0 L 227.0,196.0 L 227.0,140.0 L 283.0,140.0 L 283.0,84.0 L 227.0,84.0 L 227.0,28.0 L 171.0,28.0 L 171.0,70.0" fill="none" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="73" cy="212" rx="22" ry="6" fill="#BEF264"/>
+  <ellipse cx="66" cy="170" rx="5" ry="15" transform="rotate(-8 66 170)" fill="#78716C" stroke="#44403C" stroke-width="1.5"/>
+  <ellipse cx="66" cy="170" rx="2.5" ry="10" transform="rotate(-8 66 170)" fill="#FDA4AF"/>
+  <ellipse cx="80" cy="170" rx="5" ry="15" transform="rotate(8 80 170)" fill="#78716C" stroke="#44403C" stroke-width="1.5"/>
+  <ellipse cx="80" cy="170" rx="2.5" ry="10" transform="rotate(8 80 170)" fill="#FDA4AF"/>
+  <ellipse cx="73" cy="201" rx="12" ry="11" fill="#78716C" stroke="#44403C" stroke-width="1.5"/>
+  <circle cx="73" cy="188" r="13" fill="#A8A29E" stroke="#44403C" stroke-width="1.5"/>
+  <circle cx="68.5" cy="186" r="2" fill="#0F172A"/>
+  <circle cx="77.5" cy="186" r="2" fill="#0F172A"/>
+  <circle cx="73" cy="190" r="2" fill="#FB7185"/>
+  <text x="73" y="232" font-family="PingFang SC, sans-serif" font-size="13" fill="#475569" text-anchor="middle">起点</text>
+  <g transform="translate(171.0,84.0) rotate(28)">
+    <path d="M 0,-18 C 8,-18 10,-10 0,18 C -10,-10 -8,-18 0,-18 Z" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <path d="M 0,-18 L -6,-28 M 0,-18 L 0,-30 M 0,-18 L 6,-28" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

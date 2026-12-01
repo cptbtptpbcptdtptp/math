@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" width="560" height="170">
+  <defs>
+    <linearGradient id="woodTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#deb887"/>
+      <stop offset="50%" stop-color="#d4a373"/>
+      <stop offset="100%" stop-color="#c9935b"/>
+    </linearGradient>
+    <linearGradient id="woodFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c58f55"/>
+      <stop offset="100%" stop-color="#a6723b"/>
+    </linearGradient>
+    <linearGradient id="woodSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b07b42"/>
+      <stop offset="100%" stop-color="#8c5d2c"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="560" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Left plank (lower) -->
+  <!-- Top face of left plank -->
+  <polygon points="48,92 316,92 328,78 60,78" fill="url(#woodTop)" stroke="#5c3a1e" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Grain lines on left plank top -->
+  <line x1="68" y1="83" x2="210" y2="83" stroke="#9e6d3b" stroke-width="0.9" opacity="0.55"/>
+  <line x1="58" y1="88" x2="295" y2="88" stroke="#8a5a2b" stroke-width="0.9" opacity="0.5"/>
+  <!-- Front face of left plank -->
+  <rect x="48" y="92" width="268" height="18" fill="url(#woodFront)" stroke="#5c3a1e" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="62" y1="98" x2="298" y2="98" stroke="#7c4d21" stroke-width="0.8" opacity="0.45"/>
+  <line x1="54" y1="104" x2="280" y2="104" stroke="#7c4d21" stroke-width="0.8" opacity="0.45"/>
+  <!-- Right end face of left plank -->
+  <polygon points="316,92 328,78 328,96 316,110" fill="url(#woodSide)" stroke="#5c3a1e" stroke-width="1.8" stroke-linejoin="round"/>
+
+  <!-- Right plank (upper, overlapping the left plank in the middle) -->
+  <!-- Subtle shadow cast onto left plank -->
+  <polygon points="232,92 316,92 328,78 244,78" fill="#4a2c11" opacity="0.16"/>
+  <!-- Top face of right plank -->
+  <polygon points="232,74 500,74 512,60 244,60" fill="url(#woodTop)" stroke="#5c3a1e" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Grain lines on right plank top -->
+  <line x1="252" y1="65" x2="494" y2="65" stroke="#9e6d3b" stroke-width="0.9" opacity="0.55"/>
+  <line x1="242" y1="70" x2="486" y2="70" stroke="#8a5a2b" stroke-width="0.9" opacity="0.5"/>
+  <!-- Front face of right plank -->
+  <rect x="232" y="74" width="268" height="18" fill="url(#woodFront)" stroke="#5c3a1e" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="246" y1="80" x2="484" y2="80" stroke="#7c4d21" stroke-width="0.8" opacity="0.45"/>
+  <line x1="240" y1="86" x2="492" y2="86" stroke="#7c4d21" stroke-width="0.8" opacity="0.45"/>
+  <!-- Right end face of right plank -->
+  <polygon points="500,74 512,60 512,78 500,92" fill="url(#woodSide)" stroke="#5c3a1e" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

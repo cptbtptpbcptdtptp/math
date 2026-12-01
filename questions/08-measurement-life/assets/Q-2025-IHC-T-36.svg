@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="436" height="206" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="88,26 352,26 410,168 30,168" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="30" y="168" width="380" height="8" rx="2" fill="#0284C7"/>
+  <rect x="108" y="48" width="224" height="96" rx="46" fill="#FDBA74" stroke="#EA580C" stroke-width="2.2"/>
+  <rect x="122" y="60" width="196" height="72" rx="34" fill="#475569" stroke="#334155" stroke-width="2"/>
+  <rect x="157.5" y="74.5" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="157.5" y="97.2" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="178.5" y="72.0" width="23.0" height="4.5" rx="2" fill="#FFFFFF"/>
+  <rect x="199.5" y="74.5" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="178.5" y="93.8" width="23.0" height="4.5" rx="2" fill="#FFFFFF"/>
+  <rect x="176.0" y="97.2" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="178.5" y="115.5" width="23.0" height="4.5" rx="2" fill="#FFFFFF"/>
+  <circle cx="218" cy="86" r="3.5" fill="#FFFFFF"/>
+  <circle cx="218" cy="106" r="3.5" fill="#FFFFFF"/>
+  <rect x="247.5" y="74.5" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="247.5" y="97.2" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="268.5" y="72.0" width="23.0" height="4.5" rx="2" fill="#FFFFFF"/>
+  <rect x="266.0" y="74.5" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="268.5" y="93.8" width="23.0" height="4.5" rx="2" fill="#FFFFFF"/>
+  <rect x="289.5" y="97.2" width="4.5" height="20.2" rx="2" fill="#FFFFFF"/>
+  <rect x="268.5" y="115.5" width="23.0" height="4.5" rx="2" fill="#FFFFFF"/>
+  <text x="220" y="196" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">电子表下方镜子中显示的时刻：12:15</text>
+</svg>

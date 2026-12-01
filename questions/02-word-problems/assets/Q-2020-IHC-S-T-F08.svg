@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 194" width="616" height="194" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="616" height="194" rx="12" fill="#ffffff"/>
+  <text x="18" y="64" font-size="15" font-weight="700" fill="#475569">第一行</text>
+  <text x="18" y="150" font-size="15" font-weight="700" fill="#475569">第二行</text>
+  <g transform="translate(102,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(160,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(218,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(276,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(334,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(392,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(450,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(508,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(566,56)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(102,142)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(160,142)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+  <g transform="translate(218,142)">
+    <path d="M -8,28 L -8,-16 A 8,8 0 0,1 8,-16 L 8,28 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M -8,8 L -16,8 A 5,5 0 0,1 -21,3 L -21,-6 A 4.5,4.5 0 0,1 -12,-6 L -12,1 L -8,1" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <path d="M 8,14 L 16,14 A 5,5 0 0,0 21,9 L 21,0 A 4.5,4.5 0 0,0 12,0 L 12,7 L 8,7" fill="#16a34a" stroke="#14532d" stroke-width="1.8"/>
+    <circle cx="0" cy="-24" r="3.5" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  </g>
+</svg>

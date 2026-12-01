@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240">
+  <rect x="0" y="0" width="440" height="240" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="220,30 40,210 400,210" fill="#F8FAFC" stroke="none"/>
+  <line x1="220" y1="30" x2="40" y2="210" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="220" y1="30" x2="400" y2="210" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="210" x2="400" y2="210" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="220" y1="30" x2="220" y2="210" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="220" y1="30" x2="160" y2="155" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="40" y1="210" x2="160" y2="155" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="220" y1="210" x2="160" y2="155" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="220" y1="30" x2="280" y2="155" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="400" y1="210" x2="280" y2="155" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="220" y1="210" x2="280" y2="155" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

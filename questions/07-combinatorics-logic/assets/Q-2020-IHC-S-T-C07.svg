@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420">
+  <rect x="0.75" y="0.75" width="678.5" height="418.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="98" y="134" width="44" height="8" rx="3" fill="#2563EB"/>
+  <rect x="116.5" y="108" width="7" height="28" fill="#2563EB"/>
+  <line x1="58.8" y1="98.3" x2="181.2" y2="117.7" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="120" cy="108" r="5.5" fill="#93C5FD" stroke="#1D4ED8" stroke-width="2"/>
+  <line x1="58.8" y1="98.3" x2="58.8" y2="84.3" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="34.8" y1="84.3" x2="82.8" y2="84.3" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(58.8,63.3) scale(0.88)">
+    <path d="M -22,-8 C -26,-20 -12,-24 -8,-12" fill="none" stroke="#EAB308" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 22,-8 C 26,-20 12,-24 8,-12" fill="none" stroke="#EAB308" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="0" cy="4" r="20" fill="#FEFCE8" stroke="#A16207" stroke-width="2"/>
+    <circle cx="-12" cy="-10" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <circle cx="12" cy="-10" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <circle cx="0" cy="-13" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <ellipse cx="0" cy="4" rx="13" ry="11" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+    <circle cx="-5" cy="2" r="2" fill="#1E293B"/><circle cx="5" cy="2" r="2" fill="#1E293B"/>
+    <path d="M -3,8 Q 0,11 3,8" fill="none" stroke="#713F12" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <line x1="181.2" y1="117.7" x2="181.2" y2="103.7" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="157.2" y1="103.7" x2="205.2" y2="103.7" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(181.2,82.7) scale(0.88)">
+    <polygon points="-16,-14 -20,-26 -6,-18" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <polygon points="16,-14 20,-26 6,-18" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <rect x="-18" y="-18" width="36" height="38" rx="14" fill="#92400E" stroke="#451A03" stroke-width="2"/>
+    <path d="M -6,-19 L 0,-26 L 6,-19 Z" fill="#451A03"/>
+    <rect x="-14" y="4" width="28" height="16" rx="7" fill="#FDE68A" stroke="#78350F" stroke-width="1.5"/>
+    <circle cx="-7" cy="-5" r="2.2" fill="#1E293B"/><circle cx="7" cy="-5" r="2.2" fill="#1E293B"/>
+    <circle cx="-5" cy="11" r="1.8" fill="#78350F"/><circle cx="5" cy="11" r="1.8" fill="#78350F"/>
+  </g>
+  <rect x="318" y="134" width="44" height="8" rx="3" fill="#2563EB"/>
+  <rect x="336.5" y="108" width="7" height="28" fill="#2563EB"/>
+  <line x1="278.8" y1="98.3" x2="401.2" y2="117.7" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="340" cy="108" r="5.5" fill="#93C5FD" stroke="#1D4ED8" stroke-width="2"/>
+  <line x1="278.8" y1="98.3" x2="278.8" y2="84.3" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="254.8" y1="84.3" x2="302.8" y2="84.3" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(278.8,63.3) scale(0.88)">
+    <polygon points="-17,-10 -22,-25 -6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <polygon points="17,-10 22,-25 6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <circle cx="0" cy="2" r="20" fill="#FBCFE8" stroke="#9D174D" stroke-width="2"/>
+    <ellipse cx="0" cy="6" rx="9" ry="6" fill="#F472B6" stroke="#9D174D" stroke-width="1.6"/>
+    <circle cx="-3" cy="6" r="1.6" fill="#831843"/><circle cx="3" cy="6" r="1.6" fill="#831843"/>
+    <circle cx="-7" cy="-4" r="2.2" fill="#1E293B"/><circle cx="7" cy="-4" r="2.2" fill="#1E293B"/>
+  </g>
+  <line x1="401.2" y1="117.7" x2="401.2" y2="103.7" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="377.2" y1="103.7" x2="425.2" y2="103.7" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(401.2,82.7) scale(0.88)">
+    <polygon points="-16,-14 -20,-26 -6,-18" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <polygon points="16,-14 20,-26 6,-18" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <rect x="-18" y="-18" width="36" height="38" rx="14" fill="#92400E" stroke="#451A03" stroke-width="2"/>
+    <path d="M -6,-19 L 0,-26 L 6,-19 Z" fill="#451A03"/>
+    <rect x="-14" y="4" width="28" height="16" rx="7" fill="#FDE68A" stroke="#78350F" stroke-width="1.5"/>
+    <circle cx="-7" cy="-5" r="2.2" fill="#1E293B"/><circle cx="7" cy="-5" r="2.2" fill="#1E293B"/>
+    <circle cx="-5" cy="11" r="1.8" fill="#78350F"/><circle cx="5" cy="11" r="1.8" fill="#78350F"/>
+  </g>
+  <rect x="538" y="134" width="44" height="8" rx="3" fill="#2563EB"/>
+  <rect x="556.5" y="108" width="7" height="28" fill="#2563EB"/>
+  <line x1="498.8" y1="98.3" x2="621.2" y2="117.7" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="560" cy="108" r="5.5" fill="#93C5FD" stroke="#1D4ED8" stroke-width="2"/>
+  <line x1="498.8" y1="98.3" x2="498.8" y2="84.3" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="474.8" y1="84.3" x2="522.8" y2="84.3" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(498.8,63.3) scale(0.88)">
+    <polygon points="-17,-10 -22,-25 -6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <polygon points="17,-10 22,-25 6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <circle cx="0" cy="2" r="20" fill="#FBCFE8" stroke="#9D174D" stroke-width="2"/>
+    <ellipse cx="0" cy="6" rx="9" ry="6" fill="#F472B6" stroke="#9D174D" stroke-width="1.6"/>
+    <circle cx="-3" cy="6" r="1.6" fill="#831843"/><circle cx="3" cy="6" r="1.6" fill="#831843"/>
+    <circle cx="-7" cy="-4" r="2.2" fill="#1E293B"/><circle cx="7" cy="-4" r="2.2" fill="#1E293B"/>
+  </g>
+  <line x1="621.2" y1="117.7" x2="621.2" y2="103.7" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="597.2" y1="103.7" x2="645.2" y2="103.7" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(621.2,82.7) scale(0.88)">
+    <path d="M -22,-8 C -26,-20 -12,-24 -8,-12" fill="none" stroke="#EAB308" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 22,-8 C 26,-20 12,-24 8,-12" fill="none" stroke="#EAB308" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="0" cy="4" r="20" fill="#FEFCE8" stroke="#A16207" stroke-width="2"/>
+    <circle cx="-12" cy="-10" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <circle cx="12" cy="-10" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <circle cx="0" cy="-13" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <ellipse cx="0" cy="4" rx="13" ry="11" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+    <circle cx="-5" cy="2" r="2" fill="#1E293B"/><circle cx="5" cy="2" r="2" fill="#1E293B"/>
+    <path d="M -3,8 Q 0,11 3,8" fill="none" stroke="#713F12" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <rect x="198" y="272" width="44" height="8" rx="3" fill="#2563EB"/>
+  <rect x="216.5" y="246" width="7" height="28" fill="#2563EB"/>
+  <line x1="158.8" y1="255.7" x2="281.2" y2="236.3" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="220" cy="246" r="5.5" fill="#93C5FD" stroke="#1D4ED8" stroke-width="2"/>
+  <line x1="158.8" y1="255.7" x2="158.8" y2="241.7" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="134.8" y1="241.7" x2="182.8" y2="241.7" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(158.8,220.7) scale(0.88)">
+    <polygon points="-17,-10 -22,-25 -6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <polygon points="17,-10 22,-25 6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <circle cx="0" cy="2" r="20" fill="#FBCFE8" stroke="#9D174D" stroke-width="2"/>
+    <ellipse cx="0" cy="6" rx="9" ry="6" fill="#F472B6" stroke="#9D174D" stroke-width="1.6"/>
+    <circle cx="-3" cy="6" r="1.6" fill="#831843"/><circle cx="3" cy="6" r="1.6" fill="#831843"/>
+    <circle cx="-7" cy="-4" r="2.2" fill="#1E293B"/><circle cx="7" cy="-4" r="2.2" fill="#1E293B"/>
+  </g>
+  <line x1="281.2" y1="236.3" x2="281.2" y2="222.3" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="257.2" y1="222.3" x2="305.2" y2="222.3" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(281.2,201.3) scale(0.88)">
+    <circle cx="-22" cy="-2" r="8" fill="#92400E" stroke="#451A03" stroke-width="1.8"/>
+    <circle cx="-22" cy="-2" r="4" fill="#FDE68A"/>
+    <circle cx="22" cy="-2" r="8" fill="#92400E" stroke="#451A03" stroke-width="1.8"/>
+    <circle cx="22" cy="-2" r="4" fill="#FDE68A"/>
+    <circle cx="0" cy="2" r="19" fill="#92400E" stroke="#451A03" stroke-width="2"/>
+    <ellipse cx="0" cy="7" rx="14" ry="11" fill="#FDE68A"/>
+    <circle cx="-6" cy="-1" r="6.5" fill="#FDE68A"/><circle cx="6" cy="-1" r="6.5" fill="#FDE68A"/>
+    <circle cx="-6" cy="-1" r="2.2" fill="#1E293B"/><circle cx="6" cy="-1" r="2.2" fill="#1E293B"/>
+    <path d="M -5,9 Q 0,14 5,9" fill="none" stroke="#451A03" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <rect x="428" y="272" width="44" height="8" rx="3" fill="#2563EB"/>
+  <rect x="446.5" y="246" width="7" height="28" fill="#2563EB"/>
+  <line x1="388.8" y1="255.7" x2="511.2" y2="236.3" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="450" cy="246" r="5.5" fill="#93C5FD" stroke="#1D4ED8" stroke-width="2"/>
+  <line x1="388.8" y1="255.7" x2="388.8" y2="241.7" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="364.8" y1="241.7" x2="412.8" y2="241.7" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(388.8,220.7) scale(0.88)">
+    <circle cx="-22" cy="-2" r="8" fill="#92400E" stroke="#451A03" stroke-width="1.8"/>
+    <circle cx="-22" cy="-2" r="4" fill="#FDE68A"/>
+    <circle cx="22" cy="-2" r="8" fill="#92400E" stroke="#451A03" stroke-width="1.8"/>
+    <circle cx="22" cy="-2" r="4" fill="#FDE68A"/>
+    <circle cx="0" cy="2" r="19" fill="#92400E" stroke="#451A03" stroke-width="2"/>
+    <ellipse cx="0" cy="7" rx="14" ry="11" fill="#FDE68A"/>
+    <circle cx="-6" cy="-1" r="6.5" fill="#FDE68A"/><circle cx="6" cy="-1" r="6.5" fill="#FDE68A"/>
+    <circle cx="-6" cy="-1" r="2.2" fill="#1E293B"/><circle cx="6" cy="-1" r="2.2" fill="#1E293B"/>
+    <path d="M -5,9 Q 0,14 5,9" fill="none" stroke="#451A03" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <line x1="511.2" y1="236.3" x2="511.2" y2="222.3" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="487.2" y1="222.3" x2="535.2" y2="222.3" stroke="#1D4ED8" stroke-width="4.5" stroke-linecap="round"/>
+  <g transform="translate(511.2,201.3) scale(0.88)">
+    <ellipse cx="-9" cy="-22" rx="5.5" ry="13" transform="rotate(-10 -9 -22)" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+    <ellipse cx="-9" cy="-22" rx="2.5" ry="8" transform="rotate(-10 -9 -22)" fill="#FBCFE8"/>
+    <ellipse cx="9" cy="-22" rx="5.5" ry="13" transform="rotate(10 9 -22)" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+    <ellipse cx="9" cy="-22" rx="2.5" ry="8" transform="rotate(10 9 -22)" fill="#FBCFE8"/>
+    <ellipse cx="0" cy="4" rx="19" ry="16" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+    <circle cx="-6" cy="1" r="2.2" fill="#1E293B"/><circle cx="6" cy="1" r="2.2" fill="#1E293B"/>
+    <ellipse cx="0" cy="6" rx="2.5" ry="1.8" fill="#F472B6"/>
+    <path d="M -5,10 Q 0,13 5,10" fill="none" stroke="#475569" stroke-width="1.5"/>
+  </g>
+  <line x1="36" y1="306" x2="644" y2="306" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(86.0,350.0) scale(0.82)">
+    <path d="M -22,-8 C -26,-20 -12,-24 -8,-12" fill="none" stroke="#EAB308" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 22,-8 C 26,-20 12,-24 8,-12" fill="none" stroke="#EAB308" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="0" cy="4" r="20" fill="#FEFCE8" stroke="#A16207" stroke-width="2"/>
+    <circle cx="-12" cy="-10" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <circle cx="12" cy="-10" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <circle cx="0" cy="-13" r="8" fill="#FEFCE8" stroke="#A16207" stroke-width="1.6"/>
+    <ellipse cx="0" cy="4" rx="13" ry="11" fill="#FDE68A" stroke="#A16207" stroke-width="1.5"/>
+    <circle cx="-5" cy="2" r="2" fill="#1E293B"/><circle cx="5" cy="2" r="2" fill="#1E293B"/>
+    <path d="M -3,8 Q 0,11 3,8" fill="none" stroke="#713F12" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="86" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">A. 小羊</text>
+  <g transform="translate(213.0,350.0) scale(0.82)">
+    <polygon points="-16,-14 -20,-26 -6,-18" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <polygon points="16,-14 20,-26 6,-18" fill="#78350F" stroke="#451A03" stroke-width="1.6"/>
+    <rect x="-18" y="-18" width="36" height="38" rx="14" fill="#92400E" stroke="#451A03" stroke-width="2"/>
+    <path d="M -6,-19 L 0,-26 L 6,-19 Z" fill="#451A03"/>
+    <rect x="-14" y="4" width="28" height="16" rx="7" fill="#FDE68A" stroke="#78350F" stroke-width="1.5"/>
+    <circle cx="-7" cy="-5" r="2.2" fill="#1E293B"/><circle cx="7" cy="-5" r="2.2" fill="#1E293B"/>
+    <circle cx="-5" cy="11" r="1.8" fill="#78350F"/><circle cx="5" cy="11" r="1.8" fill="#78350F"/>
+  </g>
+  <text x="213" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">B. 小马</text>
+  <g transform="translate(340.0,350.0) scale(0.82)">
+    <polygon points="-17,-10 -22,-25 -6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <polygon points="17,-10 22,-25 6,-18" fill="#F9A8D4" stroke="#9D174D" stroke-width="1.8"/>
+    <circle cx="0" cy="2" r="20" fill="#FBCFE8" stroke="#9D174D" stroke-width="2"/>
+    <ellipse cx="0" cy="6" rx="9" ry="6" fill="#F472B6" stroke="#9D174D" stroke-width="1.6"/>
+    <circle cx="-3" cy="6" r="1.6" fill="#831843"/><circle cx="3" cy="6" r="1.6" fill="#831843"/>
+    <circle cx="-7" cy="-4" r="2.2" fill="#1E293B"/><circle cx="7" cy="-4" r="2.2" fill="#1E293B"/>
+  </g>
+  <text x="340" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">C. 小猪</text>
+  <g transform="translate(467.0,350.0) scale(0.82)">
+    <circle cx="-22" cy="-2" r="8" fill="#92400E" stroke="#451A03" stroke-width="1.8"/>
+    <circle cx="-22" cy="-2" r="4" fill="#FDE68A"/>
+    <circle cx="22" cy="-2" r="8" fill="#92400E" stroke="#451A03" stroke-width="1.8"/>
+    <circle cx="22" cy="-2" r="4" fill="#FDE68A"/>
+    <circle cx="0" cy="2" r="19" fill="#92400E" stroke="#451A03" stroke-width="2"/>
+    <ellipse cx="0" cy="7" rx="14" ry="11" fill="#FDE68A"/>
+    <circle cx="-6" cy="-1" r="6.5" fill="#FDE68A"/><circle cx="6" cy="-1" r="6.5" fill="#FDE68A"/>
+    <circle cx="-6" cy="-1" r="2.2" fill="#1E293B"/><circle cx="6" cy="-1" r="2.2" fill="#1E293B"/>
+    <path d="M -5,9 Q 0,14 5,9" fill="none" stroke="#451A03" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="467" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">D. 小猴</text>
+  <g transform="translate(594.0,350.0) scale(0.82)">
+    <ellipse cx="-9" cy="-22" rx="5.5" ry="13" transform="rotate(-10 -9 -22)" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+    <ellipse cx="-9" cy="-22" rx="2.5" ry="8" transform="rotate(-10 -9 -22)" fill="#FBCFE8"/>
+    <ellipse cx="9" cy="-22" rx="5.5" ry="13" transform="rotate(10 9 -22)" fill="#FFFFFF" stroke="#475569" stroke-width="1.8"/>
+    <ellipse cx="9" cy="-22" rx="2.5" ry="8" transform="rotate(10 9 -22)" fill="#FBCFE8"/>
+    <ellipse cx="0" cy="4" rx="19" ry="16" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+    <circle cx="-6" cy="1" r="2.2" fill="#1E293B"/><circle cx="6" cy="1" r="2.2" fill="#1E293B"/>
+    <ellipse cx="0" cy="6" rx="2.5" ry="1.8" fill="#F472B6"/>
+    <path d="M -5,10 Q 0,13 5,10" fill="none" stroke="#475569" stroke-width="1.5"/>
+  </g>
+  <text x="594" y="398" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">E. 小兔</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 508 340" width="508" height="340">
+  <rect x="1" y="1" width="506" height="338" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="110" y="56" width="288" height="252" fill="#bae6fd" stroke="#0369a1" stroke-width="1.8"/>
+  <line x1="146" y1="56" x2="146" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="182" y1="56" x2="182" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="218" y1="56" x2="218" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="254" y1="56" x2="254" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="290" y1="56" x2="290" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="326" y1="56" x2="326" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="362" y1="56" x2="362" y2="308" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="110" y1="92" x2="398" y2="92" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="110" y1="128" x2="398" y2="128" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="110" y1="164" x2="398" y2="164" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="110" y1="200" x2="398" y2="200" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="110" y1="236" x2="398" y2="236" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="110" y1="272" x2="398" y2="272" stroke="#38bdf8" stroke-width="1.2"/>
+  <polyline points="110,308 182,308 182,236 218,200 218,92 254,56" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="398,308 326,308 326,272 290,272 290,164 254,128 290,92 254,56" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="110" cy="308" r="5.5" fill="#0f172a"/>
+  <circle cx="398" cy="308" r="5.5" fill="#0f172a"/>
+  <circle cx="254" cy="56" r="5.5" fill="#0f172a"/>
+  <rect x="218" y="12" width="72" height="30" rx="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="254" y="33" text-anchor="middle" font-size="16" font-weight="800" fill="#92400e" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>老鼠</text>
+  <rect x="18" y="290" width="72" height="34" rx="17" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="54" y="313" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>黑猫</text>
+  <rect x="418" y="290" width="72" height="34" rx="17" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <text x="454" y="313" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>白猫</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 386" width="700" height="386">
+  <rect x="2" y="2" width="696" height="382" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="350" y="28" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">从家走到河边（一路向右走，采 3 个水果：要吃到【菠萝】且不要【橙子】）</text>
+  <rect x="26" y="42" width="648" height="328" rx="14" fill="#ecfccb" stroke="#84cc16" stroke-width="2"/>
+  <path d="M 588,42 Q 604,125 590,205 Q 576,285 592,370 L 660,370 Q 674,370 674,356 L 674,56 Q 674,42 660,42 Z" fill="#7dd3fc"/>
+  <text x="634" y="210" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#0369a1">河边</text>
+  <line x1="72" y1="206" x2="176" y2="130" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="72" y1="206" x2="176" y2="282" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="176" y1="130" x2="336" y2="86" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="176" y1="130" x2="336" y2="174" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="176" y1="282" x2="336" y2="248" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="176" y1="282" x2="336" y2="324" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="86" x2="522" y2="66" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="86" x2="522" y2="106" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="174" x2="522" y2="150" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="174" x2="522" y2="192" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="248" x2="522" y2="232" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="248" x2="522" y2="272" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="324" x2="522" y2="310" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <line x1="336" y1="324" x2="522" y2="348" stroke="#a8a29e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="72" cy="206" r="22" fill="#92400e" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="72" y="212" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">家</text>
+  <rect x="150" y="116" width="52" height="28" rx="14" fill="#d9f99d" stroke="#4d7c0f" stroke-width="2"/><text x="176" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#4d7c0f">梨</text>
+  <rect x="150" y="268" width="52" height="28" rx="14" fill="#fef08a" stroke="#a16207" stroke-width="2"/><text x="176" y="287" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#a16207">菠萝</text>
+  <rect x="310" y="72" width="52" height="28" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="336" y="91" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d">葡萄</text>
+  <rect x="310" y="160" width="52" height="28" rx="14" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="336" y="179" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#c2410c">橙子</text>
+  <rect x="310" y="234" width="52" height="28" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="336" y="253" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d">葡萄</text>
+  <rect x="310" y="310" width="52" height="28" rx="14" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/><text x="336" y="329" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#b91c1c">苹果</text>
+  <rect x="496" y="52" width="52" height="28" rx="14" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/><text x="522" y="71" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#b91c1c">苹果</text>
+  <rect x="496" y="92" width="52" height="28" rx="14" fill="#fce7f3" stroke="#be185d" stroke-width="2"/><text x="522" y="111" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#be185d">樱桃</text>
+  <rect x="496" y="136" width="52" height="28" rx="14" fill="#fef08a" stroke="#a16207" stroke-width="2"/><text x="522" y="155" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#a16207">菠萝</text>
+  <rect x="496" y="178" width="52" height="28" rx="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/><text x="522" y="197" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#a16207">香蕉</text>
+  <rect x="496" y="218" width="52" height="28" rx="14" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="522" y="237" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#c2410c">橙子</text>
+  <rect x="496" y="258" width="52" height="28" rx="14" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/><text x="522" y="277" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#e11d48">草莓</text>
+  <rect x="496" y="296" width="52" height="28" rx="14" fill="#fef9c3" stroke="#a16207" stroke-width="2"/><text x="522" y="315" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#a16207">香蕉</text>
+  <rect x="496" y="334" width="52" height="28" rx="14" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/><text x="522" y="353" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#4338ca">蓝莓</text>
+</svg>

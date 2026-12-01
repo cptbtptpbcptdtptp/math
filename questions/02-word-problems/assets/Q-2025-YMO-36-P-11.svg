@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" width="620" height="150">
+  <rect x="2" y="2" width="616" height="146" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <style>.lbl{font-family:system-ui,-apple-system,"PingFang SC",sans-serif;font-size:15px;font-weight:700;fill:#475569;dominant-baseline:central;}</style>
+  <text x="20" y="48" class="lbl">第一行</text>
+  <text x="20" y="104" class="lbl">第二行</text>
+  <polygon points="96.0,34.0 99.5,43.1 109.3,43.7 101.7,49.9 104.2,59.3 96.0,54.0 87.8,59.3 90.3,49.9 82.7,43.7 92.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="133.0,34.0 136.5,43.1 146.3,43.7 138.7,49.9 141.2,59.3 133.0,54.0 124.8,59.3 127.3,49.9 119.7,43.7 129.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="170.0,34.0 173.5,43.1 183.3,43.7 175.7,49.9 178.2,59.3 170.0,54.0 161.8,59.3 164.3,49.9 156.7,43.7 166.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="207.0,34.0 210.5,43.1 220.3,43.7 212.7,49.9 215.2,59.3 207.0,54.0 198.8,59.3 201.3,49.9 193.7,43.7 203.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="244.0,34.0 247.5,43.1 257.3,43.7 249.7,49.9 252.2,59.3 244.0,54.0 235.8,59.3 238.3,49.9 230.7,43.7 240.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="281.0,34.0 284.5,43.1 294.3,43.7 286.7,49.9 289.2,59.3 281.0,54.0 272.8,59.3 275.3,49.9 267.7,43.7 277.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="318.0,34.0 321.5,43.1 331.3,43.7 323.7,49.9 326.2,59.3 318.0,54.0 309.8,59.3 312.3,49.9 304.7,43.7 314.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="355.0,34.0 358.5,43.1 368.3,43.7 360.7,49.9 363.2,59.3 355.0,54.0 346.8,59.3 349.3,49.9 341.7,43.7 351.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="392.0,34.0 395.5,43.1 405.3,43.7 397.7,49.9 400.2,59.3 392.0,54.0 383.8,59.3 386.3,49.9 378.7,43.7 388.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="429.0,34.0 432.5,43.1 442.3,43.7 434.7,49.9 437.2,59.3 429.0,54.0 420.8,59.3 423.3,49.9 415.7,43.7 425.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="466.0,34.0 469.5,43.1 479.3,43.7 471.7,49.9 474.2,59.3 466.0,54.0 457.8,59.3 460.3,49.9 452.7,43.7 462.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="503.0,34.0 506.5,43.1 516.3,43.7 508.7,49.9 511.2,59.3 503.0,54.0 494.8,59.3 497.3,49.9 489.7,43.7 499.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="540.0,34.0 543.5,43.1 553.3,43.7 545.7,49.9 548.2,59.3 540.0,54.0 531.8,59.3 534.3,49.9 526.7,43.7 536.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="577.0,34.0 580.5,43.1 590.3,43.7 582.7,49.9 585.2,59.3 577.0,54.0 568.8,59.3 571.3,49.9 563.7,43.7 573.5,43.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="96.0,90.0 99.5,99.1 109.3,99.7 101.7,105.9 104.2,115.3 96.0,110.0 87.8,115.3 90.3,105.9 82.7,99.7 92.5,99.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="133.0,90.0 136.5,99.1 146.3,99.7 138.7,105.9 141.2,115.3 133.0,110.0 124.8,115.3 127.3,105.9 119.7,99.7 129.5,99.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="170.0,90.0 173.5,99.1 183.3,99.7 175.7,105.9 178.2,115.3 170.0,110.0 161.8,115.3 164.3,105.9 156.7,99.7 166.5,99.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="207.0,90.0 210.5,99.1 220.3,99.7 212.7,105.9 215.2,115.3 207.0,110.0 198.8,115.3 201.3,105.9 193.7,99.7 203.5,99.1" fill="#FEF08A" stroke="#CA8A04" stroke-width="2" stroke-linejoin="round"/>
+</svg>

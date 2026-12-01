@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 224" width="440" height="224">
+  <rect x="1" y="1" width="438" height="222" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="220,164 200,206 240,206" fill="#475569" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="112" y1="152" x2="328" y2="176" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <line x1="112" y1="152" x2="112" y2="132" stroke="#334155" stroke-width="4"/>
+  <polygon points="62,132 162,132 152,140 72,140" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6"/>
+  <line x1="328" y1="176" x2="328" y2="156" stroke="#334155" stroke-width="4"/>
+  <polygon points="278,156 378,156 368,164 288,164" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6"/>
+  <rect x="74" y="96" width="36" height="36" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="74,96 82,89 118,89 110,96" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="110,96 118,89 118,125 110,132" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="92.0" y="123.0" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1E293B">2</text>
+  <rect x="114" y="96" width="36" height="36" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="114,96 122,89 158,89 150,96" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="150,96 158,89 158,125 150,132" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="132.0" y="123.0" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1E293B">1</text>
+  <rect x="94" y="60" width="36" height="36" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="94,60 102,53 138,53 130,60" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="130,60 138,53 138,89 130,96" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="112.0" y="87.0" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1E293B">8</text>
+  <rect x="290" y="120" width="36" height="36" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="290,120 298,113 334,113 326,120" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="326,120 334,113 334,149 326,156" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="308.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1E293B">6</text>
+  <rect x="330" y="120" width="36" height="36" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="330,120 338,113 374,113 366,120" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="366,120 374,113 374,149 366,156" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="348.0" y="147.0" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1E293B">9</text>
+  <rect x="310" y="84" width="36" height="36" fill="#BAE6FD" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="310,84 318,77 354,77 346,84" fill="#E0F2FE" stroke="#1E293B" stroke-width="1.6"/>
+  <polygon points="346,84 354,77 354,113 346,120" fill="#7DD3FC" stroke="#1E293B" stroke-width="1.6"/>
+  <text x="328.0" y="111.0" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1E293B">4</text>
+  <text x="112" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#475569">左盘</text>
+  <text x="328" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#475569">右盘</text>
+</svg>

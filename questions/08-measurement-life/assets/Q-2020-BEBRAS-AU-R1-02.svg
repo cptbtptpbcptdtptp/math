@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="678" height="418" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="340" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">十字路口路标归位图</text>
+  <rect x="40" y="45" width="430" height="350" rx="18" fill="#ECFCCB" stroke="#BEF264" stroke-width="2"/>
+  <path d="M 255 365 L 255 255" fill="none" stroke="#C2A378" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 255 255 L 145 255 L 145 335 L 255 335" fill="none" stroke="#C2A378" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 255 255 L 395 255 L 395 180 L 115 180 L 115 68" fill="none" stroke="#C2A378" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 115 115 L 330 115 L 330 180" fill="none" stroke="#C2A378" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 255 365 L 255 255" fill="none" stroke="#D6BC96" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 255 255 L 145 255 L 145 335 L 255 335" fill="none" stroke="#D6BC96" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 255 255 L 395 255 L 395 180 L 115 180 L 115 68" fill="none" stroke="#D6BC96" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 115 115 L 330 115 L 330 180" fill="none" stroke="#D6BC96" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="255" cy="218" rx="16" ry="11" fill="#94A3B8" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="68" y="238" width="8" height="14" fill="#78350F"/>
+  <polygon points="72,212 56,240 88,240" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  <rect x="391" y="93" width="8" height="14" fill="#78350F"/>
+  <polygon points="395,67 379,95 411,95" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  <rect x="386" y="333" width="8" height="14" fill="#78350F"/>
+  <polygon points="390,307 374,335 406,335" fill="#22C55E" stroke="#15803D" stroke-width="1.2"/>
+  <path d="M 88 80 A 27 25 0 0 1 142 80 Z" fill="#92400E" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="103" y="64" width="24" height="18" rx="8" fill="#451A03"/>
+  <text x="152" y="74" font-size="13" font-weight="700" fill="#78350F">← 小海狸的家(终点)</text>
+  <circle cx="255" cy="368" r="16" fill="#92400E" stroke="#78350F" stroke-width="1.5"/>
+  <circle cx="249" cy="364" r="2.5" fill="#FFF"/><circle cx="261" cy="364" r="2.5" fill="#FFF"/>
+  <circle cx="249" cy="364" r="1.2" fill="#0F172A"/><circle cx="261" cy="364" r="1.2" fill="#0F172A"/>
+  <rect x="251" y="373" width="3.5" height="5" fill="#FFF"/><rect x="255.5" y="373" width="3.5" height="5" fill="#FFF"/>
+  <text x="315" y="374" font-size="13" font-weight="700" fill="#78350F">起点(乔丹)</text>
+  <rect x="240" y="290" width="30" height="30" rx="6" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <text x="255" y="311" text-anchor="middle" font-size="18" font-weight="700" fill="#FFF">↑</text>
+  <rect x="315" y="165" width="30" height="30" rx="6" fill="#991B1B" stroke="#7F1D1D" stroke-width="1.5"/>
+  <text x="330" y="186" text-anchor="middle" font-size="18" font-weight="700" fill="#FFF">←</text>
+  <rect x="238" y="238" width="34" height="34" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="255" y="261" text-anchor="middle" font-size="16" font-weight="800" fill="#B45309">①</text>
+  <rect x="238" y="163" width="34" height="34" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="255" y="186" text-anchor="middle" font-size="16" font-weight="800" fill="#B45309">②</text>
+  <rect x="98" y="98" width="34" height="34" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="115" y="121" text-anchor="middle" font-size="16" font-weight="800" fill="#B45309">③</text>
+  <rect x="495" y="95" width="155" height="240" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="572" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">待放回的 3 块路标</text>
+  <text x="572" y="144" text-anchor="middle" font-size="11.5" fill="#64748B">（每块恰好用 1 次）</text>
+  <rect x="520" y="164" width="36" height="36" rx="8" fill="#0D9488" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="538" y="189" text-anchor="middle" font-size="20" font-weight="700" fill="#FFF">↑</text>
+  <text x="568" y="187" font-size="13" font-weight="600" fill="#334155">向上路标</text>
+  <rect x="520" y="218" width="36" height="36" rx="8" fill="#0D9488" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="538" y="243" text-anchor="middle" font-size="20" font-weight="700" fill="#FFF">→</text>
+  <text x="568" y="241" font-size="13" font-weight="600" fill="#334155">向右路标</text>
+  <rect x="520" y="272" width="36" height="36" rx="8" fill="#0D9488" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="538" y="297" text-anchor="middle" font-size="20" font-weight="700" fill="#FFF">←</text>
+  <text x="568" y="295" font-size="13" font-weight="600" fill="#334155">向左路标</text>
+</svg>

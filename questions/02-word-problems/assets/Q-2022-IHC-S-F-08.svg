@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="678" height="288" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="170" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#334155">闭馆时书架上的 5 本书</text>
+  <g >
+    <rect x="58" y="72" width="36" height="152" rx="4" fill="#65A30D" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="76.0" y="125.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">红</text>
+    <text x="76.0" y="151.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">楼</text>
+    <text x="76.0" y="177.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">梦</text>
+  </g>
+  <g >
+    <rect x="96" y="86" width="36" height="138" rx="4" fill="#EAB308" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="114.0" y="119.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">三</text>
+    <text x="114.0" y="145.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">国</text>
+    <text x="114.0" y="171.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">演</text>
+    <text x="114.0" y="197.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">义</text>
+  </g>
+  <g >
+    <rect x="134" y="72" width="36" height="152" rx="4" fill="#EF4444" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="152.0" y="125.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">水</text>
+    <text x="152.0" y="151.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">浒</text>
+    <text x="152.0" y="177.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">传</text>
+  </g>
+  <g >
+    <rect x="172" y="82" width="36" height="142" rx="4" fill="#DC2626" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="190.0" y="130.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">西</text>
+    <text x="190.0" y="156.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">游</text>
+    <text x="190.0" y="182.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">记</text>
+  </g>
+  <g transform="rotate(-10 233.0 224.0)">
+    <rect x="216" y="94" width="34" height="130" rx="4" fill="#0D9488" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="233.0" y="124.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">成</text>
+    <text x="233.0" y="149.5" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">语</text>
+    <text x="233.0" y="175.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">故</text>
+    <text x="233.0" y="200.5" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">事</text>
+  </g>
+  <rect x="36" y="224" width="268" height="16" rx="3" fill="#B45309" stroke="#78350F" stroke-width="1.5"/>
+  <rect x="64" y="240" width="16" height="24" fill="#92400E"/>
+  <rect x="260" y="240" width="16" height="24" fill="#92400E"/>
+  <rect x="356" y="30" width="280" height="32" fill="#F59E0B" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="496.0" y="52" text-anchor="middle" font-size="17" font-weight="700" fill="#0F172A">登记表</text>
+  <rect x="356" y="62" width="140" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="496" y="62" width="140" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426.0" y="84" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">喜羊羊</text>
+  <text x="566.0" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">借 1 本</text>
+  <rect x="356" y="94" width="140" height="32" fill="#FDE68A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="496" y="94" width="140" height="32" fill="#FDE68A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426.0" y="116" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">美羊羊</text>
+  <text x="566.0" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">借 2 本</text>
+  <rect x="356" y="126" width="140" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="496" y="126" width="140" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426.0" y="148" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">喜羊羊</text>
+  <text x="566.0" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">还 3 本</text>
+  <rect x="356" y="158" width="140" height="32" fill="#FDE68A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="496" y="158" width="140" height="32" fill="#FDE68A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426.0" y="180" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">沸羊羊</text>
+  <text x="566.0" y="180" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">借 2 本</text>
+  <rect x="356" y="190" width="140" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="496" y="190" width="140" height="32" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426.0" y="212" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">美羊羊</text>
+  <text x="566.0" y="212" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">还 1 本</text>
+  <rect x="356" y="222" width="140" height="32" fill="#FDE68A" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="496" y="222" width="140" height="32" fill="#FDE68A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="426.0" y="244" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">懒羊羊</text>
+  <text x="566.0" y="244" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">借 1 本</text>
+</svg>

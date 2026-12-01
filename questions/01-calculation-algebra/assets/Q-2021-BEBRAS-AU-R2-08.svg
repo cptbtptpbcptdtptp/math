@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 362" width="720" height="362">
+  <rect x="1" y="1" width="718" height="360" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="360" y="26" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">蘑菇稀有度评分规则表（总分 ≥ 4 分即为稀有蘑菇）</text>
+<rect x="32" y="42" width="154" height="128" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5"/>
+<g transform="translate(109,88) scale(0.86)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -18,12 L -11,8 L -4,12 L 3,8 L 10,12 L 17,8" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -18,20 L -11,16 L -4,20 L 3,16 L 10,20 L 17,16" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -18,28 L -11,24 L -4,28 L 3,24 L 10,28 L 17,24" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#E2E8F0" stroke="#78350F" stroke-width="2"/>
+</g>
+<text x="109" y="142" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">多层皱褶菌柄</text>
+<text x="109" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#0284C7">+1 分</text>
+<rect x="200" y="42" width="154" height="128" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5"/>
+<g transform="translate(277,88) scale(0.86)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#E2E8F0" stroke="#78350F" stroke-width="2"/>
+<polygon points="-24,-8 -32,-16 -17,-14" fill="#E2E8F0" stroke="#78350F" stroke-width="1.6"/>
+<polygon points="-2,-26 4,-36 10,-25" fill="#E2E8F0" stroke="#78350F" stroke-width="1.6"/>
+<polygon points="22,-14 31,-20 26,-5" fill="#E2E8F0" stroke="#78350F" stroke-width="1.6"/>
+</g>
+<text x="277" y="142" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">尖角菌盖</text>
+<text x="277" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#0284C7">+2 分</text>
+<rect x="368" y="42" width="154" height="128" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5"/>
+<g transform="translate(445,88) scale(0.86)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#E2E8F0" stroke="#78350F" stroke-width="2"/>
+<circle cx="-14" cy="-6" r="4.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="4" cy="-14" r="5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="16" cy="-3" r="4" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="-2" cy="2" r="3.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+</g>
+<text x="445" y="142" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">白点菌盖</text>
+<text x="445" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#0284C7">+3 分</text>
+<rect x="536" y="42" width="154" height="128" rx="10" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5"/>
+<g transform="translate(613,88) scale(0.86)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#E2E8F0" stroke="#78350F" stroke-width="2"/>
+<line x1="2" y1="-25" x2="-22" y2="6" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="4" y1="-25" x2="-10" y2="9" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="6" y1="-25" x2="4" y2="10" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="8" y1="-25" x2="18" y2="6" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+<text x="613" y="142" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">白条纹菌盖</text>
+<text x="613" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" fill="#0284C7">+5 分</text>
+<text x="360" y="200" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">森林里的 5 朵蘑菇（哪些是总分 ≥ 4 分的稀有蘑菇？）</text>
+<rect x="32" y="216" width="112" height="128" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<g transform="translate(88,266) scale(0.96)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -18,12 L -11,8 L -4,12 L 3,8 L 10,12 L 17,8" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -18,20 L -11,16 L -4,20 L 3,16 L 10,20 L 17,16" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -18,28 L -11,24 L -4,28 L 3,24 L 10,28 L 17,24" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+<polygon points="-24,-8 -32,-16 -17,-14" fill="#B45309" stroke="#78350F" stroke-width="1.6"/>
+<polygon points="-2,-26 4,-36 10,-25" fill="#B45309" stroke="#78350F" stroke-width="1.6"/>
+<polygon points="22,-14 31,-20 26,-5" fill="#B45309" stroke="#78350F" stroke-width="1.6"/>
+</g>
+<text x="88" y="332" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">①号</text>
+<rect x="168" y="216" width="112" height="128" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<g transform="translate(224,266) scale(0.96)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#0D9488" stroke="#78350F" stroke-width="2"/>
+<polygon points="-24,-8 -32,-16 -17,-14" fill="#0D9488" stroke="#78350F" stroke-width="1.6"/>
+<polygon points="-2,-26 4,-36 10,-25" fill="#0D9488" stroke="#78350F" stroke-width="1.6"/>
+<polygon points="22,-14 31,-20 26,-5" fill="#0D9488" stroke="#78350F" stroke-width="1.6"/>
+<circle cx="-14" cy="-6" r="4.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="4" cy="-14" r="5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="16" cy="-3" r="4" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="-2" cy="2" r="3.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+</g>
+<text x="224" y="332" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">②号</text>
+<rect x="304" y="216" width="112" height="128" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<g transform="translate(360,266) scale(0.96)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#DC2626" stroke="#78350F" stroke-width="2"/>
+<line x1="2" y1="-25" x2="-22" y2="6" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="4" y1="-25" x2="-10" y2="9" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="6" y1="-25" x2="4" y2="10" stroke="#FFFFFF" stroke-width="2.2"/>
+<line x1="8" y1="-25" x2="18" y2="6" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+<text x="360" y="332" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">③号</text>
+<rect x="440" y="216" width="112" height="128" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<g transform="translate(496,266) scale(0.96)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -18,12 L -11,8 L -4,12 L 3,8 L 10,12 L 17,8" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -18,20 L -11,16 L -4,20 L 3,16 L 10,20 L 17,16" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -18,28 L -11,24 L -4,28 L 3,24 L 10,28 L 17,24" fill="none" stroke="#78350F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#7C3AED" stroke="#78350F" stroke-width="2"/>
+<circle cx="-14" cy="-6" r="4.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="4" cy="-14" r="5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="16" cy="-3" r="4" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="-2" cy="2" r="3.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+</g>
+<text x="496" y="332" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">④号</text>
+<rect x="576" y="216" width="112" height="128" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<g transform="translate(632,266) scale(0.96)">
+<path d="M -10,4 C -10,22 -16,32 -4,36 C 12,38 14,22 10,4 Z" fill="#FEF3C7" stroke="#78350F" stroke-width="2"/>
+<path d="M -30,8 C -34,-12 -10,-30 6,-26 C 24,-22 32,-4 26,6 C 14,12 -14,14 -30,8 Z" fill="#F59E0B" stroke="#78350F" stroke-width="2"/>
+<circle cx="-14" cy="-6" r="4.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="4" cy="-14" r="5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="16" cy="-3" r="4" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+<circle cx="-2" cy="2" r="3.5" fill="#FFFFFF" stroke="#78350F" stroke-width="0.8"/>
+</g>
+<text x="632" y="332" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">⑤号</text>
+</svg>

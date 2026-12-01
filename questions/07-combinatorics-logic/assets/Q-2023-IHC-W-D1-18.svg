@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 186" width="704" height="186">
+  <rect x="1" y="1" width="702" height="184" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(72,108)">
+    <!-- Feet -->
+    <ellipse cx="-14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <ellipse cx="14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <!-- Wings -->
+    <ellipse cx="-32" cy="14" rx="9" ry="22" transform="rotate(14 -32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="32" cy="14" rx="9" ry="22" transform="rotate(-14 32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="32" ry="44" fill="#3B9C88" stroke="#115E59" stroke-width="2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="14" rx="23" ry="29" fill="#FEF3C7"/>
+    <!-- Eyes & Beak -->
+    <circle cx="-11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="-11" cy="-18" r="2.5" fill="#0F172A"/>
+    <circle cx="11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="11" cy="-18" r="2.5" fill="#0F172A"/>
+    <polygon points="-7,-10 7,-10 0,-2" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/>
+    <text x="0" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">37</text>
+  </g>
+  <g transform="translate(184,108)">
+    <!-- Feet -->
+    <ellipse cx="-14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <ellipse cx="14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <!-- Wings -->
+    <ellipse cx="-32" cy="14" rx="9" ry="22" transform="rotate(14 -32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="32" cy="14" rx="9" ry="22" transform="rotate(-14 32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="32" ry="44" fill="#3B9C88" stroke="#115E59" stroke-width="2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="14" rx="23" ry="29" fill="#FEF3C7"/>
+    <!-- Eyes & Beak -->
+    <circle cx="-11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="-11" cy="-18" r="2.5" fill="#0F172A"/>
+    <circle cx="11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="11" cy="-18" r="2.5" fill="#0F172A"/>
+    <polygon points="-7,-10 7,-10 0,-2" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/>
+    <text x="0" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">33</text>
+  </g>
+  <g transform="translate(296,108)">
+    <!-- Feet -->
+    <ellipse cx="-14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <ellipse cx="14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <!-- Wings -->
+    <ellipse cx="-32" cy="14" rx="9" ry="22" transform="rotate(14 -32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="32" cy="14" rx="9" ry="22" transform="rotate(-14 32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="32" ry="44" fill="#3B9C88" stroke="#115E59" stroke-width="2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="14" rx="23" ry="29" fill="#FEF3C7"/>
+    <!-- Eyes & Beak -->
+    <circle cx="-11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="-11" cy="-18" r="2.5" fill="#0F172A"/>
+    <circle cx="11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="11" cy="-18" r="2.5" fill="#0F172A"/>
+    <polygon points="-7,-10 7,-10 0,-2" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/>
+    <text x="0" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">29</text>
+  </g>
+  <g transform="translate(408,108)">
+    <!-- Feet -->
+    <ellipse cx="-14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <ellipse cx="14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <!-- Wings -->
+    <ellipse cx="-32" cy="14" rx="9" ry="22" transform="rotate(14 -32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="32" cy="14" rx="9" ry="22" transform="rotate(-14 32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="32" ry="44" fill="#3B9C88" stroke="#115E59" stroke-width="2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="14" rx="23" ry="29" fill="#FEF3C7"/>
+    <!-- Eyes & Beak -->
+    <circle cx="-11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="-11" cy="-18" r="2.5" fill="#0F172A"/>
+    <circle cx="11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="11" cy="-18" r="2.5" fill="#0F172A"/>
+    <polygon points="-7,-10 7,-10 0,-2" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/>
+    <text x="0" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">25</text>
+  </g>
+  <g transform="translate(520,108)">
+    <!-- Feet -->
+    <ellipse cx="-14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <ellipse cx="14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <!-- Wings -->
+    <ellipse cx="-32" cy="14" rx="9" ry="22" transform="rotate(14 -32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="32" cy="14" rx="9" ry="22" transform="rotate(-14 32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="32" ry="44" fill="#3B9C88" stroke="#115E59" stroke-width="2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="14" rx="23" ry="29" fill="#FEF3C7"/>
+    <!-- Eyes & Beak -->
+    <circle cx="-11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="-11" cy="-18" r="2.5" fill="#0F172A"/>
+    <circle cx="11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="11" cy="-18" r="2.5" fill="#0F172A"/>
+    <polygon points="-7,-10 7,-10 0,-2" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/>
+    <text x="0" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">21</text>
+  </g>
+  <g transform="translate(632,108)">
+    <!-- Feet -->
+    <ellipse cx="-14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <ellipse cx="14" cy="48" rx="10" ry="5" fill="#F97316" stroke="#C2410C" stroke-width="1.5"/>
+    <!-- Wings -->
+    <ellipse cx="-32" cy="14" rx="9" ry="22" transform="rotate(14 -32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <ellipse cx="32" cy="14" rx="9" ry="22" transform="rotate(-14 32 14)" fill="#2E7D6F" stroke="#115E59" stroke-width="1.8"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="32" ry="44" fill="#3B9C88" stroke="#115E59" stroke-width="2"/>
+    <!-- Belly -->
+    <ellipse cx="0" cy="14" rx="23" ry="29" fill="#FEF3C7"/>
+    <!-- Eyes & Beak -->
+    <circle cx="-11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="-11" cy="-18" r="2.5" fill="#0F172A"/>
+    <circle cx="11" cy="-18" r="5" fill="#FFFFFF"/><circle cx="11" cy="-18" r="2.5" fill="#0F172A"/>
+    <polygon points="-7,-10 7,-10 0,-2" fill="#F97316" stroke="#C2410C" stroke-width="1.2"/>
+    <rect x="-17" y="4" width="34" height="28" rx="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  </g>
+</svg>

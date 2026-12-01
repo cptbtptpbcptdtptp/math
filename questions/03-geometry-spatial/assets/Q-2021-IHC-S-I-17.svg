@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 186" width="590" height="186" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif">
+  <rect x="1" y="1" width="588" height="184" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E293B"/>
+    </marker>
+  </defs>
+  <polygon points="84.0,106.0 134.0,106.0 118.0,122.0 68.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="134.0,106.0 184.0,106.0 168.0,122.0 118.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="184.0,106.0 234.0,106.0 218.0,122.0 168.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="234.0,106.0 284.0,106.0 268.0,122.0 218.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="284.0,106.0 334.0,106.0 318.0,122.0 268.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="334.0,106.0 384.0,106.0 368.0,122.0 318.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="384.0,106.0 434.0,106.0 418.0,122.0 368.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="434.0,106.0 484.0,106.0 468.0,122.0 418.0,122.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="418.0,122.0 468.0,122.0 452.0,138.0 402.0,138.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <polygon points="402.0,138.0 452.0,138.0 436.0,154.0 386.0,154.0" fill="#FEF2F2" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="419.0" y="152.0" text-anchor="middle" font-size="19" font-weight="800" fill="#DC2626">?</text>
+  <polygon points="68.0,72.0 118.0,72.0 134.0,56.0 84.0,56.0" fill="#93C5FD" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="118.0,122.0 134.0,106.0 134.0,56.0 118.0,72.0" fill="#3B82F6" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="68.0,122.0 118.0,122.0 118.0,72.0 68.0,72.0" fill="#60A5FA" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="93.0" y="106.0" text-anchor="middle" font-size="26" font-weight="800" fill="#0F172A">1</text>
+  <text x="101.0" y="69.0" text-anchor="middle" font-size="17" font-weight="800" fill="#0F172A">6</text>
+  <text x="126.0" y="96.0" text-anchor="middle" font-size="18" font-weight="800" fill="#0F172A">4</text>
+  <line x1="330" y1="86" x2="430" y2="86" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="380" y="76" text-anchor="middle" font-size="13" fill="#475569">向右翻转 7 次</text>
+  <line x1="498" y1="126" x2="466" y2="158" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="518" y="152" text-anchor="start" font-size="13" fill="#475569">向前 2 次</text>
+</svg>

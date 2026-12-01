@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 276" width="460" height="276">
+  <rect x="2" y="2" width="456" height="272" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 78 82.8 C 52.8 68.1, 50.7 47.099999999999994, 66.45 47.099999999999994 C 73.8 47.099999999999994, 78 53.4, 78 56.55 C 78 53.4, 82.2 47.099999999999994, 89.55 47.099999999999994 C 105.3 47.099999999999994, 103.2 68.1, 78 82.8 Z" fill="#FF85B3" stroke="#1E293B" stroke-width="2.2"/>
+  <text x="128" y="66" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">+</text>
+  <path d="M 178 82.8 C 152.8 68.1, 150.7 47.099999999999994, 166.45 47.099999999999994 C 173.8 47.099999999999994, 178 53.4, 178 56.55 C 178 53.4, 182.2 47.099999999999994, 189.55 47.099999999999994 C 205.3 47.099999999999994, 203.2 68.1, 178 82.8 Z" fill="#FF85B3" stroke="#1E293B" stroke-width="2.2"/>
+  <text x="228" y="66" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">+</text>
+  <path d="M 278 82.8 C 252.8 68.1, 250.7 47.099999999999994, 266.45 47.099999999999994 C 273.8 47.099999999999994, 278 53.4, 278 56.55 C 278 53.4, 282.2 47.099999999999994, 289.55 47.099999999999994 C 305.3 47.099999999999994, 303.2 68.1, 278 82.8 Z" fill="#FF85B3" stroke="#1E293B" stroke-width="2.2"/>
+  <text x="330" y="66" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">=</text>
+  <polygon points="384.0,43.0 390.2,55.2 403.9,54.5 396.5,66.0 403.9,77.5 390.2,76.8 384.0,89.0 377.8,76.8 364.1,77.5 371.5,66.0 364.1,54.5 377.8,55.2" fill="#FF9F1C" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="178.0,123.0 184.2,135.2 197.9,134.5 190.5,146.0 197.9,157.5 184.2,156.8 178.0,169.0 171.8,156.8 158.1,157.5 165.5,146.0 158.1,134.5 171.8,135.2" fill="#FF9F1C" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="228" y="146" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">−</text>
+  <path d="M 278 162.8 C 252.8 148.1, 250.7 127.1, 266.45 127.1 C 273.8 127.1, 278 133.4, 278 136.55 C 278 133.4, 282.2 127.1, 289.55 127.1 C 305.3 127.1, 303.2 148.1, 278 162.8 Z" fill="#FF85B3" stroke="#1E293B" stroke-width="2.2"/>
+  <text x="330" y="146" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="384" y="146" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#1E293B" text-anchor="middle" dominant-baseline="central">6</text>
+  <polygon points="278.0,201.0 284.2,213.2 297.9,212.5 290.5,224.0 297.9,235.5 284.2,234.8 278.0,247.0 271.8,234.8 258.1,235.5 265.5,224.0 258.1,212.5 271.8,213.2" fill="#FF9F1C" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="330" y="224" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="384" y="224" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#1E293B" text-anchor="middle" dominant-baseline="central">?</text>
+</svg>

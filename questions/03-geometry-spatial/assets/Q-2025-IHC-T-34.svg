@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 348" width="400" height="348">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="396" height="344" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <line x1="54" y1="24" x2="54" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="84" y1="24" x2="84" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="114" y1="24" x2="114" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="144" y1="24" x2="144" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="174" y1="24" x2="174" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="204" y1="24" x2="204" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="234" y1="24" x2="234" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="264" y1="24" x2="264" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="294" y1="24" x2="294" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="324" y1="24" x2="324" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="354" y1="24" x2="354" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="24" x2="354" y2="24" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="54" x2="354" y2="54" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="84" x2="354" y2="84" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="114" x2="354" y2="114" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="144" x2="354" y2="144" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="174" x2="354" y2="174" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="204" x2="354" y2="204" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="234" x2="354" y2="234" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="264" x2="354" y2="264" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="294" x2="354" y2="294" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="54" y1="324" x2="354" y2="324" stroke="#CBD5E1" stroke-width="1.2"/>
+  <polyline points="54,84 114,84 114,54 144,54 144,84 264,84" fill="none" stroke="#EF4444" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="42" y="90" text-anchor="end" font-size="18" font-weight="700" fill="#DC2626">A</text>
+  <circle cx="258" cy="77" r="6" fill="#FCA5A5" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="270" cy="77" r="6" fill="#FCA5A5" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="264" cy="84" r="9.5" fill="#FCA5A5" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="261" cy="83" r="1.6" fill="#0F172A"/>
+  <circle cx="267" cy="83" r="1.6" fill="#0F172A"/>
+  <polyline points="54,114 264,114" fill="none" stroke="#16A34A" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="42" y="120" text-anchor="end" font-size="18" font-weight="700" fill="#15803D">B</text>
+  <circle cx="258" cy="107" r="6" fill="#F9A8D4" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="270" cy="107" r="6" fill="#F9A8D4" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="264" cy="114" r="9.5" fill="#F9A8D4" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="261" cy="113" r="1.6" fill="#0F172A"/>
+  <circle cx="267" cy="113" r="1.6" fill="#0F172A"/>
+  <polyline points="54,234 144,234 144,174 174,174 174,234 264,234" fill="none" stroke="#7C3AED" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="42" y="240" text-anchor="end" font-size="18" font-weight="700" fill="#6D28D9">C</text>
+  <circle cx="258" cy="227" r="6" fill="#DDD6FE" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="270" cy="227" r="6" fill="#DDD6FE" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="264" cy="234" r="9.5" fill="#DDD6FE" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="261" cy="233" r="1.6" fill="#0F172A"/>
+  <circle cx="267" cy="233" r="1.6" fill="#0F172A"/>
+  <polyline points="54,294 354,294" fill="none" stroke="#0EA5E9" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="42" y="300" text-anchor="end" font-size="18" font-weight="700" fill="#0284C7">D</text>
+  <circle cx="348" cy="287" r="6" fill="#86EFAC" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="360" cy="287" r="6" fill="#86EFAC" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="354" cy="294" r="9.5" fill="#86EFAC" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="351" cy="293" r="1.6" fill="#0F172A"/>
+  <circle cx="357" cy="293" r="1.6" fill="#0F172A"/>
+</svg>

@@ -5,13 +5,21 @@ set -euo pipefail
 # Catches schema errors AND enforces paper-level & question-level deduplication.
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
-python3 - "$REPO" <<'PY'
+python3 - "$REPO" "$@" <<'PY'
+import argparse
+from datetime import date
 import json
 import os
 import re
+import runpy
 import sys
 
-repo = sys.argv[1]
+parser = argparse.ArgumentParser()
+parser.add_argument("repo")
+parser.add_argument("--variant-index", default="profile/variants/INDEX.jsonl",
+                    help="validate a candidate index before replacing the published one")
+args = parser.parse_args()
+repo = args.repo
 errors = []
 
 # 0. Check reference/skill-tree.md & profile/skill-tree-status.md parity
@@ -198,22 +206,87 @@ for entry in sorted(os.listdir(q_root)):
         else:
             seen_stem_fp[fp] = rel
 
-# 4. Validate profile/practice-history.jsonl
-hist_path = os.path.join(repo, "profile", "practice-history.jsonl")
-if os.path.exists(hist_path):
-    with open(hist_path, "r", encoding="utf-8") as f:
+# 4. Validate legacy practice rows and journaled practice metadata.
+def records(rel):
+    path = os.path.join(repo, rel)
+    if not os.path.isfile(path):
+        return
+    with open(path, encoding="utf-8") as f:
         for lineno, raw in enumerate(f, 1):
-            line = raw.strip()
-            if not line:
+            if not raw.strip():
                 continue
             try:
-                obj = json.loads(line)
-            except Exception as e:
-                errors.append(f"profile/practice-history.jsonl:{lineno} invalid JSON: {e}")
+                obj = json.loads(raw)
+                if not isinstance(obj, dict):
+                    raise ValueError("expected an object")
+            except ValueError as exc:
+                errors.append(f"{rel}:{lineno} invalid JSON row: {exc}")
                 continue
-            for req in ("date", "qid", "result"):
-                if req not in obj:
-                    errors.append(f"profile/practice-history.jsonl:{lineno} missing key '{req}'")
+            yield f"{rel}:{lineno}", obj
+
+def is_date(value):
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except (TypeError, ValueError):
+        return False
+
+last_seq = 0
+for loc, obj in records("profile/practice-history.jsonl"):
+    for key in ("date", "qid", "result"):
+        if not isinstance(obj.get(key), str) or not obj[key]:
+            errors.append(f"{loc} missing or invalid '{key}'")
+    if "last_applied_seq" in obj:
+        seq = obj["last_applied_seq"]
+        if (type(seq) is not int or seq < max(1, last_seq)
+                or obj.get("last_applied_marker") != f"<!-- LAST_APPLIED_SEQ: {seq} -->"
+                or not obj.get("event_id") or not is_date(obj.get("date"))
+                or obj.get("result") not in ("pass", "hinted", "fail", "unanswered")):
+            errors.append(f"{loc} invalid journaled practice metadata")
+        else:
+            last_seq = seq
+
+# 5. Validate optional formal variant index without requiring a particular vault size.
+variant_paths = set()
+if args.variant_index != "profile/variants/INDEX.jsonl" or os.path.exists(os.path.join(repo, args.variant_index)):
+    # Resolve the same checkpoints, original paper memberships and mistake bindings as the CLI.
+    # Compile in memory so rejection cannot replace CURRENT or the published variant index.
+    coach = runpy.run_path(os.path.join(repo, "scripts/coach-tool.py"))
+    try:
+        skills = coach["compile_skills"]()
+        questions = coach["compile_questions"](skills)
+        coach["compile_papers"](questions)
+        variants = coach["variant_cards"](skills, questions, args.variant_index)
+        variant_paths = {row["path"] for row in variants.values()}
+    except (coach["CoachError"], ValueError, TypeError, KeyError, OSError) as exc:
+        errors.append(str(exc))
+variants_dir = os.path.join(repo, "profile", "variants")
+if os.path.isdir(variants_dir):
+    for name in os.listdir(variants_dir):
+        if re.fullmatch(r"VAR-.*\.md", name) and f"profile/variants/{name}" not in variant_paths:
+            errors.append(f"profile/variants/{name} missing from variant index")
+
+# 6. Every file in the vault and its stateful asset directories uses a portable format.
+allowed_exts = {".md", ".svg", ".jsonl"}
+asset_dirs = {"daily-logs", "visuals", "mistakes", "variants"}
+raw_exts = {".png", ".jpg", ".jpeg", ".jfif", ".gif", ".webp", ".heic", ".heif", ".avif",
+            ".tif", ".tiff", ".bmp", ".pdf", ".doc", ".docx", ".docm", ".html", ".htm", ".mhtml"}
+roots = ("papers", "questions", "profile")
+for check_root in roots:
+    for dirpath, dirnames, filenames in os.walk(os.path.join(repo, check_root)):
+        for name in list(dirnames):
+            path = os.path.join(dirpath, name)
+            if os.path.islink(path):
+                errors.append(f"{os.path.relpath(path, repo)} must be a real vault directory")
+        for name in filenames:
+            path = os.path.join(dirpath, name)
+            rel = os.path.relpath(path, repo)
+            ext = os.path.splitext(name)[1].lower()
+            asset_area = check_root != "profile" or rel.split("/")[1] in asset_dirs
+            if ext in raw_exts or (asset_area and ext not in allowed_exts
+                                   and not (check_root == "profile" and ext == ".lock")):
+                errors.append(f"{rel} uses a forbidden extension")
+            if os.path.islink(path) and not os.path.realpath(path).startswith(os.path.realpath(repo) + "/"):
+                errors.append(f"{rel} resolves outside the repository")
 
 if errors:
     for err in errors:

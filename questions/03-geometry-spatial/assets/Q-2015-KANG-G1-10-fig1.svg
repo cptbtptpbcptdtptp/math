@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290">
+  <rect x="1" y="1" width="678" height="288" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <!-- Single 26x26 cube with depth offset (+12, -11); origin is bottom-left of front face -->
+    <g id="cube">
+      <polygon points="0,-26 12,-37 38,-37 26,-26" fill="#fdba74" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="26,-26 38,-37 38,-11 26,0" fill="#ea580c" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="0" y="-26" width="26" height="26" fill="#fb923c" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Top Right: 2 Domino Building Blocks -->
+  <text x="412" y="64" font-family="sans-serif" font-size="15" font-weight="bold" fill="#334155">两块双连积木 →</text>
+  <g transform="translate(534, 82)">
+    <use href="#cube" x="0" y="0"/>
+    <use href="#cube" x="0" y="-26"/>
+    <use href="#cube" x="56" y="0"/>
+    <use href="#cube" x="56" y="-26"/>
+  </g>
+
+  <line x1="28" y1="106" x2="652" y2="106" stroke="#e2e8f0" stroke-width="1.2" stroke-dasharray="5,4"/>
+
+  <!-- (A) L-shape -->
+  <g transform="translate(58, 246)">
+    <use href="#cube" x="0" y="0"/>
+    <use href="#cube" x="26" y="0"/>
+    <use href="#cube" x="0" y="-26"/>
+    <use href="#cube" x="0" y="-52"/>
+    <text x="26" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+
+  <!-- (B) T-shape (IMPOSSIBLE) -->
+  <g transform="translate(174, 246)">
+    <use href="#cube" x="0" y="0"/>
+    <use href="#cube" x="26" y="0"/>
+    <use href="#cube" x="52" y="0"/>
+    <use href="#cube" x="26" y="-26"/>
+    <text x="39" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+
+  <!-- (C) 2x2 Square -->
+  <g transform="translate(316, 246)">
+    <use href="#cube" x="0" y="0"/>
+    <use href="#cube" x="26" y="0"/>
+    <use href="#cube" x="0" y="-26"/>
+    <use href="#cube" x="26" y="-26"/>
+    <text x="26" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+
+  <!-- (D) 3D corner step: back vertical pair (1,0,1),(1,1,1) then front horizontal pair (0,0,0),(1,0,0) -->
+  <g transform="translate(442, 246)">
+    <use href="#cube" x="38" y="-11"/>
+    <use href="#cube" x="38" y="-37"/>
+    <use href="#cube" x="0" y="0"/>
+    <use href="#cube" x="26" y="0"/>
+    <text x="32" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+
+  <!-- (E) 1x1x4 Vertical Tower -->
+  <g transform="translate(576, 246)">
+    <use href="#cube" x="0" y="0"/>
+    <use href="#cube" x="0" y="-26"/>
+    <use href="#cube" x="0" y="-52"/>
+    <use href="#cube" x="0" y="-78"/>
+    <text x="16" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

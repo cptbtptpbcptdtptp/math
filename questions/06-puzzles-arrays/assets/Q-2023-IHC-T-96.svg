@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" width="380" height="250">
+<rect x="1" y="1" width="378" height="248" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<circle cx="190" cy="96" r="68" fill="none" stroke="#0D9488" stroke-width="2.6"/>
+<circle cx="150" cy="158" r="68" fill="none" stroke="#0284C7" stroke-width="2.6"/>
+<circle cx="230" cy="158" r="68" fill="none" stroke="#0D9488" stroke-width="2.6"/>
+<text x="150" y="124" text-anchor="middle" font-family="serif" font-size="26" font-weight="700" fill="#0F172A">5</text>
+<text x="230" y="124" text-anchor="middle" font-family="serif" font-size="26" font-weight="700" fill="#0F172A">7</text>
+<text x="190" y="190" text-anchor="middle" font-family="serif" font-size="26" font-weight="700" fill="#0F172A">3</text>
+<text x="190" y="68" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#DC2626">①</text>
+<text x="122" y="180" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#DC2626">②</text>
+<text x="258" y="180" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#DC2626">③</text>
+<text x="190" y="144" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#DC2626">④</text>
+</svg>

@@ -3,25 +3,10 @@ name: mock-exam
 description: 在对话流中一次性下发专项梯度真题组、分层拆卷或历年整卷进行集中闭卷实战（严格过滤已做原题并支持 AB 池切换）。当用户选择“做历年真题 / 专项脑暴闯关”、要求“考张奥数卷子”或章节达标验收时使用。
 ---
 
-从 `papers/` 历年整卷库或 `questions/` 单题召回库调取 `S/A` 级真题，**直接在对话流中一次性呈现零答案泄露的测试题组**（不生成外部 `.html` 网页），让小朋友在零干扰下集中精力一口气头脑风暴完卷。
+# 专项与历年真卷闭卷
 
-## 执行步骤
-
-1. **模式分流与已做题严格去重**：
-   - 读取 `MISSION.md`、`reference/skill-tree.md`、`profile/skill-tree-status.md`、`profile/student-overview.md`、`profile/practice-history.jsonl`（全量已做 `qid` 池）与 `papers/INDEX.md`。
-   - 若用户仅泛称“做历年真题”未指定细节，**禁用 `ask_question` 弹窗**，直接在消息末尾给出极简 `1 / 2 / 3` 纯文本选项（无冗长括号说明，首推标 `⭐`）：
-     1. `15分钟心流打卡 ⭐`（衔接 [`daily-checkin`](../daily-checkin/SKILL.md)）
-     2. `专项真题闯关`（围绕 `profile/skill-tree-status.md` 中 1 个核心技能点/母题一次连刷 4～6 道梯度真题）
-     3. `历年整卷模考`（原卷摸底或前 60% 分层信心闯关）
-2. **三类实战组卷与相似度透明标注规则**：
-   - **专项脑暴闯关 / 章节出关验收**：尽量从 `questions/` 捞取与当前目标最相近的 **4～6 道 `1★ -> 4★` 阶梯真题**；严格剔除 `practice-history.jsonl` 中已做原题，若系回炉后复测则**强制切换未做过的同母题 B 组真题**。
-   - **相似度透明标注（不设硬拦截，防误解）**：每道题号旁必须标明与目标专题的真实相似度：
-     - `相似度 100%`：完全同一细粒度母题（同款模型/同构谜题）；
-     - `相似度 60%–80%`：共享核心关键动作（如行列唯一余数、等量消元）的近邻题型；
-     - `相似度 25%–50%`：仅同属同一大领域的思维拓展题。
-     若金库内暂缺 `100%` 同款历年真题，开篇用 1 句话如实说明，并按相似度由近及远排序下发。
-   - **分层拆卷信心闯关**：从 `papers/INDEX.md` 选定目标真卷（如袋鼠 Felix 2023/2024/2025 或希望杯 IHC1），截取其中 `1★～3★` 的前 60%～70% 题目（标注已在历史做过的题号或按需整卷裸考）。
-   - **历年整卷全真模考**：原汁原味调出 `papers/<paper_id>/PAPER.md` 纯净试题区，严格按官方时长与分值评测获奖线水位。
-3. **对话流原生下发与零干扰脑暴**：
-   - 仅提取 `<!-- QUESTION_END_DELIMITER -->` 上半区题干，配套图形直接只读引用 `questions/<domain>/assets/` 中现成的 `.svg`（或裁切 `.png`）绝对路径，用 Markdown `![图注](/绝对路径/xxx.svg)` **直嵌秒出**（无答案、无辅助线、无套路标签，不依赖 `html_render`）。
-   - 注明建议时长与总分；小朋友交卷后自动衔接 [`review-work`](../review-work/SKILL.md) 出具量化评测、四维错因复盘与回炉/结案裁决。
+- 专项用 `python3 scripts/coach-tool.py recall_qs --purpose topic --skill-id <ID> --limit 10` 召回，选 4–6 道未见题做梯度组合。回炉复测绑定 `mistake_id`，从 `recall_qs --purpose retest` 的合格候选中选择。近邻可用于练习。
+- 用户已指定原卷时直接运行 `load_paper <paper_id> --slice all`；指定分层时用 `--slice first60`。只给筛选条件时用 `--competition` 与 `--grade`。选卷用 `list_papers`，按需加 `--status ready|first60|partial|empty`，分别筛选整卷可用、仅前段完整、部分可用或无可用题的卷。`--full` 返回完整诊断。
+- 默认只下发干净可用的整卷或切片。收到空 `slots` 时说清缺失、变式和已做题号，再用 `alternatives` 提议替代卷。用户明确选择残卷练习时加 `--allow-partial`。Bebras 与袋鼠官方样题严选合集可按合集练习。
+- 长卷可用 `--start-slot N --end-slot M` 按切片内从 1 起算的槽位序号分段取题，含两端。分页保留原题号，完整度、底分和核分范围均以所选切片为准。需要完整题卡元数据时加 `--full`。原生对话中展示 `slots[].question.stem_md`、`display_no`、建议时长与分值；专项若需说明同款程度，在开考前只介绍整体范围。原卷分值用 `original_full_score`，切片用 `slice_question_points` 加 `base_points`。题分为 `null` 表示卷面依据不足。
+- 交卷后走 [review-work](../review-work/SKILL.md)。整卷记录 `mode: full_paper`、`paper_id` 和 `slice`，用返回的 `exam_score` 计入底分与扣分。仅核分时可用 `load_paper --outcomes '<display_no 到 correct/wrong/unanswered 的 JSON>'`。

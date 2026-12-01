@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340">
+  <rect x="1" y="1" width="478" height="338" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <defs>
+    <g id="crow">
+      <!-- Stylized black flying crow silhouette centered at (0,0), ~28x16 -->
+      <path d="M-12,-1 L-8,-3 C-5,-5 -2,-4 1,-2 L9,-8 L6,-2 L12,-5 L5,1 L11,3 L3,3 C-1,5 -6,4 -9,1 L-13,0 Z" fill="#1E293B"/>
+      <polygon points="-11,-1 -15,0 -11,1" fill="#475569"/>
+    </g>
+  </defs>
+  <use href="#crow" x="180.0" y="32.0"/>
+  <use href="#crow" x="220.0" y="32.0"/>
+  <use href="#crow" x="260.0" y="32.0"/>
+  <use href="#crow" x="300.0" y="32.0"/>
+  <use href="#crow" x="160.0" y="53.0"/>
+  <use href="#crow" x="200.0" y="53.0"/>
+  <use href="#crow" x="240.0" y="53.0"/>
+  <use href="#crow" x="280.0" y="53.0"/>
+  <use href="#crow" x="320.0" y="53.0"/>
+  <use href="#crow" x="140.0" y="74.0"/>
+  <use href="#crow" x="180.0" y="74.0"/>
+  <use href="#crow" x="220.0" y="74.0"/>
+  <use href="#crow" x="260.0" y="74.0"/>
+  <use href="#crow" x="300.0" y="74.0"/>
+  <use href="#crow" x="340.0" y="74.0"/>
+  <use href="#crow" x="120.0" y="95.0"/>
+  <use href="#crow" x="160.0" y="95.0"/>
+  <use href="#crow" x="200.0" y="95.0"/>
+  <use href="#crow" x="240.0" y="95.0"/>
+  <use href="#crow" x="280.0" y="95.0"/>
+  <use href="#crow" x="320.0" y="95.0"/>
+  <use href="#crow" x="360.0" y="95.0"/>
+  <use href="#crow" x="100.0" y="116.0"/>
+  <use href="#crow" x="140.0" y="116.0"/>
+  <use href="#crow" x="180.0" y="116.0"/>
+  <use href="#crow" x="220.0" y="116.0"/>
+  <use href="#crow" x="260.0" y="116.0"/>
+  <use href="#crow" x="300.0" y="116.0"/>
+  <use href="#crow" x="340.0" y="116.0"/>
+  <use href="#crow" x="380.0" y="116.0"/>
+  <use href="#crow" x="80.0" y="137.0"/>
+  <use href="#crow" x="120.0" y="137.0"/>
+  <use href="#crow" x="160.0" y="137.0"/>
+  <use href="#crow" x="200.0" y="137.0"/>
+  <use href="#crow" x="240.0" y="137.0"/>
+  <use href="#crow" x="280.0" y="137.0"/>
+  <use href="#crow" x="320.0" y="137.0"/>
+  <use href="#crow" x="360.0" y="137.0"/>
+  <use href="#crow" x="400.0" y="137.0"/>
+  <use href="#crow" x="60.0" y="158.0"/>
+  <use href="#crow" x="100.0" y="158.0"/>
+  <use href="#crow" x="140.0" y="158.0"/>
+  <use href="#crow" x="180.0" y="158.0"/>
+  <use href="#crow" x="220.0" y="158.0"/>
+  <use href="#crow" x="260.0" y="158.0"/>
+  <use href="#crow" x="300.0" y="158.0"/>
+  <use href="#crow" x="340.0" y="158.0"/>
+  <use href="#crow" x="380.0" y="158.0"/>
+  <use href="#crow" x="420.0" y="158.0"/>
+  <use href="#crow" x="80.0" y="179.0"/>
+  <use href="#crow" x="120.0" y="179.0"/>
+  <use href="#crow" x="160.0" y="179.0"/>
+  <use href="#crow" x="200.0" y="179.0"/>
+  <use href="#crow" x="240.0" y="179.0"/>
+  <use href="#crow" x="280.0" y="179.0"/>
+  <use href="#crow" x="320.0" y="179.0"/>
+  <use href="#crow" x="360.0" y="179.0"/>
+  <use href="#crow" x="400.0" y="179.0"/>
+  <use href="#crow" x="100.0" y="200.0"/>
+  <use href="#crow" x="140.0" y="200.0"/>
+  <use href="#crow" x="180.0" y="200.0"/>
+  <use href="#crow" x="220.0" y="200.0"/>
+  <use href="#crow" x="260.0" y="200.0"/>
+  <use href="#crow" x="300.0" y="200.0"/>
+  <use href="#crow" x="340.0" y="200.0"/>
+  <use href="#crow" x="380.0" y="200.0"/>
+  <use href="#crow" x="120.0" y="221.0"/>
+  <use href="#crow" x="160.0" y="221.0"/>
+  <use href="#crow" x="200.0" y="221.0"/>
+  <use href="#crow" x="240.0" y="221.0"/>
+  <use href="#crow" x="280.0" y="221.0"/>
+  <use href="#crow" x="320.0" y="221.0"/>
+  <use href="#crow" x="360.0" y="221.0"/>
+  <use href="#crow" x="140.0" y="242.0"/>
+  <use href="#crow" x="180.0" y="242.0"/>
+  <use href="#crow" x="220.0" y="242.0"/>
+  <use href="#crow" x="260.0" y="242.0"/>
+  <use href="#crow" x="300.0" y="242.0"/>
+  <use href="#crow" x="340.0" y="242.0"/>
+  <use href="#crow" x="160.0" y="263.0"/>
+  <use href="#crow" x="200.0" y="263.0"/>
+  <use href="#crow" x="240.0" y="263.0"/>
+  <use href="#crow" x="280.0" y="263.0"/>
+  <use href="#crow" x="320.0" y="263.0"/>
+  <use href="#crow" x="180.0" y="284.0"/>
+  <use href="#crow" x="220.0" y="284.0"/>
+  <use href="#crow" x="260.0" y="284.0"/>
+  <use href="#crow" x="300.0" y="284.0"/>
+  <use href="#crow" x="200.0" y="305.0"/>
+  <use href="#crow" x="240.0" y="305.0"/>
+  <use href="#crow" x="280.0" y="305.0"/>
+</svg>

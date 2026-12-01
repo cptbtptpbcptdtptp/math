@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574 200" width="574" height="200">
+  <rect x="2" y="2" width="570" height="196" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M 42,30 H 108 V 148 H 88 V 104 H 62 V 148 H 42 Z M 62,50 H 88 V 84 H 62 Z" fill="#6EE755" fill-rule="evenodd" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="75.0" y="180" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">A</text>
+  <path d="M 148,30 H 214 V 148 H 148 Z M 168,50 H 194 V 80 H 168 Z M 168,98 H 194 V 128 H 168 Z" fill="#6EE755" fill-rule="evenodd" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="181.0" y="180" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">B</text>
+  <path d="M 254,30 H 320 V 50 H 274 V 128 H 320 V 148 H 254 Z" fill="#6EE755" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="287.0" y="180" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">C</text>
+  <path d="M 360,30 H 426 V 148 H 360 Z M 380,50 H 406 V 128 H 380 Z" fill="#6EE755" fill-rule="evenodd" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="393.0" y="180" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">D</text>
+  <path d="M 466,30 H 532 V 50 H 486 V 79 H 532 V 99 H 486 V 128 H 532 V 148 H 466 Z" fill="#6EE755" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="499.0" y="180" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">E</text>
+</svg>

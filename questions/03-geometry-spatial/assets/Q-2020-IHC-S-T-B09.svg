@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180">
+  <rect x="0.75" y="0.75" width="638.5" height="178.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="28" y="48" width="96" height="54" fill="#4ADE80" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="196.0,41.0 204.2,63.7 228.3,64.5 209.3,79.3 216.0,102.5 196.0,89.0 176.0,102.5 182.7,79.3 163.7,64.5 187.8,63.7" fill="#60A5FA" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="316,38 286,108 346,108" fill="#F472B6" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="434,42 394,108 474,108" fill="#38BDF8" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="528,48 614,48 598,104 512,104" fill="#FB923C" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="76" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E293B">A</text>
+  <text x="196" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E293B">B</text>
+  <text x="316" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E293B">C</text>
+  <text x="434" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E293B">D</text>
+  <text x="563" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1E293B">E</text>
+</svg>

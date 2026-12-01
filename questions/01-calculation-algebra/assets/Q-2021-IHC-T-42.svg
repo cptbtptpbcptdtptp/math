@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect x="0" y="0" width="400" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="76" cy="48" r="16" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+  <path d="M 76 33 Q 79 24 84 26" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="85" cy="30" rx="6" ry="3.2" transform="rotate(-20 85 30)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  <text x="116" y="48" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">+</text>
+  <circle cx="156" cy="48" r="16" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+  <path d="M 156 33 Q 159 24 164 26" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="165" cy="30" rx="6" ry="3.2" transform="rotate(-20 165 30)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  <text x="196" y="48" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">+</text>
+  <circle cx="236" cy="48" r="16" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+  <path d="M 236 33 Q 239 24 244 26" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="245" cy="30" rx="6" ry="3.2" transform="rotate(-20 245 30)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  <text x="278" y="48" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">=</text>
+  <text x="322" y="48" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">15</text>
+  <path d="M 138 96 Q 152 120 174 100 Q 158 110 138 96 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="196" y="106" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">+</text>
+  <circle cx="236" cy="106" r="16" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+  <path d="M 236 91 Q 239 82 244 84" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="245" cy="88" rx="6" ry="3.2" transform="rotate(-20 245 88)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  <text x="278" y="106" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">=</text>
+  <text x="322" y="106" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">21</text>
+  <path d="M 58 154 Q 72 178 94 158 Q 78 168 58 154 Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="116" y="164" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">−</text>
+  <circle cx="156" cy="164" r="16" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+  <path d="M 156 149 Q 159 140 164 142" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="165" cy="146" rx="6" ry="3.2" transform="rotate(-20 165 146)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  <text x="196" y="164" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">−</text>
+  <circle cx="236" cy="164" r="16" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+  <path d="M 236 149 Q 239 140 244 142" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="245" cy="146" rx="6" ry="3.2" transform="rotate(-20 245 146)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  <text x="278" y="164" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">=</text>
+  <ellipse cx="313" cy="164" rx="10" ry="14" fill="#fb923c" stroke="#c2410c" stroke-width="1.5"/>
+  <ellipse cx="331" cy="164" rx="10" ry="14" fill="#fb923c" stroke="#c2410c" stroke-width="1.5"/>
+  <ellipse cx="322" cy="164" rx="10" ry="15" fill="#f97316" stroke="#c2410c" stroke-width="1.6"/>
+  <rect x="319.5" y="144" width="5" height="7" rx="1.5" fill="#15803d"/>
+  <ellipse cx="227" cy="222" rx="10" ry="14" fill="#fb923c" stroke="#c2410c" stroke-width="1.5"/>
+  <ellipse cx="245" cy="222" rx="10" ry="14" fill="#fb923c" stroke="#c2410c" stroke-width="1.5"/>
+  <ellipse cx="236" cy="222" rx="10" ry="15" fill="#f97316" stroke="#c2410c" stroke-width="1.6"/>
+  <rect x="233.5" y="202" width="5" height="7" rx="1.5" fill="#15803d"/>
+  <text x="278" y="222" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">=</text>
+  <text x="322" y="222" text-anchor="middle" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#dc2626">?</text>
+</svg>

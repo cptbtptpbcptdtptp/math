@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180">
+  <rect x="0.75" y="0.75" width="238.5" height="178.5" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="112" y="58" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="800" fill="#0F172A">7</text>
+  <text x="156" y="58" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="800" fill="#0F172A">2</text>
+  <text x="68" y="102" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="800" fill="#0F172A">−</text>
+  <path d="M 112,104.0 C 97.0,93.0 97.0,80.0 105.5,80.0 C 110.0,80.0 112,84.0 112,87.0 C 112,84.0 114.0,80.0 118.5,80.0 C 127.0,80.0 127.0,93.0 112,104.0 Z" fill="#EF4444"/>
+  <path d="M 156,104.0 C 141.0,93.0 141.0,80.0 149.5,80.0 C 154.0,80.0 156,84.0 156,87.0 C 156,84.0 158.0,80.0 162.5,80.0 C 171.0,80.0 171.0,93.0 156,104.0 Z" fill="#EF4444"/>
+  <line x1="50" y1="118" x2="188" y2="118" stroke="#0F172A" stroke-width="3"/>
+  <path d="M 156,158.0 C 141.0,147.0 141.0,134.0 149.5,134.0 C 154.0,134.0 156,138.0 156,141.0 C 156,138.0 158.0,134.0 162.5,134.0 C 171.0,134.0 171.0,147.0 156,158.0 Z" fill="#EF4444"/>
+</svg>

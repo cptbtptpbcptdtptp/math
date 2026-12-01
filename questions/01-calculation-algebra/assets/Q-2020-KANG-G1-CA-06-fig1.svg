@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250">
+  <rect x="0.5" y="0.5" width="639" height="249" rx="12" fill="#ffffff" stroke="#E5E7EB" stroke-width="1"/>
+  <g transform="translate(240, 22)">
+    <rect x="0" y="0" width="160" height="116" fill="#F8FAFC" stroke="#1E293B" stroke-width="2.2"/>
+    <line x1="80" y1="0" x2="80" y2="116" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="0" y1="58" x2="160" y2="58" stroke="#1E293B" stroke-width="1.8"/>
+    <g font-family="sans-serif" font-size="20" font-weight="bold" fill="#1E293B" text-anchor="middle">
+      <text x="40" y="36">8 + 4</text>
+      <text x="120" y="36">19 − 6</text>
+      <text x="40" y="94">20 − 5</text>
+      <text x="120" y="94">6 + 7</text>
+    </g>
+  </g>
+  <line x1="36" y1="158" x2="604" y2="158" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <g transform="translate(56, 178)">
+    <text x="-30" y="32" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(A)</text>
+    <rect x="0" y="0" width="26" height="26" fill="#64748B"/>
+    <rect x="26" y="26" width="26" height="26" fill="#64748B"/>
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="26" y1="0" x2="26" y2="52" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="0" y1="26" x2="52" y2="26" stroke="#1E293B" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(174, 178)">
+    <text x="-30" y="32" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(B)</text>
+    <rect x="26" y="0" width="26" height="26" fill="#64748B"/>
+    <rect x="26" y="26" width="26" height="26" fill="#64748B"/>
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="26" y1="0" x2="26" y2="52" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="0" y1="26" x2="52" y2="26" stroke="#1E293B" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(292, 178)">
+    <text x="-30" y="32" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(C)</text>
+    <rect x="0" y="0" width="26" height="26" fill="#64748B"/>
+    <rect x="26" y="0" width="26" height="26" fill="#64748B"/>
+    <rect x="26" y="26" width="26" height="26" fill="#64748B"/>
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="26" y1="0" x2="26" y2="52" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="0" y1="26" x2="52" y2="26" stroke="#1E293B" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(410, 178)">
+    <text x="-30" y="32" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(D)</text>
+    <rect x="0" y="0" width="26" height="26" fill="#64748B"/>
+    <rect x="26" y="0" width="26" height="26" fill="#64748B"/>
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="26" y1="0" x2="26" y2="52" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="0" y1="26" x2="52" y2="26" stroke="#1E293B" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(528, 178)">
+    <text x="-30" y="32" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111">(E)</text>
+    <rect x="26" y="26" width="26" height="26" fill="#64748B"/>
+    <rect x="0" y="0" width="52" height="52" fill="none" stroke="#1E293B" stroke-width="1.8"/>
+    <line x1="26" y1="0" x2="26" y2="52" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="0" y1="26" x2="52" y2="26" stroke="#1E293B" stroke-width="1.4"/>
+  </g>
+</svg>

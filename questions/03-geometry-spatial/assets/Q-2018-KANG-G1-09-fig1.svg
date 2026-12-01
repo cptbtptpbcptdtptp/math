@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 252" width="700" height="252">
+  <rect x="1" y="1" width="698" height="250" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="22" y="106" font-size="15" font-family="sans-serif" font-weight="bold" fill="#0f172a">(A)</text>
+  <line x1="56" y1="36" x2="150" y2="36" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="56" y1="36" x2="150" y2="36" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(87.3,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(118.7,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="56" y1="66" x2="214" y2="66" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="56" y1="66" x2="214" y2="66" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(135.0,66)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="56" y1="96" x2="182" y2="96" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="56" y1="96" x2="182" y2="96" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(87.5,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(119.0,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(150.5,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="250" y="106" font-size="15" font-family="sans-serif" font-weight="bold" fill="#0f172a">(B)</text>
+  <line x1="284" y1="36" x2="410" y2="36" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="284" y1="36" x2="410" y2="36" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(326.0,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(368.0,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="284" y1="66" x2="442" y2="66" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="284" y1="66" x2="442" y2="66" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(363.0,66)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="284" y1="96" x2="378" y2="96" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="284" y1="96" x2="378" y2="96" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(307.5,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(331.0,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(354.5,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="478" y="106" font-size="15" font-family="sans-serif" font-weight="bold" fill="#0f172a">(C)</text>
+  <line x1="512" y1="36" x2="670" y2="36" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="512" y1="36" x2="670" y2="36" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(551.5,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(591.0,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(630.5,36)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="512" y1="66" x2="638" y2="66" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="512" y1="66" x2="638" y2="66" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(554.0,66)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(596.0,66)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="512" y1="96" x2="606" y2="96" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="512" y1="96" x2="606" y2="96" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(559.0,96)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="130" y="222" font-size="15" font-family="sans-serif" font-weight="bold" fill="#0f172a">(D)</text>
+  <line x1="164" y1="152" x2="322" y2="152" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="164" y1="152" x2="322" y2="152" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(216.7,152)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(269.3,152)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="164" y1="182" x2="290" y2="182" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="164" y1="182" x2="290" y2="182" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(227.0,182)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="164" y1="212" x2="258" y2="212" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="164" y1="212" x2="258" y2="212" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(187.5,212)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(211.0,212)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(234.5,212)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="370" y="222" font-size="15" font-family="sans-serif" font-weight="bold" fill="#0f172a">(E)</text>
+  <line x1="404" y1="152" x2="530" y2="152" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="404" y1="152" x2="530" y2="152" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(446.0,152)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(488.0,152)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="404" y1="182" x2="498" y2="182" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="404" y1="182" x2="498" y2="182" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(451.0,182)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <line x1="404" y1="212" x2="562" y2="212" stroke="#b0895a" stroke-width="6.5" stroke-linecap="round"/>
+  <line x1="404" y1="212" x2="562" y2="212" stroke="#d6b68c" stroke-width="2.2" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <g transform="translate(443.5,212)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(483.0,212)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(522.5,212)">
+    <ellipse cx="0" cy="0" rx="8.5" ry="6.2" fill="#9c7244" stroke="#6b4b28" stroke-width="1.4"/>
+    <path d="M-5,-3 Q0,4 5,-3 M-4,3 Q0,-3 4,3" fill="none" stroke="#e6cca8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+</svg>

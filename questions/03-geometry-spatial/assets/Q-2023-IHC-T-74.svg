@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 128" width="590" height="128">
+<rect x="1" y="1" width="588" height="126" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="24" y="32" width="32" height="50" rx="4" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+<rect x="24" y="37" width="32" height="6" fill="#FACC15"/>
+<rect x="24" y="71" width="32" height="6" fill="#FACC15"/>
+<ellipse cx="40" cy="32" rx="16" ry="4.5" fill="#FACC15" stroke="#7F1D1D" stroke-width="1.6"/>
+<path d="M 56 76 L 102 76" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="52" y="110" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">A</text>
+<rect x="138" y="32" width="32" height="50" rx="4" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+<rect x="138" y="37" width="32" height="6" fill="#FACC15"/>
+<rect x="138" y="71" width="32" height="6" fill="#FACC15"/>
+<ellipse cx="154" cy="32" rx="16" ry="4.5" fill="#FACC15" stroke="#7F1D1D" stroke-width="1.6"/>
+<path d="M 170 76 Q 182 64 194 76 Q 206 52 216 58" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166" y="110" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">B</text>
+<rect x="252" y="32" width="32" height="50" rx="4" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+<rect x="252" y="37" width="32" height="6" fill="#FACC15"/>
+<rect x="252" y="71" width="32" height="6" fill="#FACC15"/>
+<ellipse cx="268" cy="32" rx="16" ry="4.5" fill="#FACC15" stroke="#7F1D1D" stroke-width="1.6"/>
+<path d="M 284 76 L 318 76 L 300 66 L 330 71" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280" y="110" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">C</text>
+<rect x="366" y="32" width="32" height="50" rx="4" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+<rect x="366" y="37" width="32" height="6" fill="#FACC15"/>
+<rect x="366" y="71" width="32" height="6" fill="#FACC15"/>
+<ellipse cx="382" cy="32" rx="16" ry="4.5" fill="#FACC15" stroke="#7F1D1D" stroke-width="1.6"/>
+<path d="M 398 76 L 414 76 L 424 60 L 434 76 L 444 76" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394" y="110" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">D</text>
+<rect x="480" y="32" width="32" height="50" rx="4" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.8"/>
+<rect x="480" y="37" width="32" height="6" fill="#FACC15"/>
+<rect x="480" y="71" width="32" height="6" fill="#FACC15"/>
+<ellipse cx="496" cy="32" rx="16" ry="4.5" fill="#FACC15" stroke="#7F1D1D" stroke-width="1.6"/>
+<path d="M 512 76 L 528 76 L 528 64 L 542 64 L 542 76 L 558 76" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="508" y="110" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0F172A">E</text>
+</svg>

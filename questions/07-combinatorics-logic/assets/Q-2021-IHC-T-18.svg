@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 265" width="620" height="265">
+  <rect x="0" y="0" width="620" height="265" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="62,154 158,154 174,224 46,224" fill="#ef4444" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="100" y="138" width="20" height="16" fill="#94a3b8" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M 50 112 L 170 112 L 156 138 L 64 138 Z" fill="#fbbf24" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="110" cy="189" r="28" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="110.0" y1="166.0" x2="110.0" y2="161.0" stroke="#475569" stroke-width="1.5"/>
+  <line x1="128.0" y1="174.7" x2="131.9" y2="171.5" stroke="#475569" stroke-width="1.5"/>
+  <line x1="132.4" y1="194.1" x2="137.3" y2="195.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="120.0" y1="209.7" x2="122.1" y2="214.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="100.0" y1="209.7" x2="97.9" y2="214.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="87.6" y1="194.1" x2="82.7" y2="195.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="92.0" y1="174.7" x2="88.1" y2="171.5" stroke="#475569" stroke-width="1.5"/>
+  <line x1="110" y1="189" x2="126.4" y2="175.9" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="110" cy="189" r="3.5" fill="#1e293b"/>
+  <path d="M 76 112 C 70 84, 86 66, 100 60 L 92 48 C 100 44, 120 44, 128 48 L 120 60 C 134 66, 150 84, 144 112 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <ellipse cx="102.8" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="117.1" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <text x="110" y="30" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#475569">内有 2 枚硬币</text>
+  <text x="110" y="248" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">袋①：10克</text>
+  <polygon points="262,154 358,154 374,224 246,224" fill="#ef4444" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="300" y="138" width="20" height="16" fill="#94a3b8" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M 250 112 L 370 112 L 356 138 L 264 138 Z" fill="#fbbf24" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="310" cy="189" r="28" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="310.0" y1="166.0" x2="310.0" y2="161.0" stroke="#475569" stroke-width="1.5"/>
+  <line x1="328.0" y1="174.7" x2="331.9" y2="171.5" stroke="#475569" stroke-width="1.5"/>
+  <line x1="332.4" y1="194.1" x2="337.3" y2="195.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="320.0" y1="209.7" x2="322.1" y2="214.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="300.0" y1="209.7" x2="297.9" y2="214.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="287.6" y1="194.1" x2="282.7" y2="195.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="292.0" y1="174.7" x2="288.1" y2="171.5" stroke="#475569" stroke-width="1.5"/>
+  <line x1="310" y1="189" x2="330.8" y2="186.2" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="310" cy="189" r="3.5" fill="#1e293b"/>
+  <path d="M 276 112 C 270 84, 286 66, 300 60 L 292 48 C 300 44, 320 44, 328 48 L 320 60 C 334 66, 350 84, 344 112 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <ellipse cx="295.7" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="310.0" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="324.3" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <text x="310" y="30" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#475569">内有 3 枚硬币</text>
+  <text x="310" y="248" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">袋②：16克</text>
+  <polygon points="462,154 558,154 574,224 446,224" fill="#ef4444" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="500" y="138" width="20" height="16" fill="#94a3b8" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M 450 112 L 570 112 L 556 138 L 464 138 Z" fill="#fbbf24" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="510" cy="189" r="28" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="510.0" y1="166.0" x2="510.0" y2="161.0" stroke="#475569" stroke-width="1.5"/>
+  <line x1="528.0" y1="174.7" x2="531.9" y2="171.5" stroke="#475569" stroke-width="1.5"/>
+  <line x1="532.4" y1="194.1" x2="537.3" y2="195.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="520.0" y1="209.7" x2="522.1" y2="214.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="500.0" y1="209.7" x2="497.9" y2="214.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="487.6" y1="194.1" x2="482.7" y2="195.2" stroke="#475569" stroke-width="1.5"/>
+  <line x1="492.0" y1="174.7" x2="488.1" y2="171.5" stroke="#475569" stroke-width="1.5"/>
+  <line x1="510" y1="189" x2="530.5" y2="193.7" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="510" cy="189" r="3.5" fill="#1e293b"/>
+  <path d="M 476 112 C 470 84, 486 66, 500 60 L 492 48 C 500 44, 520 44, 528 48 L 520 60 C 534 66, 550 84, 544 112 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <ellipse cx="488.6" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="502.9" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="517.1" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="531.5" cy="96" rx="7.5" ry="12" fill="#fde047" stroke="#b45309" stroke-width="1.8"/>
+  <text x="510" y="30" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#475569">内有 4 枚硬币</text>
+  <text x="510" y="248" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">袋③：20克</text>
+</svg>

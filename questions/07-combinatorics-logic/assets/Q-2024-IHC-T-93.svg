@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 558 140" width="558" height="140">
+  <rect x="0" y="0" width="558" height="140" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="34" y="24" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="34" y="70" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="64" y="48" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">4</text>
+  <text x="64" y="94" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">5</text>
+  <rect x="120" y="24" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="120" y="70" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="150" y="48" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">6</text>
+  <text x="150" y="94" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">9</text>
+  <rect x="206" y="24" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="206" y="70" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="236" y="48" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">9</text>
+  <text x="236" y="94" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">15</text>
+  <rect x="292" y="24" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="292" y="70" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="322" y="48" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">13</text>
+  <text x="322" y="94" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">23</text>
+  <rect x="378" y="24" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="378" y="70" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="408" y="48" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#dc2626" font-family="Arial, sans-serif">A</text>
+  <text x="408" y="94" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#dc2626" font-family="Arial, sans-serif">B</text>
+  <rect x="464" y="24" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="464" y="70" width="60" height="46" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="494" y="48" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">24</text>
+  <text x="494" y="94" text-anchor="middle" dominant-baseline="central" font-size="24" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">45</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="718" height="258" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="360" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">停车场双排停车示意图（共 13 个车位）</text>
+  <rect x="26" y="48" width="668" height="184" rx="12" fill="#94A3B8" stroke="#4D7C0F" stroke-width="6"/>
+  <line x1="48" y1="58" x2="48" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="96" y1="58" x2="96" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="144" y1="58" x2="144" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="192" y1="58" x2="192" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="240" y1="58" x2="240" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="288" y1="58" x2="288" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="336" y1="58" x2="336" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="384" y1="58" x2="384" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="432" y1="58" x2="432" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="480" y1="58" x2="480" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="528" y1="58" x2="528" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="576" y1="58" x2="576" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="624" y1="58" x2="624" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <line x1="672" y1="58" x2="672" y2="148" stroke="#F8FAFC" stroke-width="2"/>
+  <rect x="54" y="64" width="36" height="74" rx="8" fill="#0F766E" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="59" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="59" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="72" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">A</text>
+  <rect x="102" y="64" width="36" height="74" rx="8" fill="#B91C1C" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="107" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="107" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="120" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">B</text>
+  <rect x="150" y="64" width="36" height="74" rx="8" fill="#B91C1C" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="155" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="155" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="168" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">C</text>
+  <rect x="198" y="64" width="36" height="74" rx="8" fill="#0F766E" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="203" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="203" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="216" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">D</text>
+  <rect x="246" y="64" width="36" height="74" rx="8" fill="#312E81" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="251" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="251" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="264" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">E</text>
+  <rect x="294" y="64" width="36" height="74" rx="8" fill="#B91C1C" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="299" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="299" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="312" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">F</text>
+  <rect x="342" y="64" width="36" height="74" rx="8" fill="#0F766E" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="347" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="347" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="360" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">G</text>
+  <rect x="390" y="64" width="36" height="74" rx="8" fill="#312E81" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="395" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="395" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="408" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">H</text>
+  <rect x="438" y="64" width="36" height="74" rx="8" fill="#312E81" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="443" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="443" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="456" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">I</text>
+  <rect x="486" y="64" width="36" height="74" rx="8" fill="#0F766E" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="491" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="491" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="504" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">J</text>
+  <rect x="534" y="64" width="36" height="74" rx="8" fill="#B91C1C" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="539" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="539" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="552" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">K</text>
+  <rect x="582" y="64" width="36" height="74" rx="8" fill="#B91C1C" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="587" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="587" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="600" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">L</text>
+  <rect x="630" y="64" width="36" height="74" rx="8" fill="#B91C1C" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="635" y="74" width="26" height="12" rx="3" fill="#CBD5E1"/>
+  <rect x="635" y="118" width="26" height="10" rx="3" fill="#CBD5E1"/>
+  <text x="648" y="108" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">Q</text>
+  <rect x="100" y="172" width="88" height="38" rx="9" fill="#312E81" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="110" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <rect x="166" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <text x="144.0" y="197" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">P</text>
+  <rect x="292" y="172" width="88" height="38" rx="9" fill="#B91C1C" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="302" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <rect x="358" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <text x="336.0" y="197" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">O</text>
+  <rect x="388" y="172" width="88" height="38" rx="9" fill="#312E81" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="398" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <rect x="454" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <text x="432.0" y="197" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">N</text>
+  <rect x="532" y="172" width="88" height="38" rx="9" fill="#0F766E" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="542" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <rect x="598" y="177" width="12" height="28" rx="3" fill="#CBD5E1"/>
+  <text x="576.0" y="197" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">M</text>
+  <text x="360" y="250" text-anchor="middle" font-size="12" fill="#475569">提示：每辆横向停放的挡路车（P、O、N、M）长度恰好占 2 个车位宽度，只能在车道内左右移动。</text>
+</svg>

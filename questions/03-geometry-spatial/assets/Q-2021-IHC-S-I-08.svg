@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 494" width="600" height="494" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif">
+  <rect x="1" y="1" width="598" height="492" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="237" y="22" width="126" height="126" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="279" y1="22" x2="279" y2="148" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="237" y1="64" x2="363" y2="64" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="321" y1="22" x2="321" y2="148" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="237" y1="106" x2="363" y2="106" stroke="#1E293B" stroke-width="1.3"/>
+  <circle cx="258.0" cy="43.0" r="14.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="258.0" cy="43.0" r="5.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <g transform="translate(342.0,43.0) rotate(38)">
+    <rect x="-9.2" y="-13.0" width="18.5" height="26.0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="-3.1" y1="-13.0" x2="-3.1" y2="13.0" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="3.1" y1="-13.0" x2="3.1" y2="13.0" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+  <polygon points="293.3,74.9 316.8,74.9 306.7,95.1 283.2,95.1" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="305.0" y1="74.9" x2="295.0" y2="95.1" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="288.2" y1="85.0" x2="311.8" y2="85.0" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="342.0" cy="127.0" r="14.7" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="342.0" cy="127.0" r="5.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="36" y1="168" x2="564" y2="168" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <rect x="52" y="188" width="108" height="108" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="88" y1="188" x2="88" y2="296" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="52" y1="224" x2="160" y2="224" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="124" y1="188" x2="124" y2="296" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="52" y1="260" x2="160" y2="260" stroke="#1E293B" stroke-width="1.3"/>
+  <circle cx="70.0" cy="206.0" r="12.6" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="70.0" cy="206.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <g transform="translate(142.0,206.0) rotate(-38)">
+    <rect x="-7.9" y="-11.2" width="15.8" height="22.3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="-2.6" y1="-11.2" x2="-2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="2.6" y1="-11.2" x2="2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+  <polygon points="91.6,233.4 111.8,233.4 120.4,250.6 100.2,250.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="101.7" y1="233.4" x2="110.3" y2="250.6" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="95.9" y1="242.0" x2="116.1" y2="242.0" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="142.0" cy="278.0" r="12.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="142.0" cy="278.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="106.0" y="320.0" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">A.</text>
+  <rect x="246" y="188" width="108" height="108" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="282" y1="188" x2="282" y2="296" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="246" y1="224" x2="354" y2="224" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="318" y1="188" x2="318" y2="296" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="246" y1="260" x2="354" y2="260" stroke="#1E293B" stroke-width="1.3"/>
+  <circle cx="264.0" cy="206.0" r="12.6" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="264.0" cy="206.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <g transform="translate(264.0,278.0) rotate(-38)">
+    <rect x="-7.9" y="-11.2" width="15.8" height="22.3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="-2.6" y1="-11.2" x2="-2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="2.6" y1="-11.2" x2="2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+  <polygon points="285.6,233.4 305.8,233.4 314.4,250.6 294.2,250.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="295.7" y1="233.4" x2="304.3" y2="250.6" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="289.9" y1="242.0" x2="310.1" y2="242.0" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="336.0" cy="278.0" r="12.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="336.0" cy="278.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="300.0" y="320.0" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">B.</text>
+  <rect x="440" y="188" width="108" height="108" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="476" y1="188" x2="476" y2="296" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="440" y1="224" x2="548" y2="224" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="512" y1="188" x2="512" y2="296" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="440" y1="260" x2="548" y2="260" stroke="#1E293B" stroke-width="1.3"/>
+  <circle cx="458.0" cy="206.0" r="12.6" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="458.0" cy="206.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <g transform="translate(458.0,278.0) rotate(38)">
+    <rect x="-7.9" y="-11.2" width="15.8" height="22.3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="-2.6" y1="-11.2" x2="-2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="2.6" y1="-11.2" x2="2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+  <polygon points="488.2,233.4 508.4,233.4 499.8,250.6 479.6,250.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="498.3" y1="233.4" x2="489.7" y2="250.6" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="483.9" y1="242.0" x2="504.1" y2="242.0" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="530.0" cy="278.0" r="12.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="530.0" cy="278.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="494.0" y="320.0" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">C.</text>
+  <rect x="148" y="344" width="108" height="108" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="184" y1="344" x2="184" y2="452" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="148" y1="380" x2="256" y2="380" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="220" y1="344" x2="220" y2="452" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="148" y1="416" x2="256" y2="416" stroke="#1E293B" stroke-width="1.3"/>
+  <circle cx="166.0" cy="362.0" r="12.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="166.0" cy="362.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <g transform="translate(166.0,434.0) rotate(-38)">
+    <rect x="-7.9" y="-11.2" width="15.8" height="22.3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="-2.6" y1="-11.2" x2="-2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="2.6" y1="-11.2" x2="2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+  <polygon points="196.2,389.4 216.4,389.4 207.8,406.6 187.6,406.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="206.3" y1="389.4" x2="197.7" y2="406.6" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="191.9" y1="398.0" x2="212.1" y2="398.0" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="238.0" cy="434.0" r="12.6" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="238.0" cy="434.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="202.0" y="476.0" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">D.</text>
+  <rect x="344" y="344" width="108" height="108" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="380" y1="344" x2="380" y2="452" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="344" y1="380" x2="452" y2="380" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="416" y1="344" x2="416" y2="452" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="344" y1="416" x2="452" y2="416" stroke="#1E293B" stroke-width="1.3"/>
+  <circle cx="362.0" cy="362.0" r="12.6" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="362.0" cy="362.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <g transform="translate(434.0,362.0) rotate(-38)">
+    <rect x="-7.9" y="-11.2" width="15.8" height="22.3" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+    <line x1="-2.6" y1="-11.2" x2="-2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="2.6" y1="-11.2" x2="2.6" y2="11.2" stroke="#1E293B" stroke-width="1.2"/>
+  </g>
+  <polygon points="392.2,389.4 412.4,389.4 403.8,406.6 383.6,406.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="402.3" y1="389.4" x2="393.7" y2="406.6" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="387.9" y1="398.0" x2="408.1" y2="398.0" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="434.0" cy="434.0" r="12.6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="434.0" cy="434.0" r="4.7" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+  <text x="398.0" y="476.0" text-anchor="middle" font-size="18" font-weight="700" fill="#1E293B">E.</text>
+</svg>

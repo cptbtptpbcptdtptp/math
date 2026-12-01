@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" width="640" height="195">
+  <rect x="0" y="0" width="640" height="195" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="38.0" y1="132.0" x2="83.0" y2="132.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="83.0" cy="132.0" r="3.4" fill="#dc2626"/>
+  <line x1="38.0" y1="78.0" x2="83.0" y2="78.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="83.0" cy="78.0" r="3.4" fill="#dc2626"/>
+  <line x1="63.1" y1="37.4" x2="85.4" y2="73.7" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="85.4" cy="73.7" r="3.4" fill="#dc2626"/>
+  <line x1="36.1" y1="74.6" x2="58.4" y2="38.3" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="58.4" cy="38.3" r="3.4" fill="#dc2626"/>
+  <line x1="34.0" y1="128.0" x2="34.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="34.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <line x1="88.0" y1="128.0" x2="88.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="88.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <text x="61.0" y="160" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(1)</text>
+  <line x1="146.0" y1="132.0" x2="191.0" y2="132.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="191.0" cy="132.0" r="3.4" fill="#dc2626"/>
+  <line x1="146.0" y1="78.0" x2="191.0" y2="78.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="191.0" cy="78.0" r="3.4" fill="#dc2626"/>
+  <line x1="171.1" y1="37.4" x2="193.4" y2="73.7" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="193.4" cy="73.7" r="3.4" fill="#dc2626"/>
+  <line x1="200.0" y1="132.0" x2="245.0" y2="132.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="245.0" cy="132.0" r="3.4" fill="#dc2626"/>
+  <line x1="200.0" y1="78.0" x2="245.0" y2="78.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="245.0" cy="78.0" r="3.4" fill="#dc2626"/>
+  <line x1="225.1" y1="37.4" x2="247.4" y2="73.7" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="247.4" cy="73.7" r="3.4" fill="#dc2626"/>
+  <line x1="144.1" y1="74.6" x2="166.4" y2="38.3" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="166.4" cy="38.3" r="3.4" fill="#dc2626"/>
+  <line x1="173.0" y1="34.0" x2="218.0" y2="34.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="218.0" cy="34.0" r="3.4" fill="#dc2626"/>
+  <line x1="142.0" y1="128.0" x2="142.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="142.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <line x1="196.0" y1="128.0" x2="196.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="196.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <line x1="250.0" y1="128.0" x2="250.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="250.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <text x="196.0" y="160" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(2)</text>
+  <line x1="310.0" y1="132.0" x2="355.0" y2="132.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="355.0" cy="132.0" r="3.4" fill="#dc2626"/>
+  <line x1="310.0" y1="78.0" x2="355.0" y2="78.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="355.0" cy="78.0" r="3.4" fill="#dc2626"/>
+  <line x1="335.1" y1="37.4" x2="357.4" y2="73.7" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="357.4" cy="73.7" r="3.4" fill="#dc2626"/>
+  <line x1="364.0" y1="132.0" x2="409.0" y2="132.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="409.0" cy="132.0" r="3.4" fill="#dc2626"/>
+  <line x1="364.0" y1="78.0" x2="409.0" y2="78.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="409.0" cy="78.0" r="3.4" fill="#dc2626"/>
+  <line x1="389.1" y1="37.4" x2="411.4" y2="73.7" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="411.4" cy="73.7" r="3.4" fill="#dc2626"/>
+  <line x1="418.0" y1="132.0" x2="463.0" y2="132.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="463.0" cy="132.0" r="3.4" fill="#dc2626"/>
+  <line x1="418.0" y1="78.0" x2="463.0" y2="78.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="463.0" cy="78.0" r="3.4" fill="#dc2626"/>
+  <line x1="443.1" y1="37.4" x2="465.4" y2="73.7" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="465.4" cy="73.7" r="3.4" fill="#dc2626"/>
+  <line x1="308.1" y1="74.6" x2="330.4" y2="38.3" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="330.4" cy="38.3" r="3.4" fill="#dc2626"/>
+  <line x1="337.0" y1="34.0" x2="382.0" y2="34.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="382.0" cy="34.0" r="3.4" fill="#dc2626"/>
+  <line x1="391.0" y1="34.0" x2="436.0" y2="34.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="436.0" cy="34.0" r="3.4" fill="#dc2626"/>
+  <line x1="306.0" y1="128.0" x2="306.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="306.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <line x1="360.0" y1="128.0" x2="360.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="360.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <line x1="414.0" y1="128.0" x2="414.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="414.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <line x1="468.0" y1="128.0" x2="468.0" y2="83.0" stroke="#eab308" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="468.0" cy="83.0" r="3.4" fill="#dc2626"/>
+  <text x="387.0" y="160" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(3)</text>
+  <text x="546" y="100" text-anchor="middle" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#475569">……</text>
+</svg>

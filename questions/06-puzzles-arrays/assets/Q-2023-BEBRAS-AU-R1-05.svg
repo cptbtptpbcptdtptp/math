@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 254" width="680" height="254">
+  <rect x="2" y="2" width="676" height="250" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="340" y="32" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">4 个机器人的涂色规律（同部位颜色互不相同）</text>
+  <path d="M 84 82 A 12 10 0 0 1 108 82 Z" fill="#22C55E" stroke="#15803D" stroke-width="1.6"/>
+  <path d="M 70 112 L 70 100 A 26 20 0 0 1 122 100 L 122 112 Z" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.8"/>
+  <circle cx="87" cy="100" r="2.6" fill="#0F172A"/>
+  <circle cx="105" cy="100" r="2.6" fill="#0F172A"/>
+  <path d="M 92 106 Q 96 110 100 106" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="54" y="116" width="13" height="30" rx="6.5" transform="rotate(14 61 131)" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <rect x="125" y="116" width="13" height="30" rx="6.5" transform="rotate(-14 131 131)" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <rect x="69" y="114" width="54" height="44" rx="14" fill="#22C55E" stroke="#15803D" stroke-width="1.8"/>
+  <rect x="76" y="156" width="15" height="22" rx="6" fill="#EF4444" stroke="#991B1B" stroke-width="1.6"/>
+  <rect x="101" y="156" width="15" height="22" rx="6" fill="#EF4444" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="96" y="200" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">1 号机器人</text>
+  <path d="M 240 82 A 12 10 0 0 1 264 82 Z" fill="#EF4444" stroke="#991B1B" stroke-width="1.6"/>
+  <path d="M 226 112 L 226 100 A 26 20 0 0 1 278 100 L 278 112 Z" fill="#FACC15" stroke="#A16207" stroke-width="1.8"/>
+  <circle cx="243" cy="100" r="2.6" fill="#0F172A"/>
+  <circle cx="261" cy="100" r="2.6" fill="#0F172A"/>
+  <path d="M 248 106 Q 252 110 256 106" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="210" y="116" width="13" height="30" rx="6.5" transform="rotate(14 217 131)" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.6"/>
+  <rect x="281" y="116" width="13" height="30" rx="6.5" transform="rotate(-14 287 131)" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.6"/>
+  <rect x="225" y="114" width="54" height="44" rx="14" fill="#EF4444" stroke="#991B1B" stroke-width="1.8"/>
+  <rect x="232" y="156" width="15" height="22" rx="6" fill="#22C55E" stroke="#15803D" stroke-width="1.6"/>
+  <rect x="257" y="156" width="15" height="22" rx="6" fill="#22C55E" stroke="#15803D" stroke-width="1.6"/>
+  <text x="252" y="200" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">2 号机器人</text>
+  <path d="M 396 82 A 12 10 0 0 1 420 82 Z" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.6"/>
+  <path d="M 382 112 L 382 100 A 26 20 0 0 1 434 100 L 434 112 Z" fill="#EF4444" stroke="#991B1B" stroke-width="1.8"/>
+  <circle cx="399" cy="100" r="2.6" fill="#0F172A"/>
+  <circle cx="417" cy="100" r="2.6" fill="#0F172A"/>
+  <path d="M 404 106 Q 408 110 412 106" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="366" y="116" width="13" height="30" rx="6.5" transform="rotate(14 373 131)" fill="#22C55E" stroke="#15803D" stroke-width="1.6"/>
+  <rect x="437" y="116" width="13" height="30" rx="6.5" transform="rotate(-14 443 131)" fill="#22C55E" stroke="#15803D" stroke-width="1.6"/>
+  <rect x="381" y="114" width="54" height="44" rx="14" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.8"/>
+  <rect x="388" y="156" width="15" height="22" rx="6" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <rect x="413" y="156" width="15" height="22" rx="6" fill="#FACC15" stroke="#A16207" stroke-width="1.6"/>
+  <text x="408" y="200" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">3 号机器人</text>
+  <path d="M 562 82 A 12 10 0 0 1 586 82 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+  <path d="M 548 112 L 548 100 A 26 20 0 0 1 600 100 L 600 112 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="1.8"/>
+  <circle cx="565" cy="100" r="2.6" fill="#0F172A"/>
+  <circle cx="583" cy="100" r="2.6" fill="#0F172A"/>
+  <path d="M 570 106 Q 574 110 578 106" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="532" y="116" width="13" height="30" rx="6.5" transform="rotate(14 539 131)" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="603" y="116" width="13" height="30" rx="6.5" transform="rotate(-14 609 131)" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="547" y="114" width="54" height="44" rx="14" fill="#E2E8F0" stroke="#64748B" stroke-width="1.8"/>
+  <rect x="554" y="156" width="15" height="22" rx="6" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+  <rect x="579" y="156" width="15" height="22" rx="6" fill="#E2E8F0" stroke="#64748B" stroke-width="1.6"/>
+  <text x="574" y="200" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1E293B">4 号机器人 (？)</text>
+  <text x="574" y="142" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="800" fill="#475569">?</text>
+  <text x="340" y="232" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#475569">颜色库：红、蓝、绿、黄 ｜ 五个部位：帽子、脸部、双臂、身体、双腿</text>
+</svg>

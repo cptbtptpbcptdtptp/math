@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 488" width="700" height="488">
+  <rect x="2" y="2" width="696" height="484" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="350" y="26" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">示例：从橙圈起点按 5 个箭头画出的图形</text>
+  <circle cx="95" cy="78" r="15" fill="#334155"/><line x1="95.0" y1="85.0" x2="95.0" y2="77.0" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="95.0,70.0 98.8,77.0 91.2,77.0" fill="#fb923c"/>
+  <circle cx="133" cy="78" r="15" fill="#334155"/><line x1="128.1" y1="73.1" x2="133.7" y2="78.7" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="138.7,83.7 131.0,81.4 136.4,76.0" fill="#fb923c"/>
+  <circle cx="171" cy="78" r="15" fill="#334155"/><line x1="166.1" y1="73.1" x2="171.7" y2="78.7" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="176.7,83.7 169.0,81.4 174.4,76.0" fill="#fb923c"/>
+  <circle cx="209" cy="78" r="15" fill="#334155"/><line x1="209.0" y1="85.0" x2="209.0" y2="77.0" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="209.0,70.0 212.8,77.0 205.2,77.0" fill="#fb923c"/>
+  <circle cx="247" cy="78" r="15" fill="#334155"/><line x1="247.0" y1="85.0" x2="247.0" y2="77.0" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="247.0,70.0 250.8,77.0 243.2,77.0" fill="#fb923c"/>
+  <circle cx="285" cy="78" r="15" fill="#16a34a"/><polygon points="281,71 293,78 281,85" fill="#ffffff"/>
+  <line x1="316.0" y1="78.0" x2="352.0" y2="78.0" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/><polygon points="360.0,78.0 352.0,82.4 352.0,73.6" fill="#64748b"/>
+<circle cx="410" cy="42" r="3.2" fill="#475569"/>
+  <circle cx="432" cy="42" r="3.2" fill="#475569"/>
+  <circle cx="454" cy="42" r="3.2" fill="#475569"/>
+  <circle cx="476" cy="42" r="3.2" fill="#475569"/>
+  <circle cx="498" cy="42" r="3.2" fill="#475569"/>
+  <circle cx="410" cy="64" r="3.2" fill="#475569"/>
+  <circle cx="432" cy="64" r="3.2" fill="#475569"/>
+  <circle cx="454" cy="64" r="3.2" fill="#475569"/>
+  <circle cx="476" cy="64" r="3.2" fill="#475569"/>
+  <circle cx="498" cy="64" r="3.2" fill="#475569"/>
+  <circle cx="410" cy="86" r="3.2" fill="#475569"/>
+  <circle cx="432" cy="86" r="3.2" fill="#475569"/>
+  <circle cx="454" cy="86" r="3.2" fill="#475569"/>
+  <circle cx="476" cy="86" r="3.2" fill="#475569"/>
+  <circle cx="498" cy="86" r="3.2" fill="#475569"/>
+  <circle cx="410" cy="108" r="3.2" fill="#475569"/>
+  <circle cx="432" cy="108" r="3.2" fill="#475569"/>
+  <circle cx="454" cy="108" r="3.2" fill="#475569"/>
+  <circle cx="476" cy="108" r="3.2" fill="#475569"/>
+  <circle cx="498" cy="108" r="3.2" fill="#475569"/>
+  <circle cx="410" cy="130" r="3.2" fill="#475569"/>
+  <circle cx="432" cy="130" r="3.2" fill="#475569"/>
+  <circle cx="454" cy="130" r="3.2" fill="#475569"/>
+  <circle cx="476" cy="130" r="3.2" fill="#475569"/>
+  <circle cx="498" cy="130" r="3.2" fill="#475569"/>
+  <circle cx="432" cy="86" r="9" fill="none" stroke="#f97316" stroke-width="3"/>
+  <line x1="432.0" y1="86.0" x2="432.0" y2="71.0" stroke="#f97316" stroke-width="2.8" stroke-linecap="round"/><polygon points="432.0,64.0 435.9,71.0 428.1,71.0" fill="#f97316"/>
+  <line x1="432.0" y1="64.0" x2="449.1" y2="81.1" stroke="#f97316" stroke-width="2.8" stroke-linecap="round"/><polygon points="454.0,86.0 446.3,83.8 451.8,78.3" fill="#f97316"/>
+  <line x1="454.0" y1="86.0" x2="471.1" y2="103.1" stroke="#f97316" stroke-width="2.8" stroke-linecap="round"/><polygon points="476.0,108.0 468.3,105.8 473.8,100.3" fill="#f97316"/>
+  <line x1="476.0" y1="108.0" x2="476.0" y2="93.0" stroke="#f97316" stroke-width="2.8" stroke-linecap="round"/><polygon points="476.0,86.0 479.9,93.0 472.1,93.0" fill="#f97316"/>
+  <line x1="476.0" y1="86.0" x2="476.0" y2="71.0" stroke="#f97316" stroke-width="2.8" stroke-linecap="round"/><polygon points="476.0,64.0 479.9,71.0 472.1,71.0" fill="#f97316"/>
+  <line x1="24" y1="146" x2="676" y2="146" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="6,5"/>
+  <text x="350" y="170" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f766e">题目：从下方点阵的橙圈出发，依次按下这 10 个方向键，会画出哪一幅图？</text>
+  <circle cx="56" cy="226" r="14" fill="#334155"/><line x1="51.1" y1="221.1" x2="56.7" y2="226.7" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="61.7,231.7 54.0,229.4 59.4,224.0" fill="#fb923c"/>
+  <circle cx="92" cy="226" r="14" fill="#334155"/><line x1="87.1" y1="221.1" x2="92.7" y2="226.7" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="97.7,231.7 90.0,229.4 95.4,224.0" fill="#fb923c"/>
+  <circle cx="128" cy="226" r="14" fill="#334155"/><line x1="123.1" y1="230.9" x2="128.7" y2="225.3" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="133.7,220.3 131.4,228.0 126.0,222.6" fill="#fb923c"/>
+  <circle cx="164" cy="226" r="14" fill="#334155"/><line x1="159.1" y1="230.9" x2="164.7" y2="225.3" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="169.7,220.3 167.4,228.0 162.0,222.6" fill="#fb923c"/>
+  <circle cx="200" cy="226" r="14" fill="#334155"/><line x1="200.0" y1="233.0" x2="200.0" y2="225.0" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="200.0,218.0 203.8,225.0 196.2,225.0" fill="#fb923c"/>
+  <circle cx="236" cy="226" r="14" fill="#334155"/><line x1="240.9" y1="230.9" x2="235.3" y2="225.3" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="230.3,220.3 238.0,222.6 232.6,228.0" fill="#fb923c"/>
+  <circle cx="272" cy="226" r="14" fill="#334155"/><line x1="276.9" y1="221.1" x2="271.3" y2="226.7" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="266.3,231.7 268.6,224.0 274.0,229.4" fill="#fb923c"/>
+  <circle cx="308" cy="226" r="14" fill="#334155"/><line x1="312.9" y1="230.9" x2="307.3" y2="225.3" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="302.3,220.3 310.0,222.6 304.6,228.0" fill="#fb923c"/>
+  <circle cx="344" cy="226" r="14" fill="#334155"/><line x1="348.9" y1="221.1" x2="343.3" y2="226.7" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="338.3,231.7 340.6,224.0 346.0,229.4" fill="#fb923c"/>
+  <circle cx="380" cy="226" r="14" fill="#334155"/><line x1="380.0" y1="219.0" x2="380.0" y2="227.0" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/><polygon points="380.0,234.0 376.1,227.0 383.9,227.0" fill="#fb923c"/>
+  <circle cx="416" cy="226" r="14" fill="#16a34a"/><polygon points="412,220 423,226 412,232" fill="#ffffff"/>
+<circle cx="482" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="184" r="3.2" fill="#475569"/>
+  <circle cx="482" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="202" r="3.2" fill="#475569"/>
+  <circle cx="482" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="220" r="3.2" fill="#475569"/>
+  <circle cx="482" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="238" r="3.2" fill="#475569"/>
+  <circle cx="482" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="256" r="3.2" fill="#475569"/>
+  <circle cx="482" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="274" r="3.2" fill="#475569"/>
+  <circle cx="482" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="518" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="536" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="554" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="572" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="590" cy="292" r="3.2" fill="#475569"/>
+  <circle cx="500" cy="238" r="9" fill="none" stroke="#f97316" stroke-width="3"/>
+  <rect x="28" y="316" width="138" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<circle cx="44" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="44" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="44" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="44" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="44" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="44" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="44" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="62" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="80" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="98" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="116" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="134" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="152" cy="438" r="3.2" fill="#475569"/>
+  <polyline points="62,366 80,348 116,348 134,366 134,384 98,420 62,384 62,366" fill="none" stroke="#f97316" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="97" y="472" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(A)</text>
+  <rect x="196" y="316" width="138" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<circle cx="212" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="212" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="212" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="212" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="212" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="212" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="212" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="230" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="248" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="266" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="284" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="302" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="320" cy="438" r="3.2" fill="#475569"/>
+  <polyline points="230,420 230,384 266,348 302,384 302,420 230,420" fill="none" stroke="#f97316" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="265" y="472" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(B)</text>
+  <rect x="364" y="316" width="138" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<circle cx="380" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="380" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="380" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="380" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="380" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="380" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="380" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="398" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="416" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="434" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="452" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="470" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="488" cy="438" r="3.2" fill="#475569"/>
+  <polyline points="398,384 416,366 434,366 470,402 470,366 434,402 416,402 398,384" fill="none" stroke="#f97316" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="433" y="472" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(C)</text>
+  <rect x="532" y="316" width="138" height="136" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+<circle cx="548" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="330" r="3.2" fill="#475569"/>
+  <circle cx="548" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="348" r="3.2" fill="#475569"/>
+  <circle cx="548" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="366" r="3.2" fill="#475569"/>
+  <circle cx="548" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="384" r="3.2" fill="#475569"/>
+  <circle cx="548" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="402" r="3.2" fill="#475569"/>
+  <circle cx="548" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="420" r="3.2" fill="#475569"/>
+  <circle cx="548" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="566" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="584" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="602" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="620" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="638" cy="438" r="3.2" fill="#475569"/>
+  <circle cx="656" cy="438" r="3.2" fill="#475569"/>
+  <polyline points="566,384 584,402 602,420 620,402 638,384 638,366 620,348 602,366 584,348 566,366 566,384" fill="none" stroke="#f97316" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="601" y="472" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(D)</text>
+</svg>

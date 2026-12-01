@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 250" width="620" height="250">
+  <rect x="1" y="1" width="618" height="248" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(95,72)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">16+7</text>
+  </g>
+  <g transform="translate(235,72)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">2+17</text>
+  </g>
+  <g transform="translate(385,72)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">5+8+6</text>
+  </g>
+  <g transform="translate(525,72)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">4+6+8</text>
+  </g>
+  <g transform="translate(95,178)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">13+6</text>
+  </g>
+  <g transform="translate(235,178)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">5+7-9</text>
+  </g>
+  <g transform="translate(385,178)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">21-9+7</text>
+  </g>
+  <g transform="translate(525,178)">
+    <rect x="-18" y="4" width="36" height="32" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <circle cx="-6" cy="18" r="2" fill="#78350F"/>
+    <circle cx="6" cy="18" r="2" fill="#78350F"/>
+    <path d="M-3,24 Q0,27 3,24" fill="none" stroke="#78350F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-46,8 C-46,-26 46,-26 46,8 Z" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+    <text x="0" y="-1" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">17+4</text>
+  </g>
+</svg>

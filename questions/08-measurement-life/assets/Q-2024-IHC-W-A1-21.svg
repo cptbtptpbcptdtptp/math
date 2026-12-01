@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 614 184" width="614" height="184">
+  <rect x="0" y="0" width="614" height="184" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 104,62 C 122,62 122,100 104,100" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="36" y="108" width="68" height="28" fill="#38BDF8"/>
+  <line x1="42" y1="116" x2="98" y2="116" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="42" y1="126" x2="98" y2="126" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <rect x="36" y="28" width="68" height="108" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <line x1="36" y1="108" x2="104" y2="108" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="70.0" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1E293B">A</text>
+  <path d="M 220,62 C 238,62 238,100 220,100" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="152" y="40" width="68" height="96" fill="#38BDF8"/>
+  <line x1="158" y1="48" x2="214" y2="48" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="58" x2="214" y2="58" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="68" x2="214" y2="68" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="78" x2="214" y2="78" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="88" x2="214" y2="88" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="98" x2="214" y2="98" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="108" x2="214" y2="108" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="118" x2="214" y2="118" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="158" y1="128" x2="214" y2="128" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <rect x="152" y="28" width="68" height="108" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <line x1="152" y1="40" x2="220" y2="40" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="186.0" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1E293B">B</text>
+  <path d="M 336,62 C 354,62 354,100 336,100" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <rect x="268" y="76" width="68" height="60" fill="#38BDF8"/>
+  <line x1="274" y1="84" x2="330" y2="84" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="274" y1="94" x2="330" y2="94" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="274" y1="104" x2="330" y2="104" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="274" y1="114" x2="330" y2="114" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <line x1="274" y1="124" x2="330" y2="124" stroke="#0284C7" stroke-width="1" stroke-dasharray="4,5" opacity="0.55"/>
+  <rect x="268" y="28" width="68" height="108" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <line x1="268" y1="76" x2="336" y2="76" stroke="#0369A1" stroke-width="1.8"/>
+  <text x="302.0" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1E293B">C</text>
+  <path d="M 452,62 C 470,62 470,100 452,100" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <defs><clipPath id="clipD"><path d="M 384,28 L 452,28 L 452,136 L 384,136 Q 416,82.0 384,28 Z"/></clipPath></defs>
+  <rect x="384" y="96" width="68" height="40" fill="#38BDF8" clip-path="url(#clipD)"/>
+  <line x1="399" y1="96" x2="452" y2="96" stroke="#0369A1" stroke-width="1.8"/>
+  <path d="M 384,28 L 452,28 L 452,136 L 384,136 Q 416,82.0 384,28 Z" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="418.0" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1E293B">D</text>
+  <path d="M 552,76 C 584,78 584,116 564,118" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <defs><clipPath id="clipE"><path d="M 522.0,28 L 546.0,28 L 542.0,48 L 568,136 L 500,136 L 526.0,48 Z"/></clipPath></defs>
+  <rect x="500" y="96" width="68" height="40" fill="#38BDF8" clip-path="url(#clipE)"/>
+  <line x1="512" y1="96" x2="556" y2="96" stroke="#0369A1" stroke-width="1.8"/>
+  <path d="M 522.0,28 L 546.0,28 L 542.0,48 L 568,136 L 500,136 L 526.0,48 Z" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="534.0" y="164" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1E293B">E</text>
+</svg>

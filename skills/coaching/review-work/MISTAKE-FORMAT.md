@@ -1,6 +1,6 @@
 # 错题详情卡格式 (Mistake Detail Card Format)
 
-路径：`profile/mistakes/M-YYYYMMDD-NN.md`。同一 **母题 (`Archetype`)** 若已有未归档错题卡，直接在其第 4 节追加复测流水，不重复建卡。
+路径：`profile/mistakes/M-YYYYMMDD-NN.md`。录入首错或经核验的异卷复测时调用 `record_result`。普通首错以本卡 `mistake_id` 作为对应正式变式的 `source_mistake_id`，原题来源组为 `SRC-INLINE-<mistake_id>`。复测用原 `mistake_id`，CLI 在详情卡第 4 节追加流水并更新总账。
 
 ```markdown
 ---
@@ -9,8 +9,10 @@ domain: 02-word-problems
 skill_id: G1-02-02
 archetype: 排队问题-已知左右序数求之间人数
 first_wrong_question_id: Q-2025-IHC-G1-R1-13 # 若源于不入真题金库的日常普通作业/散题，填 inline-daily 并在第 1 节直接内联抄录原题
+failed_cks: [C2]
+fluent_streak: 0
 error_axes: [R2]               # R1(审题漏词) | R2(未画图建模) | R3(枚举无序漏解) | R4(计算失误)
-mastery_stage: 待突破          # 待突破 | 看提示会 | 初次掌握 | 稳固 | 内化
+mastery_stage: 待突破          # 待突破 | 看提示会 | 初次掌握 | 稳固 | 内化归档
 stability_days: 1
 last_practiced: 2026-11-30
 next_review_date: 2026-12-01
@@ -23,7 +25,7 @@ next_review_date: 2026-12-01
 - **题干摘要**：全队12人，小明从前数第4，小红从后数第5，求两人之间有几人？（正解：`3`）
 
 ## 2. 错误案发现场（首错快照）
-- **孩子当时作答**：填了 `4`（手写草稿截图：`assets/M-20261130-01-work.png`，无图则填“口述/仅填得数”）
+- **孩子当时作答**：填了 `4`（作答说明或草稿关键步骤）
 - **错误脑回路还原**：未动笔画圆圈，套用背混的口诀算成 `12 - 4 - 5 + 1 = 4`。
 - **错因归类**：`R2` 干想未画图硬套口诀
 

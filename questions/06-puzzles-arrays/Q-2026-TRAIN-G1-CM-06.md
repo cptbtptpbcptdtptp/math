@@ -15,7 +15,7 @@ difficulty_score: 1320
 reading_load: 中
 cognitive_traps: [误以为第3行起点的右边不重要, 没有认出(5,2)三面封死必定是未知终点]
 has_figure: true
-figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-06-fig1.png]
+figure_paths: [questions/06-puzzles-arrays/assets/Q-2026-TRAIN-G1-CM-06-fig1.svg]
 verified_status: ai_dual_verified
 answer_source: Python程序唯一解验算
 related_archetype_ids: [Q-2026-TRAIN-G1-CM-01, Q-2026-TRAIN-G1-CM-02, Q-2026-TRAIN-G1-CM-03, Q-2026-TRAIN-G1-CM-04, Q-2026-TRAIN-G1-CM-05]
@@ -30,7 +30,7 @@ recall_tags: [A级阶梯母题, C4, C5, 金币迷宫, 未知终点逆推, 内部
 
 请逆推出终点所在的唯一方格，并画出完整路线。
 
-![金币迷宫第6题题面](./assets/Q-2026-TRAIN-G1-CM-06-fig1.png)
+![金币迷宫第6题题面](./assets/Q-2026-TRAIN-G1-CM-06-fig1.svg)
 
 <!-- QUESTION_END_DELIMITER -->
 

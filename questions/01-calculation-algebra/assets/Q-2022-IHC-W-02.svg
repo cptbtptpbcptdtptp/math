@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 290" width="450" height="290">
+  <rect x="2" y="2" width="446" height="286" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <polygon points="90,32 68,70 112,70" fill="#E0F2FE" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="185,32 163,70 207,70" fill="#E0F2FE" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="280,32 258,70 302,70" fill="#E0F2FE" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="138" y="52" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="232" y="52" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="332" y="52" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="382" y="52" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">12</text>
+  <circle cx="90" cy="114" r="19" fill="#A3CB38" stroke="#1E293B" stroke-width="2.4"/>
+  <polygon points="169,97 201,97 206,131 164,131" fill="#EA580C" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="280" cy="114" r="19" fill="#A3CB38" stroke="#1E293B" stroke-width="2.4"/>
+  <text x="138" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="232" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="332" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="382" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">7</text>
+  <circle cx="90" cy="176" r="19" fill="#A3CB38" stroke="#1E293B" stroke-width="2.4"/>
+  <polygon points="185,156 163,194 207,194" fill="#E0F2FE" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="264,159 296,159 301,193 259,193" fill="#EA580C" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="138" y="176" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="232" y="176" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="332" y="176" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="382" y="176" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">9</text>
+  <polygon points="90,218 68,256 112,256" fill="#E0F2FE" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="185,218 163,256 207,256" fill="#E0F2FE" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="264,221 296,221 301,255 259,255" fill="#EA580C" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="138" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="232" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">+</text>
+  <text x="332" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">=</text>
+  <text x="382" y="238" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" fill="#DC2626" text-anchor="middle" dominant-baseline="central">?</text>
+</svg>

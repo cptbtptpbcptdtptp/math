@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 354" width="460" height="354">
+  <rect x="0" y="0" width="460" height="354" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="128" y="22" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="162.0" cy="56.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 148.0 54.0 Q 153.0 45.0 158.0 54.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 166.0 54.0 Q 171.0 45.0 176.0 54.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 156.5 61.5 Q 162.0 72.0 167.5 61.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="196" y="22" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="230.0" cy="56.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 216.0 48.0 Q 221.0 57.0 226.0 48.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 234.0 48.0 Q 239.0 57.0 244.0 48.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 224.5 68.5 Q 230.0 58.0 235.5 68.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="264" y="22" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="298.0" cy="56.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 284.0 54.0 Q 289.0 45.0 294.0 54.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 302.0 48.0 Q 307.0 57.0 312.0 48.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 292.5 61.5 Q 298.0 72.0 303.5 61.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="128" y="90" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="162.0" cy="124.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 148.0 122.0 Q 153.0 113.0 158.0 122.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 166.0 116.0 Q 171.0 125.0 176.0 116.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 156.5 136.5 Q 162.0 126.0 167.5 136.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="196" y="90" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="230.0" cy="124.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 216.0 122.0 Q 221.0 113.0 226.0 122.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 234.0 122.0 Q 239.0 113.0 244.0 122.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 224.5 129.5 Q 230.0 140.0 235.5 129.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="264" y="90" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="298.0" cy="124.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 284.0 116.0 Q 289.0 125.0 294.0 116.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 302.0 116.0 Q 307.0 125.0 312.0 116.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 292.5 129.5 Q 298.0 140.0 303.5 129.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="128" y="158" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="162.0" cy="192.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 148.0 184.0 Q 153.0 193.0 158.0 184.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 166.0 184.0 Q 171.0 193.0 176.0 184.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 156.5 197.5 Q 162.0 208.0 167.5 197.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="196" y="158" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <circle cx="230.0" cy="192.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 216.0 190.0 Q 221.0 181.0 226.0 190.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 234.0 184.0 Q 239.0 193.0 244.0 184.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 224.5 197.5 Q 230.0 208.0 235.5 197.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="264" y="158" width="68" height="68" fill="#fefce8" stroke="#0f172a" stroke-width="2.4"/>
+  <text x="298" y="192" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="800" fill="#dc2626">?</text>
+  <line x1="26" y1="246" x2="434" y2="246" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="80.0" cy="288.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 66.0 286.0 Q 71.0 277.0 76.0 286.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 84.0 286.0 Q 89.0 277.0 94.0 286.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 74.5 300.5 Q 80.0 290.0 85.5 300.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="80" y="334" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+  <circle cx="180.0" cy="288.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 166.0 286.0 Q 171.0 277.0 176.0 286.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 184.0 286.0 Q 189.0 277.0 194.0 286.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 174.5 293.5 Q 180.0 304.0 185.5 293.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="180" y="334" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+  <circle cx="280.0" cy="288.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 266.0 280.0 Q 271.0 289.0 276.0 280.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 284.0 280.0 Q 289.0 289.0 294.0 280.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 274.5 293.5 Q 280.0 304.0 285.5 293.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="280" y="334" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+  <circle cx="380.0" cy="288.0" r="24.0" fill="#fef9c3" stroke="#0f172a" stroke-width="2.6"/>
+  <path d="M 366.0 280.0 Q 371.0 289.0 376.0 280.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 384.0 280.0 Q 389.0 289.0 394.0 280.0" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 374.5 300.5 Q 380.0 290.0 385.5 300.5" fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="380" y="334" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">D</text>
+</svg>

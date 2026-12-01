@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 268" width="760" height="268">
+  <rect x="4" y="4" width="752" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="175" y="54" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#334155" text-anchor="end">魔法规则 1：</text>
+  <g transform="translate(210,48) scale(0.85)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(252,48) scale(0.85)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(294,48) scale(0.85)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <path d="M 332,48 L 386,48 M 378,41 L 387,48 L 378,55" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(422,48) scale(0.85)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="175" y="108" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" fill="#334155" text-anchor="end">魔法规则 2：</text>
+  <g transform="translate(210,102) scale(0.85)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(252,102) scale(0.85)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(294,102) scale(0.85)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <path d="M 332,102 L 386,102 M 378,95 L 387,102 L 378,109" fill="none" stroke="#475569" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(422,102) scale(0.85)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <line x1="28" y1="142" x2="732" y2="142" stroke="#f1f5f9" stroke-width="1.5"/>
+  <g transform="translate(90,195) scale(0.95)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="90" y="246" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(A)</text>
+  <g transform="translate(232,195) scale(0.95)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <text x="232" y="246" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(B)</text>
+  <g transform="translate(362,195) scale(0.9)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(400,195) scale(0.9)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="380" y="246" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(C)</text>
+  <g transform="translate(508,195) scale(0.9)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(546,195) scale(0.9)">
+    <path d="M 0,-11 C -12,-15 -18,-3 -15,9 C -13,18 -4,20 0,17 C 4,20 13,18 15,9 C 18,-3 12,-15 0,-11 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+    <path d="M 0,-11 Q 2,-19 6,-21" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="-6" cy="-16" rx="5.5" ry="3" transform="rotate(25 -6 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.2"/>
+  </g>
+  <text x="527" y="246" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(D)</text>
+  <g transform="translate(652,195) scale(0.9)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(690,195) scale(0.9)">
+    <path d="M -14,12 C -2,20 16,10 14,-12 L 10,-15 C 9,2 -2,10 -14,6 Z" fill="#facc15" stroke="#a16207" stroke-width="1.5" stroke-linejoin="round"/>
+    <line x1="12" y1="-13" x2="14" y2="-18" stroke="#78350f" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="671" y="246" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="middle">(E)</text>
+</svg>

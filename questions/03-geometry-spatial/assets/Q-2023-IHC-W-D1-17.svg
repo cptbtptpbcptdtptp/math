@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 224" width="720" height="224">
+  <rect x="1" y="1" width="718" height="222" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <defs>
+    <g id="duck">
+      <path d="M-26,-36 L-38,-39 Q-35,-28 -25,-28 Z" fill="#C2410C"/>
+      <path d="M-22,0 L20,0 Q30,-10 34,-24 Q24,-28 12,-24 L12,-38 Q18,-42 20,-46 Q10,-48 4,-54 Q-8,-60 -18,-52 Q-28,-44 -25,-26 L-22,0 Z" fill="#F59E0B" stroke="#B45309" stroke-width="1.6" stroke-linejoin="round"/>
+      <circle cx="-11" cy="-38" r="9.5" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+      <circle cx="-13" cy="-37" r="5.5" fill="#0F172A"/>
+      <circle cx="-15" cy="-39" r="2" fill="#FFFFFF"/>
+      <path d="M-4,-18 L18,-18 Q16,-5 6,-5 Q-4,-5 -4,-18 Z" fill="#EA580C"/>
+    </g>
+  </defs>
+  <use href="#duck" transform="translate(64,136)"/>
+  <line x1="120" y1="24" x2="120" y2="210" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="150" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">A.</text>
+  <use href="#duck" transform="translate(208,115)"/>
+  <line x1="169" y1="119" x2="247" y2="119" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <g opacity="0.48"><use href="#duck" transform="translate(208,123) scale(-1,-1)"/></g>
+  <text x="296" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">B.</text>
+  <use href="#duck" transform="translate(354,115)"/>
+  <line x1="315" y1="119" x2="393" y2="119" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <g opacity="0.48"><use href="#duck" transform="translate(354,123) scale(1,-1)"/></g>
+  <text x="442" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">C.</text>
+  <use href="#duck" transform="translate(500,115)"/>
+  <line x1="461" y1="119" x2="539" y2="119" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <g opacity="0.48"><use href="#duck" transform="translate(500,184) scale(1,1)"/></g>
+  <text x="588" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1E293B">D.</text>
+  <use href="#duck" transform="translate(646,115)"/>
+  <line x1="607" y1="119" x2="685" y2="119" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <g opacity="0.48"><use href="#duck" transform="translate(646,184) scale(-1,1)"/></g>
+</svg>

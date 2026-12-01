@@ -1,11 +1,11 @@
 # Math Skills · K12 数学与奥数私教伴学技能库
 
-不搞臃肿黑盒软件、不生成割裂的外部做题网页，全程在原生对话流中通过**「苏格拉底语音一问一答 × 全程内嵌视觉示意 × 代码审查级（CR）查漏补缺 $\rightarrow$ 集中多道真题脑暴实战 $\rightarrow$ 评测复盘与回炉闭环」**，驱动「孩子动态存档 + 双层 `S/A` 级真题金库」。
+不搞臃肿黑盒软件、不生成割裂的外部做题网页，全程在原生对话流中通过**「苏格拉底一问一答 × 全程内嵌视觉示意 × 代码审查级（CR）查漏补缺 $\rightarrow$ 集中多道真题脑暴实战 $\rightarrow$ 评测复盘与回炉闭环」**，驱动「孩子动态存档 + 双层 `S/A` 级真题金库」。
 
 ## 核心设计哲学
 
-1. **对话即课堂，视觉即黑板**：全程适配小朋友麦克风语音口述，凡能启发理解之处默认在对话流内嵌清晰直观示意图（参考 Codex `Visualize`），零外部网页跳转。
-2. **代码审查级（CR）认知清零**：像审代码一样严查口述推导链，将思维卡点分级为 `P0`（算理断层）、`P1`（逆向与边界崩塌）、`P2`（无序硬算习惯债），打穿「基础 $\rightarrow$ 提升 $\rightarrow$ 举一反三」达到 $\ge 90\%$ 熟练度才开闸放真题。
+1. **对话即课堂，视觉即黑板**：全程原生对话一问一答，凡能启发理解之处默认在对话流内嵌清晰直观示意图（参考 Codex `Visualize`），零外部网页跳转。
+2. **代码审查级（CR）认知清零**：像审代码一样严查推导逻辑链，将思维卡点分级为 `P0`（算理断层）、`P1`（逆向与边界崩塌）、`P2`（无序硬算习惯债），打穿「基础 $\rightarrow$ 提升 $\rightarrow$ 举一反三」达到 $\ge 90\%$ 熟练度才开闸放真题。
 3. **集中真题脑暴 + AB 卷回炉闭环**：出关时一次性下发多道严选真题静心独立脑暴；未达标立即带错因回炉重修，二次验收自动切换 B 组新真题防背答案。
 4. **真题金库零垃圾容量**：`papers/` 与 `questions/` 仅准入 `S` 级官方历年正赛真卷与 `A` 级殿堂母题，日常普通练习归入 `profile/`，资产 12 年零腐烂。
 
@@ -27,29 +27,43 @@ bash scripts/check-skills.sh && bash scripts/check-vault.sh
 不确定当前该调哪个技能时，随时调用路由技能 [`/ask-coach`](./skills/coaching/ask-coach/SKILL.md)。
 
 1. **严选题源供血** $\rightarrow$ [`ingest-paper`](./skills/vault/ingest-paper/SKILL.md)（严选 `S/A` 级正赛真卷双盲验算入库）与 [`log-class`](./skills/vault/log-class/SKILL.md)（记录每周线下奥数课）。
-2. **苏格拉底视觉启发与 CR 清零** $\rightarrow$ [`teach-math`](./skills/coaching/teach-math/SKILL.md) 或 [`/grill-with-profile`](./skills/diagnostic/grill-with-profile/SKILL.md)（语音问答 + 全程内嵌视觉图，清零 `P0/P1/P2`，打穿基础/提升/举一反三至 $\ge 90\%$ 熟练度）。
+2. **苏格拉底视觉启发与 CR 清零** $\rightarrow$ [`teach-math`](./skills/coaching/teach-math/SKILL.md) 或 [`/grill-with-profile`](./skills/diagnostic/grill-with-profile/SKILL.md)（对话问答 + 全程内嵌视觉图，清零 `P0/P1/P2`，打穿基础/提升/举一反三至 $\ge 90\%$ 熟练度）。
 3. **集中多题真题脑暴闯关** $\rightarrow$ [`mock-exam`](./skills/coaching/mock-exam/SKILL.md) / [`daily-checkin`](./skills/coaching/daily-checkin/SKILL.md)（在对话流一次性下发多道真题，零提示独立完卷）。
 4. **量化评测、错题集沉淀与回炉裁决** $\rightarrow$ [`review-work`](./skills/coaching/review-work/SKILL.md)（批改打分、四维归因入错题集；未达标退回第 2 步 Loop 重修并用 B 组新真题复测，达标则落档结案）。
 
 ---
+
+## 伴学 CLI
+
+运行 `python3 scripts/coach-tool.py compile --check` 预编译仓库。首次读取或发现源文件变化时会自动构建缓存，缓存位于 `.cache/coach/`。
+
+| 任务 | 命令 |
+| :--- | :--- |
+| 开场或定位技能 | `read_profile`、`read_skill <ID 或关键词>` |
+| 打卡、专项或异卷复测 | `recall_qs --purpose checkin\|topic\|retest` |
+| 整卷库存与原题槽位 | `list_papers [--status 状态] [--full]`、`load_paper <ID> --slice all\|first60 [--start-slot N --end-slot M]` |
+| 交卷后查解析、记录证据 | `answers --qids <ID,ID>`、`record_result --stdin` |
+| 保存、续接或跳过 | `handoff --set --stdin`、`handoff --consume --expected-revision <版本>`、`handoff --skip --expected-revision <版本>` |
+
+命令返回 JSON 信封，退出码 0 表示成功，2 表示参数或校验错误，3 表示状态冲突或 I/O 失败。所有伴学命令先恢复已提交的事件。用 `python3 scripts/test-coach-tool.py` 可在隔离副本运行验收。
 
 ## 技能总览 (Skills Catalog)
 
 ### 1. 题库与课外沉淀桶 (`skills/vault/`)
 
 #### Model-invoked
-- [`ingest-paper`](./skills/vault/ingest-paper/SKILL.md)：前后台解耦录入 `S/A` 级竞赛真卷（支持照片、PDF、Word 文档、网址与文本）：前台秒级判断归属、技能点与意图首推，后台异步速裁/洗图、双盲验算与双层入库。（[文档](./docs/vault/ingest-paper.md)）
-- [`log-class`](./skills/vault/log-class/SKILL.md)：前后台解耦录入课外奥数培训课或今日培训题：前台秒判专题与 `skill_id` 并首推巩固学习，后台异步查重分流、程序/双盲验算与写档。（[文档](./docs/vault/log-class.md)）
+- [`ingest-paper`](./skills/vault/ingest-paper/SKILL.md)：前后台解耦录入 `S/A` 级竞赛真卷与全国教研高地阶梯母题（支持照片、PDF、Word 文档、网址与文本）：前台秒级判断归属、技能点与意图首推，后台异步转为干净 `md + svg`（零原图冗余）、双盲验算与双层入库。（[文档](./docs/vault/ingest-paper.md)）
+- [`log-class`](./skills/vault/log-class/SKILL.md) 前台分诊，后台验算并在档案锁下发布培训记录。 （[文档](./docs/vault/log-class.md)）
 
 ### 2. 苏格拉底伴学与真题实战桶 (`skills/coaching/`)
 
 #### Model-invoked
-- [`ask-coach`](./skills/coaching/ask-coach/SKILL.md)：主动式数学总控教练。禁用冗余二次弹窗，读档后直接以极简 `1 / 2 / 3` 纯文本抛出入口，按录题材料秒判「真题首推刷题 vs 同类题首推巩固」，并与技能树联动统筹推进。（[文档](./docs/coaching/ask-coach.md)）
-- [`teach-math`](./skills/coaching/teach-math/SKILL.md)：按技能树量化推荐 Top 3 并先判「初学 vs 复习强化」，走苏格拉底语音问答 × 全程内嵌视觉示意 × `P0/P1/P2` 清零，达 $\ge 90\%$ 主动推进多题真题实战，量化更新技能树与回炉闭环。（[文档](./docs/coaching/teach-math.md)）
-- [`daily-checkin`](./skills/coaching/daily-checkin/SKILL.md)：基于技能树段位、记忆账本与全量已做去重池，在对话流一次性下发 5 道 75%～85% 心流区异卷真题进行 15 分钟脑暴打卡（跨日独立做对解锁精通）。（[文档](./docs/coaching/daily-checkin.md)）
-- [`mock-exam`](./skills/coaching/mock-exam/SKILL.md)：在对话流一次性下发专项梯度真题组（支持去重与 A/B 组池切换）、分层拆卷或历年整卷进行闭卷实战。（[文档](./docs/coaching/mock-exam.md)）
-- [`review-work`](./skills/coaching/review-work/SKILL.md)：支持话筒口述思路或照片批改，执行四维错因复盘、整理双层错题集、量化更新 `profile/skill-tree-status.md` 并裁决 $\ge 90\%$ 通关或回炉重修。（[文档](./docs/coaching/review-work.md)）
-- [`craft-problems`](./skills/coaching/craft-problems/SKILL.md)：规则驱动的精准数学巧题创作与变式技能（不写死固定出题器，随 LLM 升级变强），覆盖离散唯一解分层校验与 2D/3D 空间几何同源 `.svg` 渲染 + 独立双盲验题。（[文档](./docs/coaching/craft-problems.md)）
+- [`ask-coach`](./skills/coaching/ask-coach/SKILL.md) 按意图直达，宽泛开场一次读档给单层入口。 （[文档](./docs/coaching/ask-coach.md)）
+- [`teach-math`](./skills/coaching/teach-math/SKILL.md) 定位首个未过的要点，零工具对话追问，再以闭卷题验收。 （[文档](./docs/coaching/teach-math.md)）
+- [`daily-checkin`](./skills/coaching/daily-checkin/SKILL.md) 一次召回 3+1+1 未见题，按到期错题绑定合格异卷题。 （[文档](./docs/coaching/daily-checkin.md)）
+- [`mock-exam`](./skills/coaching/mock-exam/SKILL.md) 恢复原卷槽位、前 60% 切片及计分，按诊断提供可用卷单。 （[文档](./docs/coaching/mock-exam.md)）
+- [`review-work`](./skills/coaching/review-work/SKILL.md) 对证据判卷，通过事件日志更新历史、段位与错题。 （[文档](./docs/coaching/review-work.md)）
+- [`craft-problems`](./skills/coaching/craft-problems/SKILL.md) 轻轨即时反例，重轨校验并登记正式变式。 （[文档](./docs/coaching/craft-problems.md)）
 
 ### 3. 代码审查级（CR）追问评估桶 (`skills/diagnostic/`)
 
@@ -68,7 +82,7 @@ bash scripts/check-skills.sh && bash scripts/check-vault.sh
 
 #### Model-invoked
 - [`research`](./skills/workflow/research/SKILL.md)：派生全新上下文子智能体核查一手权威信源（新课标、官方赛事章程、西湖区升学路径）并落盘带引用的报告。（[文档](./docs/workflow/research.md)）
-- [`handoff`](./skills/workflow/handoff/SKILL.md)：全自动无感进度书签，半途暂停或长会话跨阶段时自动写入 `profile/session-handoff.md`，下次新开窗口自动续接。（[文档](./docs/workflow/handoff.md)）
+- [`handoff`](./skills/workflow/handoff/SKILL.md) 使用锁内书签保存、续接或跳过未完成进展。 （[文档](./docs/workflow/handoff.md)）
 
 ---
 
@@ -81,9 +95,9 @@ bash scripts/check-skills.sh && bash scripts/check-vault.sh
 ├── MISSION.md                  # 孩子伴学北极星目标
 ├── skills/                     # 模块化技能源码（vault / coaching / diagnostic / workflow / in-progress）
 ├── docs/                       # 与 skills/ 1:1 镜像的人类可读技能文档
-├── scripts/                    # 技能软链安装、列表与金库门禁校验脚本
+├── scripts/                    # 伴学 CLI、缓存配置、技能软链与校验
 ├── reference/                  # 跨技能共享基准（西湖区课标 + 八大领域标尺 + 竞赛原子技能树）
-├── profile/                    # 孩子动态存档（画像、技能树进度账本、培训周记、日常日志、双层错题集、learning-records）
+├── profile/                    # 孩子动态存档（画像、技能树进度账本、培训周记、日常日志、双层错题集、正式变式与事件日志）
 ├── papers/                     # 第一层真题金库：历年 S/A 级真试卷整卷归档
 ├── questions/                  # 第二层真题金库：八大领域单题真题卡与 INDEX.jsonl
 ├── textbooks/                  # 校内与竞赛教材索引库

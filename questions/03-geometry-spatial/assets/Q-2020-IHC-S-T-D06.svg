@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 186" width="616" height="186" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="616" height="186" rx="12" fill="#ffffff"/>
+  <path d="M 46,42 L 46,128 A 26,10 0 0,0 98,128 L 98,42 Z" fill="#eab308" stroke="#1e293b" stroke-width="2.4"/>
+  <ellipse cx="72" cy="42" rx="26" ry="10" fill="#fde047" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="72" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">A</text>
+  <path d="M 142,68 L 236,68 A 10,24 0 0,1 236,116 L 142,116 Z" fill="#f97316" stroke="#1e293b" stroke-width="2.4"/>
+  <ellipse cx="142" cy="92" rx="10" ry="24" fill="#fdba74" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="188" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">B</text>
+  <path d="M 278,76 L 278,112 A 28,10 0 0,0 334,112 L 334,76 Z" fill="#ef4444" stroke="#1e293b" stroke-width="2.4"/>
+  <ellipse cx="306" cy="76" rx="28" ry="10" fill="#fca5a5" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="306" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">C</text>
+  <path d="M 386,58 L 368,116 A 42,13 0 0,0 452,116 L 434,58 Z" fill="#9333ea" stroke="#1e293b" stroke-width="2.4"/>
+  <ellipse cx="410" cy="58" rx="24" ry="8.5" fill="#d8b4fe" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="410" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">D</text>
+  <path d="M 498,68 L 568,68 L 568,116 L 498,116 A 10,24 0 0,1 498,68 Z" fill="#2563eb" stroke="#1e293b" stroke-width="2.4"/>
+  <ellipse cx="568" cy="92" rx="10" ry="24" fill="#93c5fd" stroke="#1e293b" stroke-width="2.4"/>
+  <text x="533" y="166" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">E</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 356" width="580" height="356">
+  <rect x="2" y="2" width="576" height="352" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="282.0" cy="187.3" r="46" fill="#DC2626" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="325.2" cy="171.6" r="46" fill="#22C55E" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="333.2" cy="126.3" r="46" fill="#A855F7" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="298.0" cy="96.7" r="46" fill="#0EA5E9" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="254.8" cy="112.4" r="46" fill="#FDE047" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="246.8" cy="157.7" r="46" fill="#F9A8D4" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="290.0" cy="142.0" r="46" fill="#F97316" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="64" cy="294" r="24" fill="#F9A8D4" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="64" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">A (粉)</text>
+  <circle cx="140" cy="294" r="24" fill="#F97316" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="140" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">B (橙)</text>
+  <circle cx="216" cy="294" r="24" fill="#0EA5E9" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="216" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">C (蓝)</text>
+  <circle cx="292" cy="294" r="24" fill="#FDE047" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="292" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">D (黄)</text>
+  <circle cx="368" cy="294" r="24" fill="#A855F7" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="368" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">E (紫)</text>
+  <circle cx="444" cy="294" r="24" fill="#22C55E" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="444" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">F (绿)</text>
+  <circle cx="520" cy="294" r="24" fill="#DC2626" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="520" y="336" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="middle">G (红)</text>
+</svg>

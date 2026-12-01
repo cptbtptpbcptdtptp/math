@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330">
+  <rect x="1" y="1" width="678" height="328" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <defs>
+    <clipPath id="clip-intact"><polygon points="0,0 88,0 96,16 112,22 118,40 138,46 144,64 160,74 160,160 0,160"/></clipPath>
+    <clipPath id="clip-missing"><polygon points="88,0 96,16 112,22 118,40 138,46 144,64 160,74 160,0"/></clipPath>
+    <g id="icon-skull">
+      <circle cx="0" cy="-2" r="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+      <rect x="-4.5" y="4" width="9" height="4.5" rx="1" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.4"/>
+      <circle cx="-3" cy="-2" r="1.8" fill="#1E293B"/>
+      <circle cx="3" cy="-2" r="1.8" fill="#1E293B"/>
+      <line x1="-1.5" y1="5" x2="-1.5" y2="8" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="1.5" y1="5" x2="1.5" y2="8" stroke="#1E293B" stroke-width="1.2"/>
+    </g>
+    <g id="icon-ship">
+      <path d="M-14,4 L14,4 L9,11 L-9,11 Z" fill="#92400E" stroke="#1E293B" stroke-width="1.4"/>
+      <line x1="0" y1="4" x2="0" y2="-13" stroke="#1E293B" stroke-width="1.8"/>
+      <path d="M0,-12 Q10,-6 1,2 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+      <path d="M-2,-10 Q-10,-5 -2,2 Z" fill="#FEF3C7" stroke="#1E293B" stroke-width="1.2"/>
+    </g>
+    <g id="icon-trees">
+      <polygon points="0,-10 -6,2 6,2" fill="#4D7C0F" stroke="#1E293B" stroke-width="1.2"/>
+      <polygon points="10,-6 5,5 15,5" fill="#65A30D" stroke="#1E293B" stroke-width="1.2"/>
+      <polygon points="-9,-3 -14,7 -4,7" fill="#65A30D" stroke="#1E293B" stroke-width="1.2"/>
+    </g>
+    <g id="icon-fish">
+      <ellipse cx="-6" cy="0" rx="5" ry="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.3"/>
+      <circle cx="-7.5" cy="-1" r="1" fill="#1E293B"/>
+      <line x1="-1" y1="0" x2="11" y2="0" stroke="#1E293B" stroke-width="1.5"/>
+      <line x1="2" y1="-4" x2="2" y2="4" stroke="#1E293B" stroke-width="1.3"/>
+      <line x1="6" y1="-3.5" x2="6" y2="3.5" stroke="#1E293B" stroke-width="1.3"/>
+      <polygon points="10,0 15,-4 15,4" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2"/>
+    </g>
+    <g id="icon-octopus">
+      <circle cx="0" cy="-4" r="6.5" fill="#FB923C" stroke="#7C2D12" stroke-width="1.4"/>
+      <circle cx="-2.2" cy="-5" r="1" fill="#1E293B"/>
+      <circle cx="2.2" cy="-5" r="1" fill="#1E293B"/>
+      <path d="M-5,2 Q-11,7 -8,11 M-2,2 Q-4,9 -1,12 M2,2 Q4,9 1,12 M5,2 Q11,7 8,11" fill="none" stroke="#7C2D12" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <!-- Full master map (160x160) so torn piece B is 100% coordinate-exact! -->
+    <g id="full-map">
+      <rect x="0" y="0" width="160" height="160" fill="#F5C77E"/>
+      <!-- Island coastline -->
+      <path d="M18,74 C12,50 30,28 56,28 C74,28 84,22 104,26 C126,30 144,44 146,66 C148,86 156,102 150,122 C142,140 112,140 94,148 C74,154 58,136 42,134 C22,132 10,114 14,96 Z" fill="#F8EBCB" stroke="#785A32" stroke-width="2"/>
+      <!-- Subtle grass tufts -->
+      <path d="M44,72 l2,4 l2,-4 M66,112 l2,4 l2,-4 M94,104 l2,4 l2,-4 M118,88 l2,4 l2,-4 M42,96 l2,4 l2,-4" fill="none" stroke="#A1885E" stroke-width="1.2"/>
+      <!-- Landmarks on intact side -->
+      <use href="#icon-skull" transform="translate(36, 52)"/>
+      <use href="#icon-ship" transform="translate(30, 120)"/>
+      <use href="#icon-trees" transform="translate(80, 74)"/>
+      <use href="#icon-fish" transform="translate(128, 118)"/>
+      <!-- Red dashed treasure path going from ship -> trees -> across tear -> red X! -->
+      <path d="M42,116 Q66,104 82,82 Q102,60 124,44" fill="none" stroke="#DC2626" stroke-width="2.2" stroke-dasharray="5,4"/>
+      <!-- Landmarks on MISSING top-right corner -->
+      <g transform="translate(128, 42)">
+        <line x1="-6" y1="-6" x2="6" y2="6" stroke="#DC2626" stroke-width="2.8" stroke-linecap="round"/>
+        <line x1="6" y1="-6" x2="-6" y2="6" stroke="#DC2626" stroke-width="2.8" stroke-linecap="round"/>
+      </g>
+      <use href="#icon-octopus" transform="translate(142, 18)"/>
+    </g>
+  </defs>
+  <!-- Intact torn map -->
+  <g transform="translate(260, 14)">
+    <g clip-path="url(#clip-intact)">
+      <use href="#full-map"/>
+    </g>
+    <polygon points="0,0 88,0 96,16 112,22 118,40 138,46 144,64 160,74 160,160 0,160" fill="none" stroke="#785A32" stroke-width="1.6"/>
+  </g>
+  <!-- (A) Wrong piece: has ship already on map -->
+  <g transform="translate(36, 204)">
+    <clipPath id="clip-optA"><polygon points="0,8 46,0 56,18 48,42 58,64 44,82 0,82"/></clipPath>
+    <g clip-path="url(#clip-optA)">
+      <rect x="0" y="0" width="60" height="84" fill="#F5C77E"/>
+      <path d="M12,4 C28,10 52,18 50,76 L14,76 Z" fill="#F8EBCB" stroke="#785A32" stroke-width="1.8"/>
+      <use href="#icon-ship" transform="translate(26, 56)"/>
+      <use href="#icon-trees" transform="translate(32, 22) scale(0.8)"/>
+    </g>
+    <polygon points="0,8 46,0 56,18 48,42 58,64 44,82 0,82" fill="none" stroke="#785A32" stroke-width="1.5"/>
+    <text x="29" y="106" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E293B">(A)</text>
+  </g>
+
+  <!-- (B) CORRECT piece: exact missing top-right corner rotated 180 deg -->
+  <g transform="translate(158, 208)">
+    <g transform="translate(36, 37) rotate(180) translate(-124, -37)">
+      <g clip-path="url(#clip-missing)">
+        <use href="#full-map"/>
+      </g>
+      <polygon points="88,0 96,16 112,22 118,40 138,46 144,64 160,74 160,0" fill="none" stroke="#785A32" stroke-width="1.6"/>
+    </g>
+    <text x="36" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E293B">(B)</text>
+  </g>
+
+  <!-- (C) Wrong piece: fish skeleton already on map -->
+  <g transform="translate(298, 204)">
+    <clipPath id="clip-optC"><polygon points="0,0 44,0 54,28 42,54 58,82 0,82"/></clipPath>
+    <g clip-path="url(#clip-optC)">
+      <rect x="0" y="0" width="60" height="84" fill="#F5C77E"/>
+      <path d="M16,6 C46,16 52,58 46,78 L10,78 C6,56 8,24 16,6 Z" fill="#F8EBCB" stroke="#785A32" stroke-width="1.8"/>
+      <use href="#icon-fish" transform="translate(28, 46) rotate(90)"/>
+    </g>
+    <polygon points="0,0 44,0 54,28 42,54 58,82 0,82" fill="none" stroke="#785A32" stroke-width="1.5"/>
+    <text x="29" y="106" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E293B">(C)</text>
+  </g>
+
+  <!-- (D) Wrong piece: pine trees & trail already on map -->
+  <g transform="translate(426, 212)">
+    <clipPath id="clip-optD"><polygon points="8,14 42,2 68,26 74,56 44,74 10,64 2,36"/></clipPath>
+    <g clip-path="url(#clip-optD)">
+      <rect x="0" y="0" width="76" height="76" fill="#F8EBCB"/>
+      <use href="#icon-trees" transform="translate(36, 38)"/>
+      <path d="M14,62 Q34,44 58,18" fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,3"/>
+    </g>
+    <polygon points="8,14 42,2 68,26 74,56 44,74 10,64 2,36" fill="none" stroke="#785A32" stroke-width="1.5"/>
+    <text x="38" y="98" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E293B">(D)</text>
+  </g>
+
+  <!-- (E) Wrong piece: skull corner already on map -->
+  <g transform="translate(556, 208)">
+    <clipPath id="clip-optE"><polygon points="0,0 76,0 76,72 48,60 22,50 6,28"/></clipPath>
+    <g clip-path="url(#clip-optE)">
+      <rect x="0" y="0" width="78" height="74" fill="#F5C77E"/>
+      <path d="M6,10 C32,12 52,24 58,64 L16,52 Z" fill="#F8EBCB" stroke="#785A32" stroke-width="1.8"/>
+      <use href="#icon-skull" transform="translate(34, 34)"/>
+    </g>
+    <polygon points="0,0 76,0 76,72 48,60 22,50 6,28" fill="none" stroke="#785A32" stroke-width="1.5"/>
+    <text x="38" y="102" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E293B">(E)</text>
+  </g>
+</svg>

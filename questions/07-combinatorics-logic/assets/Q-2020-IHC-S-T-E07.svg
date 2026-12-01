@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 160" width="620" height="160" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="620" height="160" rx="12" fill="#ffffff"/>
+  <polygon points="84,36 32,126 136,126" fill="#f8fafc" stroke="#1e293b" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="84" cy="36" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="84" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">1</text>
+  <circle cx="32" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="32" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">2</text>
+  <circle cx="136" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="136" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">3</text>
+  <text x="84" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#0f172a">4</text>
+  <polygon points="234,36 182,126 286,126" fill="#f8fafc" stroke="#1e293b" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="234" cy="36" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="234" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">3</text>
+  <circle cx="182" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="182" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">2</text>
+  <circle cx="286" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="286" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">6</text>
+  <text x="234" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#0f172a">5</text>
+  <polygon points="384,36 332,126 436,126" fill="#f8fafc" stroke="#1e293b" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="384" cy="36" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="384" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">7</text>
+  <circle cx="332" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="332" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">2</text>
+  <circle cx="436" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="436" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">8</text>
+  <text x="384" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="#0f172a">3</text>
+  <polygon points="534,36 482,126 586,126" fill="#f8fafc" stroke="#1e293b" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="534" cy="36" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="534" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">0</text>
+  <circle cx="482" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="482" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">4</text>
+  <circle cx="586" cy="126" r="16" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="586" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">5</text>
+  <text x="534" y="102" text-anchor="middle" font-size="28" font-weight="800" fill="#dc2626">?</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 386" width="500" height="386">
+  <rect x="0" y="0" width="500" height="386" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="113,29 113,83 167,83" fill="#fde047" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="277,29 223,83 277,83" fill="#fde047" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="333,29 360,56 387,29 387,83 333,83" fill="#fde047" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="333" y1="29" x2="387" y2="83" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="387" y1="29" x2="333" y2="83" stroke="#0f172a" stroke-width="2.2"/>
+  <path d="M 146 109 A 27 27 0 0 0 146 163 Z" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <path d="M 244 109 A 27 27 0 0 1 244 163 Z" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="360" cy="136" r="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="360" y1="109" x2="360" y2="163" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="113" y="216" width="54" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="140" y="189" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="250" y="216" text-anchor="middle" dominant-baseline="central" font-size="36" font-weight="800" fill="#dc2626">?</text>
+  <rect x="333" y="216" width="54" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="333" y="189" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="360" y="189" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="30" y1="264" x2="470" y2="264" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="85,287 112,287 112,341 58,341 58,314 85,314" fill="#fde047" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="85" y="366" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">A</text>
+  <rect x="168" y="314" width="54" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="195" y="287" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="195" y="366" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">B</text>
+  <rect x="278" y="314" width="54" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="278" y="287" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="305" y="366" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">C</text>
+  <rect x="388" y="287" width="54" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="388" y="314" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <rect x="415" y="314" width="27" height="27" fill="#fde047" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="415" y="366" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Arial, sans-serif">D</text>
+</svg>

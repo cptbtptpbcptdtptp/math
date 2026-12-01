@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300">
+  <rect x="0" y="0" width="380" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="112" y="42" text-anchor="end" dominant-baseline="central" font-family="PingFang SC, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155">目标形状：</text>
+  <circle cx="136" cy="42" r="16" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="168" cy="42" r="16" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="200" cy="42" r="16" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="36" y1="76" x2="344" y2="76" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <circle cx="190.0" cy="114.0" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="165.0" cy="157.3" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="215.0" cy="157.3" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="140.0" cy="200.6" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="190.0" cy="200.6" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="240.0" cy="200.6" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="115.0" cy="243.9" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="165.0" cy="243.9" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="215.0" cy="243.9" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="265.0" cy="243.9" r="25" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+</svg>

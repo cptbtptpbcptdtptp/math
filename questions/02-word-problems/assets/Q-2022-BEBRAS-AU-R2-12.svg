@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 424" width="700" height="424">
+  <rect x="2" y="2" width="696" height="420" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="165" y="28" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">初始 4×4 图形棋盘</text>
+  <text x="495" y="28" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">依次执行 4 次两两交换</text>
+  <rect x="75" y="42" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(98.0,65.0) scale(0.92)"><polygon points="0.0,-17.0 4.2,-10.2 12.0,-12.0 10.2,-4.2 17.0,0.0 10.2,4.2 12.0,12.0 4.2,10.2 0.0,17.0 -4.2,10.2 -12.0,12.0 -10.2,4.2 -17.0,0.0 -10.2,-4.2 -12.0,-12.0 -4.2,-10.2" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <rect x="121" y="42" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(144.0,65.0) scale(0.92)"><ellipse cx="0" cy="0" rx="16" ry="9" transform="rotate(-40)" fill="#fb923c"/><polygon points="0,-5 5,0 0,5 -5,0" fill="#1e293b"/></g>
+  <rect x="167" y="42" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(190.0,65.0) scale(0.92)"><circle cx="0" cy="0" r="16" fill="#4ade80"/><rect x="-5" y="-5" width="10" height="10" fill="#1e293b"/></g>
+  <rect x="213" y="42" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(236.0,65.0) scale(0.92)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#4ade80"/><polygon points="0,-5 5,0 0,5 -5,0" fill="#1e293b"/></g>
+  <rect x="75" y="88" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(98.0,111.0) scale(0.92)"><polygon points="-16,-13 16,-13 0,16" fill="#facc15"/><circle cx="0" cy="-4" r="4.5" fill="#1e293b"/></g>
+  <rect x="121" y="88" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(144.0,111.0) scale(0.92)"><polygon points="0.0,-17.0 5.3,-7.3 16.2,-5.3 8.6,2.8 10.0,13.8 0.0,9.0 -10.0,13.8 -8.6,2.8 -16.2,-5.3 -5.3,-7.3" fill="#f87171"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <rect x="167" y="88" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(190.0,111.0) scale(0.92)"><polygon points="0.0,-17.0 16.2,-5.3 10.0,13.8 -10.0,13.8 -16.2,-5.3" fill="#fcd34d"/><rect x="-4.5" y="-3.5" width="9" height="9" fill="#1e293b"/></g>
+  <rect x="213" y="88" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(236.0,111.0) scale(0.92)"><polygon points="0.0,-17.0 4.2,-4.2 17.0,0.0 4.2,4.2 0.0,17.0 -4.2,4.2 -17.0,0.0 -4.2,-4.2" fill="#f87171"/><circle cx="0" cy="0" r="4" fill="#1e293b"/></g>
+  <rect x="75" y="134" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(98.0,157.0) scale(0.92)"><polygon points="0.0,-17.0 16.2,-5.3 10.0,13.8 -10.0,13.8 -16.2,-5.3" fill="#60a5fa"/><circle cx="0" cy="1" r="4.5" fill="#1e293b"/></g>
+  <rect x="121" y="134" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(144.0,157.0) scale(0.92)"><polygon points="0.0,-17.0 5.3,-7.3 16.2,-5.3 8.6,2.8 10.0,13.8 0.0,9.0 -10.0,13.8 -8.6,2.8 -16.2,-5.3 -5.3,-7.3" fill="#4ade80"/><polygon points="0,-5 5,0 0,5 -5,0" fill="#1e293b"/></g>
+  <rect x="167" y="134" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(190.0,157.0) scale(0.92)"><ellipse cx="0" cy="0" rx="16" ry="9" transform="rotate(-40)" fill="#60a5fa"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <rect x="213" y="134" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(236.0,157.0) scale(0.92)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <rect x="75" y="180" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(98.0,203.0) scale(0.92)"><polygon points="0.0,-17.0 4.2,-4.2 17.0,0.0 4.2,4.2 0.0,17.0 -4.2,4.2 -17.0,0.0 -4.2,-4.2" fill="#fb923c"/><rect x="-4" y="-4" width="8" height="8" fill="#1e293b"/></g>
+  <rect x="121" y="180" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(144.0,203.0) scale(0.92)"><polygon points="-16,-13 16,-13 0,16" fill="#60a5fa"/><rect x="-4.5" y="-9" width="9" height="9" fill="#1e293b"/></g>
+  <rect x="167" y="180" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(190.0,203.0) scale(0.92)"><circle cx="0" cy="0" r="16" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <rect x="213" y="180" width="46" height="46" fill="#ffffff" stroke="#bae6fd" stroke-width="1.8"/>
+  <g transform="translate(236.0,203.0) scale(0.92)"><polygon points="0.0,-17.0 4.2,-10.2 12.0,-12.0 10.2,-4.2 17.0,0.0 10.2,4.2 12.0,12.0 4.2,10.2 0.0,17.0 -4.2,10.2 -12.0,12.0 -10.2,4.2 -17.0,0.0 -10.2,-4.2 -12.0,-12.0 -4.2,-10.2" fill="#f87171"/><polygon points="0,-5 5,0 0,5 -5,0" fill="#1e293b"/></g>
+  <text x="355" y="69" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b">第 1 步</text>
+  <g transform="translate(438.0,64.0) scale(0.85)"><polygon points="0.0,-17.0 5.3,-7.3 16.2,-5.3 8.6,2.8 10.0,13.8 0.0,9.0 -10.0,13.8 -8.6,2.8 -16.2,-5.3 -5.3,-7.3" fill="#4ade80"/><polygon points="0,-5 5,0 0,5 -5,0" fill="#1e293b"/></g>
+  <line x1="472.0" y1="58.0" x2="507.0" y2="58.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="514.0,58.0 507.0,61.9 507.0,54.1" fill="#475569"/>
+  <line x1="514.0" y1="70.0" x2="479.0" y2="70.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="472.0,70.0 479.0,66.2 479.0,73.8" fill="#475569"/>
+  <g transform="translate(548.0,64.0) scale(0.85)"><polygon points="-16,-13 16,-13 0,16" fill="#facc15"/><circle cx="0" cy="-4" r="4.5" fill="#1e293b"/></g>
+  <text x="355" y="115" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b">第 2 步</text>
+  <g transform="translate(438.0,110.0) scale(0.85)"><polygon points="-16,-13 16,-13 0,16" fill="#facc15"/><circle cx="0" cy="-4" r="4.5" fill="#1e293b"/></g>
+  <line x1="472.0" y1="104.0" x2="507.0" y2="104.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="514.0,104.0 507.0,107.8 507.0,100.2" fill="#475569"/>
+  <line x1="514.0" y1="116.0" x2="479.0" y2="116.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="472.0,116.0 479.0,112.2 479.0,119.8" fill="#475569"/>
+  <g transform="translate(548.0,110.0) scale(0.85)"><polygon points="0.0,-17.0 5.3,-7.3 16.2,-5.3 8.6,2.8 10.0,13.8 0.0,9.0 -10.0,13.8 -8.6,2.8 -16.2,-5.3 -5.3,-7.3" fill="#f87171"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <text x="355" y="161" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b">第 3 步</text>
+  <g transform="translate(438.0,156.0) scale(0.85)"><polygon points="0.0,-17.0 5.3,-7.3 16.2,-5.3 8.6,2.8 10.0,13.8 0.0,9.0 -10.0,13.8 -8.6,2.8 -16.2,-5.3 -5.3,-7.3" fill="#f87171"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <line x1="472.0" y1="150.0" x2="507.0" y2="150.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="514.0,150.0 507.0,153.8 507.0,146.2" fill="#475569"/>
+  <line x1="514.0" y1="162.0" x2="479.0" y2="162.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="472.0,162.0 479.0,158.2 479.0,165.8" fill="#475569"/>
+  <g transform="translate(548.0,156.0) scale(0.85)"><circle cx="0" cy="0" r="16" fill="#4ade80"/><rect x="-5" y="-5" width="10" height="10" fill="#1e293b"/></g>
+  <text x="355" y="207" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#64748b">第 4 步</text>
+  <g transform="translate(438.0,202.0) scale(0.85)"><circle cx="0" cy="0" r="16" fill="#4ade80"/><rect x="-5" y="-5" width="10" height="10" fill="#1e293b"/></g>
+  <line x1="472.0" y1="196.0" x2="507.0" y2="196.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="514.0,196.0 507.0,199.8 507.0,192.2" fill="#475569"/>
+  <line x1="514.0" y1="208.0" x2="479.0" y2="208.0" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><polygon points="472.0,208.0 479.0,204.2 479.0,211.8" fill="#475569"/>
+  <g transform="translate(548.0,202.0) scale(0.85)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <line x1="24" y1="242" x2="676" y2="242" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="6,5"/>
+  <text x="350" y="266" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f766e">4 次交换结束后，紫色菱形（含黑圆点）最终停在哪个格子？</text>
+  <rect x="44" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="70" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="96" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="122" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="44" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="70" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="96" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="122" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="44" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="70" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="96" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="122" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="44" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="70" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="96" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="122" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <g transform="translate(109.0,295.0) scale(0.56)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <text x="96" y="408" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(A)</text>
+  <rect x="212" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="238" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="264" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="290" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="212" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="238" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="264" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="290" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="212" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="238" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="264" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="290" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="212" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="238" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="264" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="290" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <g transform="translate(225.0,321.0) scale(0.56)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <text x="264" y="408" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(B)</text>
+  <rect x="380" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="432" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="458" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="380" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="432" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="458" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="380" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="432" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="458" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="380" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="406" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="432" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="458" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <g transform="translate(419.0,347.0) scale(0.56)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <text x="432" y="408" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(C)</text>
+  <rect x="548" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="574" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="600" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="626" y="282" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="548" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="574" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="600" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="626" y="308" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="548" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="574" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="600" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="626" y="334" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="548" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="574" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="600" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <rect x="626" y="360" width="26" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <g transform="translate(639.0,347.0) scale(0.56)"><polygon points="0,-17 17,0 0,17 -17,0" fill="#c084fc"/><circle cx="0" cy="0" r="4.5" fill="#1e293b"/></g>
+  <text x="600" y="408" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">(D)</text>
+</svg>

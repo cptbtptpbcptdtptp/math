@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 164" width="600" height="164">
+  <rect x="2" y="2" width="596" height="160" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M 28,82 A 56,56 0 0,1 140,82 Z" fill="#F87171" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 84,82 L 28,82 A 56,56 0 0,0 84,138 Z" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 84,82 L 84,138 A 56,56 0 0,0 140,82 Z" fill="#6EE7B7" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="84" y="58" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="61" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">6</text>
+  <text x="107" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">2</text>
+  <path d="M 172,82 A 56,56 0 0,1 284,82 Z" fill="#F87171" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 228,82 L 172,82 A 56,56 0 0,0 228,138 Z" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 228,82 L 228,138 A 56,56 0 0,0 284,82 Z" fill="#6EE7B7" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="228" y="58" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="205" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">7</text>
+  <text x="251" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">3</text>
+  <path d="M 316,82 A 56,56 0 0,1 428,82 Z" fill="#F87171" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 372,82 L 316,82 A 56,56 0 0,0 372,138 Z" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 372,82 L 372,138 A 56,56 0 0,0 428,82 Z" fill="#6EE7B7" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="372" y="58" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">6</text>
+  <text x="349" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">8</text>
+  <text x="395" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#DC2626" text-anchor="middle" dominant-baseline="central">?</text>
+  <path d="M 460,82 A 56,56 0 0,1 572,82 Z" fill="#F87171" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 516,82 L 460,82 A 56,56 0 0,0 516,138 Z" fill="#FBBF24" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 516,82 L 516,138 A 56,56 0 0,0 572,82 Z" fill="#6EE7B7" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="516" y="58" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">7</text>
+  <text x="493" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">9</text>
+  <text x="539" y="106" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="middle" dominant-baseline="central">5</text>
+</svg>

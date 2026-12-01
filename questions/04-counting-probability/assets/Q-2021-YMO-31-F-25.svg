@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250">
+  <rect x="0" y="0" width="600" height="250" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 3 rows x 8 columns matchstick grid: origin (44, 34), cell size 64x60 -->
+  <defs>
+    <!-- Horizontal matchstick of length 56 (centered within 64px cell span) -->
+    <g id="mh">
+      <line x1="5" y1="0" x2="53" y2="0" stroke="#c87533" stroke-width="4.2" stroke-linecap="round"/>
+      <line x1="6" y1="-1" x2="51" y2="-1" stroke="#e09a58" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+      <ellipse cx="55.5" cy="0" rx="5.2" ry="3.4" fill="#b91c1c"/>
+      <ellipse cx="54.2" cy="-1" rx="2.0" ry="1.0" fill="#ef4444" opacity="0.6"/>
+    </g>
+    <!-- Vertical matchstick of length 52 (centered within 60px cell span) -->
+    <g id="mv">
+      <line x1="0" y1="55" x2="0" y2="11" stroke="#c87533" stroke-width="4.2" stroke-linecap="round"/>
+      <line x1="-1" y1="54" x2="-1" y2="12" stroke="#e09a58" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+      <ellipse cx="0" cy="8.5" rx="3.4" ry="5.2" fill="#b91c1c"/>
+      <ellipse cx="-1" cy="7.2" rx="1.0" ry="2.0" fill="#ef4444" opacity="0.6"/>
+    </g>
+  </defs>
+
+  <!-- 4 rows x 8 horizontal matchsticks -->
+  <g transform="translate(44, 34)">
+    <!-- Row 0 (y=0) -->
+    <use href="#mh" x="0" y="0"/><use href="#mh" x="64" y="0"/><use href="#mh" x="128" y="0"/><use href="#mh" x="192" y="0"/>
+    <use href="#mh" x="256" y="0"/><use href="#mh" x="320" y="0"/><use href="#mh" x="384" y="0"/><use href="#mh" x="448" y="0"/>
+    <!-- Row 1 (y=60) -->
+    <use href="#mh" x="0" y="60"/><use href="#mh" x="64" y="60"/><use href="#mh" x="128" y="60"/><use href="#mh" x="192" y="60"/>
+    <use href="#mh" x="256" y="60"/><use href="#mh" x="320" y="60"/><use href="#mh" x="384" y="60"/><use href="#mh" x="448" y="60"/>
+    <!-- Row 2 (y=120) -->
+    <use href="#mh" x="0" y="120"/><use href="#mh" x="64" y="120"/><use href="#mh" x="128" y="120"/><use href="#mh" x="192" y="120"/>
+    <use href="#mh" x="256" y="120"/><use href="#mh" x="320" y="120"/><use href="#mh" x="384" y="120"/><use href="#mh" x="448" y="120"/>
+    <!-- Row 3 (y=180) -->
+    <use href="#mh" x="0" y="180"/><use href="#mh" x="64" y="180"/><use href="#mh" x="128" y="180"/><use href="#mh" x="192" y="180"/>
+    <use href="#mh" x="256" y="180"/><use href="#mh" x="320" y="180"/><use href="#mh" x="384" y="180"/><use href="#mh" x="448" y="180"/>
+
+    <!-- 3 rows x 9 vertical matchsticks -->
+    <!-- Band 0 (y=0..60) -->
+    <use href="#mv" x="0" y="0"/><use href="#mv" x="64" y="0"/><use href="#mv" x="128" y="0"/><use href="#mv" x="192" y="0"/>
+    <use href="#mv" x="256" y="0"/><use href="#mv" x="320" y="0"/><use href="#mv" x="384" y="0"/><use href="#mv" x="448" y="0"/><use href="#mv" x="512" y="0"/>
+    <!-- Band 1 (y=60..120) -->
+    <use href="#mv" x="0" y="60"/><use href="#mv" x="64" y="60"/><use href="#mv" x="128" y="60"/><use href="#mv" x="192" y="60"/>
+    <use href="#mv" x="256" y="60"/><use href="#mv" x="320" y="60"/><use href="#mv" x="384" y="60"/><use href="#mv" x="448" y="60"/><use href="#mv" x="512" y="60"/>
+    <!-- Band 2 (y=120..180) -->
+    <use href="#mv" x="0" y="120"/><use href="#mv" x="64" y="120"/><use href="#mv" x="128" y="120"/><use href="#mv" x="192" y="120"/>
+    <use href="#mv" x="256" y="120"/><use href="#mv" x="320" y="120"/><use href="#mv" x="384" y="120"/><use href="#mv" x="448" y="120"/><use href="#mv" x="512" y="120"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="240" height="260">
+  <rect x="4" y="4" width="232" height="252" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="44" y="24" width="152" height="212" rx="6" fill="#d97706" stroke="#78350f" stroke-width="2.2"/>
+  <rect x="54" y="34" width="132" height="192" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <rect x="148" y="39.0" width="32" height="26" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+  <text x="164" y="58.0" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">5</text>
+  <rect x="54" y="69.4" width="132" height="6" fill="#b45309"/>
+  <rect x="148" y="77.4" width="32" height="26" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+  <text x="164" y="96.4" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">4</text>
+  <rect x="54" y="107.8" width="132" height="6" fill="#b45309"/>
+  <rect x="148" y="115.8" width="32" height="26" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+  <text x="164" y="134.8" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">3</text>
+  <rect x="54" y="146.2" width="132" height="6" fill="#b45309"/>
+  <rect x="148" y="154.2" width="32" height="26" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+  <text x="164" y="173.2" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">2</text>
+  <rect x="54" y="184.6" width="132" height="6" fill="#b45309"/>
+  <rect x="148" y="192.6" width="32" height="26" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+  <text x="164" y="211.6" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="middle">1</text>
+</svg>

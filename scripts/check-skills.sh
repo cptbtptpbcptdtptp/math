@@ -29,9 +29,17 @@ for bucket in vault coaching diagnostic workflow; do
     fi
 
     # 4. Check mirrored docs/<bucket>/<name>.md exists
-    if [[ ! -f "$REPO/docs/$bucket/$name.md" ]]; then
+    mirror="$REPO/docs/$bucket/$name.md"
+    if [[ ! -f "$mirror" ]]; then
       echo "ERROR: missing mirrored doc docs/$bucket/$name.md"
       errors=$((errors + 1))
+    else
+      for section in 它的作用 何时使用 常见问题 生效标志; do
+        if ! grep -Fqx "## $section" "$mirror"; then
+          echo "ERROR: docs/$bucket/$name.md missing H2 ## $section"
+          errors=$((errors + 1))
+        fi
+      done
     fi
 
     # 5. Check referenced in top-level README.md & bucket README.md

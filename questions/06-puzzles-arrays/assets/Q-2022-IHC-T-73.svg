@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 215" width="280" height="215">
+  <rect x="1" y="1" width="278" height="213" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <polygon points="185.0,36.0 190.0,49.1 204.0,49.8 193.1,58.6 196.8,72.2 185.0,64.5 173.2,72.2 176.9,58.6 166.0,49.8 180.0,49.1" fill="#f59e0b" stroke="#92400e" stroke-width="2" stroke-linejoin="round"/>
+  <text x="72" y="122" text-anchor="middle" font-size="38" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>+</text>
+  <rect x="108" y="88" width="36" height="36" rx="4" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="185" y="122" text-anchor="middle" font-size="40" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>3</text>
+  <line x1="48" y1="140" x2="225" y2="140" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+  <text x="126" y="186" text-anchor="middle" font-size="40" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>2</text>
+  <text x="185" y="186" text-anchor="middle" font-size="40" font-weight="700" fill="#0f172a" font-family='-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif'>0</text>
+</svg>

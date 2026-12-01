@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="718" height="418" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <defs><marker id="da1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#7C2D12"/></marker></defs>
+  <rect x="240" y="16" width="240" height="162" rx="10" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5"/>
+  <polygon points="310.0,24.0 314.1,34.3 325.2,35.1 316.7,42.2 319.4,52.9 310.0,47.0 300.6,52.9 303.3,42.2 294.8,35.1 305.9,34.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M 337.0,40.0 Q 344.7,31.0 352.3,40.0 T 367.7,40.0 T 383.0,40.0" fill="none" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="410.0,24.0 414.1,34.3 425.2,35.1 416.7,42.2 419.4,52.9 410.0,47.0 400.6,52.9 403.3,42.2 394.8,35.1 405.9,34.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M 316.0,64.0 A 15,15 0 1,0 316.0,92.0 A 11.7,11.7 0 1,1 316.0,64.0 Z" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M 337.0,78.0 Q 344.7,69.0 352.3,78.0 T 367.7,78.0 T 383.0,78.0" fill="none" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 416.0,64.0 A 15,15 0 1,0 416.0,92.0 A 11.7,11.7 0 1,1 416.0,64.0 Z" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="310.0,100.0 314.1,110.3 325.2,111.1 316.7,118.2 319.4,128.9 310.0,123.0 300.6,128.9 303.3,118.2 294.8,111.1 305.9,110.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="341.0" y1="116.0" x2="379.0" y2="116.0" stroke="#7C2D12" stroke-width="2.5" marker-start="url(#da1)" marker-end="url(#da1)"/>
+  <path d="M 416.0,102.0 A 15,15 0 1,0 416.0,130.0 A 11.7,11.7 0 1,1 416.0,102.0 Z" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M 316.0,140.0 A 15,15 0 1,0 316.0,168.0 A 11.7,11.7 0 1,1 316.0,140.0 Z" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="341.0" y1="154.0" x2="379.0" y2="154.0" stroke="#7C2D12" stroke-width="2.5" marker-start="url(#da1)" marker-end="url(#da1)"/>
+  <polygon points="410.0,138.0 414.1,148.3 425.2,149.1 416.7,156.2 419.4,166.9 410.0,161.0 400.6,166.9 403.3,156.2 394.8,149.1 405.9,148.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <polygon points="140.0,208.0 144.1,218.3 155.2,219.1 146.7,226.2 149.4,236.9 140.0,231.0 130.6,236.9 133.3,226.2 124.8,219.1 135.9,218.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <path d="M 168.0,224.0 Q 176.3,215.0 184.7,224.0 T 201.3,224.0 T 218.0,224.0" fill="none" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="230" y="204" width="40" height="40" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <rect x="286" y="206" width="64" height="36" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="318" y="231" text-anchor="middle" font-size="22" font-weight="700" fill="#DC2626">?</text>
+  <rect x="366" y="204" width="40" height="40" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="386" y="231" text-anchor="middle" font-size="22" font-weight="700" fill="#DC2626">?</text>
+  <line x1="424.0" y1="224.0" x2="470.0" y2="224.0" stroke="#7C2D12" stroke-width="2.5" marker-start="url(#da1)" marker-end="url(#da1)"/>
+  <polygon points="500.0,208.0 504.1,218.3 515.2,219.1 506.7,226.2 509.4,236.9 500.0,231.0 490.6,236.9 493.3,226.2 484.8,219.1 495.9,218.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <text x="86" y="317" font-size="20" font-weight="700" fill="#0F172A">A.</text>
+  <line x1="124.0" y1="310.0" x2="164.0" y2="310.0" stroke="#7C2D12" stroke-width="2.5" marker-start="url(#da1)" marker-end="url(#da1)"/>
+  <polygon points="192.0,294.0 196.1,304.3 207.2,305.1 198.7,312.2 201.4,322.9 192.0,317.0 182.6,322.9 185.3,312.2 176.8,305.1 187.9,304.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <text x="296" y="317" font-size="20" font-weight="700" fill="#0F172A">B.</text>
+  <polygon points="346.0,294.0 350.1,304.3 361.2,305.1 352.7,312.2 355.4,322.9 346.0,317.0 336.6,322.9 339.3,312.2 330.8,305.1 341.9,304.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <line x1="376.0" y1="310.0" x2="416.0" y2="310.0" stroke="#7C2D12" stroke-width="2.5" marker-start="url(#da1)" marker-end="url(#da1)"/>
+  <text x="506" y="317" font-size="20" font-weight="700" fill="#0F172A">C.</text>
+  <line x1="544.0" y1="310.0" x2="584.0" y2="310.0" stroke="#7C2D12" stroke-width="2.5" marker-start="url(#da1)" marker-end="url(#da1)"/>
+  <path d="M 618.0,296.0 A 15,15 0 1,0 618.0,324.0 A 11.7,11.7 0 1,1 618.0,296.0 Z" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <text x="170" y="383" font-size="20" font-weight="700" fill="#0F172A">D.</text>
+  <path d="M 204.0,376.0 Q 212.0,367.0 220.0,376.0 T 236.0,376.0 T 252.0,376.0" fill="none" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="276.0,360.0 280.1,370.3 291.2,371.1 282.7,378.2 285.4,388.9 276.0,383.0 266.6,388.9 269.3,378.2 260.8,371.1 271.9,370.3" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+  <text x="420" y="383" font-size="20" font-weight="700" fill="#0F172A">E.</text>
+  <path d="M 454.0,376.0 Q 462.0,367.0 470.0,376.0 T 486.0,376.0 T 502.0,376.0" fill="none" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 532.0,362.0 A 15,15 0 1,0 532.0,390.0 A 11.7,11.7 0 1,1 532.0,362.0 Z" fill="#F59E0B" stroke="#D97706" stroke-width="1.2"/>
+</svg>

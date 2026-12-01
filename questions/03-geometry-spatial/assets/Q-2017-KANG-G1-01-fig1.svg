@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265" width="680" height="265">
+  <rect x="1" y="1" width="678" height="263" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <defs>
+    <g id="bfly">
+      <path d="M-2,-24 Q-8,-36 -15,-34 M2,-24 Q8,-36 15,-34" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M-3,-8 C-14,-34 -50,-38 -48,-12 C-47,4 -22,6 -3,2 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+      <path d="M3,-8 C14,-34 50,-38 48,-12 C47,4 22,6 3,2 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+      <path d="M-3,2 C-24,4 -42,14 -36,30 C-30,42 -10,36 -3,18 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+      <path d="M3,2 C24,4 42,14 36,30 C30,42 10,36 3,18 Z" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+      <ellipse cx="0" cy="4" rx="4" ry="22" fill="#1e293b"/>
+      <circle cx="0" cy="-20" r="4.5" fill="#1e293b"/>
+    </g>
+    <circle id="st-pink-lg" cx="0" cy="0" r="12" fill="#ec4899"/>
+    <circle id="st-blue-lg" cx="0" cy="0" r="12" fill="#38bdf8"/>
+    <circle id="st-blue-md" cx="0" cy="0" r="9.5" fill="#38bdf8"/>
+    <circle id="st-pink-md" cx="0" cy="0" r="9.5" fill="#ec4899"/>
+    <circle id="st-blue-sm" cx="0" cy="0" r="5" fill="#38bdf8"/>
+    <ellipse id="st-oval" cx="0" cy="0" rx="2.8" ry="7.2" fill="#111827"/>
+    <circle id="st-dot" cx="0" cy="0" r="3.8" fill="#111827"/>
+  </defs>
+
+  <text x="26" y="30" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">空白蝴蝶：</text>
+  <use href="#bfly" transform="translate(150, 56) scale(0.85)"/>
+
+  <text x="242" y="30" font-size="14" font-family="sans-serif" font-weight="bold" fill="#334155">可用的 6 张贴纸：</text>
+  <rect x="242" y="39" width="388" height="46" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+  <circle cx="286" cy="62" r="11" fill="#38bdf8"/>
+  <circle cx="332" cy="62" r="11" fill="#38bdf8"/>
+  <ellipse cx="386" cy="62" rx="3.4" ry="9" fill="#111827"/>
+  <ellipse cx="412" cy="62" rx="3.4" ry="9" fill="#111827"/>
+  <circle cx="476" cy="62" r="15" fill="#ec4899"/>
+  <circle cx="534" cy="62" r="15" fill="#ec4899"/>
+
+  <line x1="24" y1="106" x2="656" y2="106" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- (A) -->
+  <g transform="translate(76, 178)">
+    <use href="#bfly"/>
+    <use href="#st-pink-lg" transform="translate(-25, -13)"/>
+    <use href="#st-pink-lg" transform="translate(25, -13)"/>
+    <use href="#st-blue-md" transform="translate(-20, 21)"/>
+    <use href="#st-blue-md" transform="translate(20, 21)"/>
+    <use href="#st-oval" transform="translate(-20, 21)"/>
+    <use href="#st-oval" transform="translate(20, 21)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(A)</text>
+  </g>
+
+  <!-- (B) -->
+  <g transform="translate(208, 178)">
+    <use href="#bfly"/>
+    <use href="#st-pink-lg" transform="translate(-25, -13)"/>
+    <use href="#st-blue-sm" transform="translate(-25, -13)"/>
+    <use href="#st-pink-lg" transform="translate(25, -13)"/>
+    <use href="#st-blue-sm" transform="translate(25, -13)"/>
+    <use href="#st-blue-md" transform="translate(-20, 21)"/>
+    <use href="#st-dot" transform="translate(-20, 21)"/>
+    <use href="#st-blue-md" transform="translate(20, 21)"/>
+    <use href="#st-dot" transform="translate(20, 21)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(B)</text>
+  </g>
+
+  <!-- (C) -->
+  <g transform="translate(340, 178)">
+    <use href="#bfly"/>
+    <use href="#st-blue-lg" transform="translate(-25, -13)"/>
+    <use href="#st-dot" transform="translate(-25, -13)"/>
+    <use href="#st-blue-lg" transform="translate(25, -13)"/>
+    <use href="#st-dot" transform="translate(25, -13)"/>
+    <use href="#st-pink-md" transform="translate(-20, 21)"/>
+    <use href="#st-oval" transform="translate(-20, 21)"/>
+    <use href="#st-pink-md" transform="translate(20, 21)"/>
+    <use href="#st-oval" transform="translate(20, 21)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(C)</text>
+  </g>
+
+  <!-- (D) -->
+  <g transform="translate(472, 178)">
+    <use href="#bfly"/>
+    <use href="#st-pink-lg" transform="translate(-25, -13)"/>
+    <use href="#st-blue-sm" transform="translate(-25, -13)"/>
+    <use href="#st-pink-lg" transform="translate(25, -13)"/>
+    <use href="#st-blue-sm" transform="translate(25, -13)"/>
+    <use href="#st-blue-md" transform="translate(-20, 21)"/>
+    <use href="#st-oval" transform="translate(-20, 21)"/>
+    <use href="#st-blue-md" transform="translate(20, 21)"/>
+    <use href="#st-oval" transform="translate(20, 21)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(D)</text>
+  </g>
+
+  <!-- (E) -->
+  <g transform="translate(604, 178)">
+    <use href="#bfly"/>
+    <use href="#st-pink-lg" transform="translate(-25, -13)"/>
+    <use href="#st-dot" transform="translate(-25, -13)"/>
+    <use href="#st-pink-lg" transform="translate(25, -13)"/>
+    <use href="#st-dot" transform="translate(25, -13)"/>
+    <use href="#st-blue-md" transform="translate(-20, 21)"/>
+    <use href="#st-blue-md" transform="translate(20, 21)"/>
+    <text x="0" y="66" text-anchor="middle" font-size="15" font-family="sans-serif" font-weight="bold" fill="#1e293b">(E)</text>
+  </g>
+</svg>

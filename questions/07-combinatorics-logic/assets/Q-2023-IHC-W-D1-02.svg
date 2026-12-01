@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200">
+  <rect x="1" y="1" width="718" height="198" rx="12" ry="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g>
+    <!-- Base & fulcrum -->
+    <path d="M92,182 L148,182 L138,170 L102,170 Z" fill="#B45309" stroke="#78350F" stroke-width="1.8"/>
+    <polygon points="120,128 108,170 132,170" fill="#DC2626" stroke="#991B1B" stroke-width="1.8"/>
+    <!-- Tilted beam -->
+    <line x1="54.0" y1="144.5" x2="186.0" y2="111.5" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="120" cy="128" r="7" fill="#FDE047" stroke="#B45309" stroke-width="2"/>
+    <!-- Left pan & ball -->
+    <line x1="54.0" y1="144.5" x2="54.0" y2="132.5" stroke="#475569" stroke-width="3"/>
+    <path d="M22.0,128.5 Q54.0,138.5 86.0,128.5" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="54.0" cy="106.5" r="22" fill="#06B6D4" stroke="#0E7490" stroke-width="2.2"/>
+    <text x="54.0" y="114.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">1</text>
+    <!-- Right pan & ball -->
+    <line x1="186.0" y1="111.5" x2="186.0" y2="99.5" stroke="#475569" stroke-width="3"/>
+    <path d="M154.0,95.5 Q186.0,105.5 218.0,95.5" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="186.0" cy="73.5" r="22" fill="#F59E0B" stroke="#B45309" stroke-width="2.2"/>
+    <text x="186.0" y="81.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">2</text>
+  </g>
+  <g>
+    <!-- Base & fulcrum -->
+    <path d="M332,182 L388,182 L378,170 L342,170 Z" fill="#B45309" stroke="#78350F" stroke-width="1.8"/>
+    <polygon points="360,128 348,170 372,170" fill="#DC2626" stroke="#991B1B" stroke-width="1.8"/>
+    <!-- Tilted beam -->
+    <line x1="294.0" y1="111.5" x2="426.0" y2="144.5" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="360" cy="128" r="7" fill="#FDE047" stroke="#B45309" stroke-width="2"/>
+    <!-- Left pan & ball -->
+    <line x1="294.0" y1="111.5" x2="294.0" y2="99.5" stroke="#475569" stroke-width="3"/>
+    <path d="M262.0,95.5 Q294.0,105.5 326.0,95.5" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="294.0" cy="73.5" r="22" fill="#06B6D4" stroke="#0E7490" stroke-width="2.2"/>
+    <text x="294.0" y="81.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">1</text>
+    <!-- Right pan & ball -->
+    <line x1="426.0" y1="144.5" x2="426.0" y2="132.5" stroke="#475569" stroke-width="3"/>
+    <path d="M394.0,128.5 Q426.0,138.5 458.0,128.5" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="426.0" cy="106.5" r="22" fill="#EC4899" stroke="#9D174D" stroke-width="2.2"/>
+    <text x="426.0" y="114.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">3</text>
+  </g>
+  <g>
+    <!-- Base & fulcrum -->
+    <path d="M572,182 L628,182 L618,170 L582,170 Z" fill="#B45309" stroke="#78350F" stroke-width="1.8"/>
+    <polygon points="600,128 588,170 612,170" fill="#DC2626" stroke="#991B1B" stroke-width="1.8"/>
+    <!-- Tilted beam -->
+    <line x1="534.0" y1="111.5" x2="666.0" y2="144.5" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="600" cy="128" r="7" fill="#FDE047" stroke="#B45309" stroke-width="2"/>
+    <!-- Left pan & ball -->
+    <line x1="534.0" y1="111.5" x2="534.0" y2="99.5" stroke="#475569" stroke-width="3"/>
+    <path d="M502.0,95.5 Q534.0,105.5 566.0,95.5" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="534.0" cy="73.5" r="22" fill="#EF4444" stroke="#991B1B" stroke-width="2.2"/>
+    <text x="534.0" y="81.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">4</text>
+    <!-- Right pan & ball -->
+    <line x1="666.0" y1="144.5" x2="666.0" y2="132.5" stroke="#475569" stroke-width="3"/>
+    <path d="M634.0,128.5 Q666.0,138.5 698.0,128.5" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="666.0" cy="106.5" r="22" fill="#F59E0B" stroke="#B45309" stroke-width="2.2"/>
+    <text x="666.0" y="114.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">2</text>
+  </g>
+</svg>

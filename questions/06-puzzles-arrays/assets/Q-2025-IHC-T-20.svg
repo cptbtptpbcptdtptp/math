@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" width="320" height="224">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="316" height="220" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="160.0,34.0 142.0,67.3 178.0,67.3" fill="#38BDF8" stroke="#0369A1" stroke-width="2"/>
+  <polygon points="220.0,34.0 202.0,67.3 238.0,67.3" fill="#38BDF8" stroke="#0369A1" stroke-width="2"/>
+  <text x="95" y="120" text-anchor="middle" font-size="34" font-weight="700" fill="#0F172A">+</text>
+  <polygon points="160.0,92.0 142.0,125.3 178.0,125.3" fill="#38BDF8" stroke="#0369A1" stroke-width="2"/>
+  <polygon points="220.0,92.0 235.3,110.0 220.0,128.0 204.7,110.0" fill="#F472B6" stroke="#BE185D" stroke-width="2"/>
+  <line x1="65" y1="142" x2="255" y2="142" stroke="#0F172A" stroke-width="3"/>
+  <polygon points="100.0,159.0 105.0,171.1 118.1,172.1 108.1,180.6 111.2,193.4 100.0,186.5 88.8,193.4 91.9,180.6 81.9,172.1 95.0,171.1" fill="#FB923C" stroke="#C2410C" stroke-width="1.8"/>
+  <polygon points="160.0,160.0 175.3,178.0 160.0,196.0 144.7,178.0" fill="#F472B6" stroke="#BE185D" stroke-width="2"/>
+  <polygon points="220.0,160.0 202.0,193.3 238.0,193.3" fill="#38BDF8" stroke="#0369A1" stroke-width="2"/>
+</svg>

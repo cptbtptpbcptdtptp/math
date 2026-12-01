@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect x="4" y="4" width="312" height="212" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <!-- Row 1: □ △ -->
+  <rect x="148" y="34" width="34" height="34" rx="3" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.6"/>
+  <polygon points="225,36.0 207.2,67.5 242.8,67.5" fill="#ECFDF5" stroke="#059669" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Row 2: + ○ □ -->
+  <text x="64" y="122" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#334155" text-anchor="middle">+</text>
+  <circle cx="165" cy="110" r="18" fill="#FFF7ED" stroke="#EA580C" stroke-width="2.6"/>
+  <rect x="208" y="93" width="34" height="34" rx="3" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.6"/>
+  <!-- Bar -->
+  <line x1="48" y1="144" x2="262" y2="144" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+  <!-- Row 3: △ 8 ☆ -->
+  <polygon points="105,161.0 87.2,192.4 122.8,192.4" fill="#ECFDF5" stroke="#059669" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="165" y="188" font-family="ui-sans-serif, -apple-system, sans-serif" font-size="34" font-weight="700" fill="#1E293B" text-anchor="middle">8</text>
+  <polygon points="225.0,159.0 229.4,170.9 242.1,171.4 232.1,179.3 235.6,191.6 225.0,184.5 214.4,191.6 217.9,179.3 207.9,171.4 220.6,170.9" fill="#FEFCE8" stroke="#CA8A04" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

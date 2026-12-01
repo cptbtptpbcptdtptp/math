@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 258" width="496" height="258">
+  <rect x="1" y="1" width="494" height="256" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="48,46 112,72 112,210 48,184" fill="#E7DFD3" stroke="#475569" stroke-width="1.8"/>
+  <rect x="112" y="72" width="90" height="138" fill="#D6CCBC" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 92,134 Q 124,116 154,136" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="158,139 146,138 153,128" fill="#1E293B"/>
+  <text x="128" y="238" text-anchor="middle" font-size="15" fill="#475569" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">① 从中间对折</text>
+  <line x1="234" y1="140" x2="288" y2="140" stroke="#94A3B8" stroke-width="2.5"/>
+  <polygon points="296,140 284,133 284,147" fill="#94A3B8"/>
+  <rect x="344" y="72" width="92" height="138" fill="#D6CCBC" stroke="#475569" stroke-width="1.8"/>
+  <line x1="344" y1="72" x2="344" y2="210" stroke="#1E293B" stroke-width="3.2"/>
+  <line x1="390" y1="56" x2="390" y2="226" stroke="#DC2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="322" y1="141" x2="458" y2="141" stroke="#DC2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="381" cy="28" r="7" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <circle cx="399" cy="28" r="7" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+  <line x1="385" y1="34" x2="398" y2="56" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="395" y1="34" x2="382" y2="56" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="390" y="238" text-anchor="middle" font-size="15" fill="#475569" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">② 沿虚线剪开</text>
+</svg>

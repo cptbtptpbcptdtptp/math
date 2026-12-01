@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 244" width="630" height="244">
+  <rect x="1" y="1" width="628" height="242" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="34" y="54" width="186" height="36" rx="18" fill="#FACC15" stroke="#CA8A04" stroke-width="2"/>
+  <text x="148" y="79" text-anchor="middle" font-size="22" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">6</text>
+  <path d="M 220,72 L 260,44 A 42,42 0 1,0 260,100 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="2"/>
+  <circle cx="228" cy="52" r="4" fill="#1E293B"/>
+  <path d="M 230,72 L 244,64 L 244,80 Z" fill="#DC2626"/>
+  <circle cx="308" cy="72" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="308" y="79" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">+10</text>
+  <circle cx="374" cy="72" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="374" y="79" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">+9</text>
+  <circle cx="440" cy="72" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="440" y="79" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">-5</text>
+  <circle cx="506" cy="72" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="506" y="79" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">+21</text>
+  <circle cx="572" cy="72" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="572" y="79" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">-14</text>
+  <circle cx="572" cy="134" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="572" y="141" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">+17</text>
+  <circle cx="572" cy="196" r="25" fill="#FDE047" stroke="#CA8A04" stroke-width="2"/>
+  <text x="572" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#1E293B" font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">-30</text>
+</svg>

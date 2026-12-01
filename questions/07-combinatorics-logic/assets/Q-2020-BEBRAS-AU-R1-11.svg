@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" font-family="PingFang SC, Microsoft YaHei, Helvetica Neue, Arial, sans-serif">
+  <rect x="1" y="1" width="698" height="438" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="350" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">海狸王汉堡配料表（配料字母顺序打乱）与 4 个备选汉堡</text>
+  <rect x="42" y="46" width="616" height="148" rx="10" fill="#F8FAFC" stroke="#0369A1" stroke-width="1.6"/>
+  <line x1="42" y1="152" x2="658" y2="152" stroke="#CBD5E1" stroke-width="1.4"/>
+  <line x1="126" y1="46" x2="126" y2="194" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="84" y="104" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">汉堡</text>
+  <text x="84" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">配料代码</text>
+  <path d="M 154 130 L 230 130 Q 230 142 216 142 L 168 142 Q 154 142 154 130 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <rect x="152" y="118" width="80" height="12" rx="5" fill="#451A03" stroke="#292524" stroke-width="1"/>
+  <path d="M 148 117 Q 156 109 166 117 Q 176 123 186 115 Q 196 109 206 117 Q 216 123 226 115 Q 234 111 236 119 L 230 123 L 154 123 Z" fill="#16A34A" stroke="#15803D" stroke-width="1"/>
+  <path d="M 154 111 Q 154 87 192 87 Q 230 87 230 111 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="176" cy="99" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="188" cy="94" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="202" cy="97" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="212" cy="103" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="184" cy="105" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="198" cy="105" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="192" y="178" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">C, F</text>
+  <line x1="259" y1="46" x2="259" y2="194" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 287 130 L 363 130 Q 363 142 349 142 L 301 142 Q 287 142 287 130 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <polygon points="281,125 369,125 361,133 325,137 289,133" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
+  <rect x="286" y="111" width="78" height="12" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <line x1="299" y1="117" x2="351" y2="117" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <rect x="286" y="103" width="78" height="8" rx="3" fill="#EF4444" stroke="#B91C1C" stroke-width="1"/>
+  <path d="M 287 104 Q 287 80 325 80 Q 363 80 363 104 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="309" cy="92" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="321" cy="87" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="335" cy="90" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="345" cy="96" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="317" cy="98" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="331" cy="98" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="325" y="178" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">A, B, E</text>
+  <line x1="392" y1="46" x2="392" y2="194" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 420 130 L 496 130 Q 496 142 482 142 L 434 142 Q 420 142 420 130 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <path d="M 414 128 Q 422 120 432 128 Q 442 134 452 126 Q 462 120 472 128 Q 482 134 492 126 Q 500 122 502 130 L 496 134 L 420 134 Z" fill="#16A34A" stroke="#15803D" stroke-width="1"/>
+  <rect x="419" y="110" width="78" height="12" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <line x1="432" y1="116" x2="484" y2="116" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <polygon points="414,106 502,106 494,114 458,118 422,114" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
+  <path d="M 420 104 Q 420 80 458 80 Q 496 80 496 104 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="442" cy="92" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="454" cy="87" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="468" cy="90" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="478" cy="96" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="450" cy="98" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="464" cy="98" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="458" y="178" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">B, E, F</text>
+  <line x1="525" y1="46" x2="525" y2="194" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 553 130 L 629 130 Q 629 142 615 142 L 567 142 Q 553 142 553 130 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <rect x="551" y="118" width="80" height="12" rx="5" fill="#451A03" stroke="#292524" stroke-width="1"/>
+  <polygon points="547,114 635,114 627,122 591,126 555,122" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
+  <rect x="555" y="101" width="72" height="10" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="567" y1="101" x2="567" y2="111" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="579" y1="101" x2="579" y2="111" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="591" y1="101" x2="591" y2="111" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="603" y1="101" x2="603" y2="111" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="615" y1="101" x2="615" y2="111" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 553 102 Q 553 78 591 78 Q 629 78 629 102 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="575" cy="90" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="587" cy="85" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="601" cy="88" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="611" cy="94" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="583" cy="96" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="597" cy="96" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="591" y="178" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">B, C, D</text>
+  <text x="350" y="220" text-anchor="middle" font-size="12.5" fill="#475569">6 种夹心：绿生菜 · 深褐牛肉饼 · 亮红番茄 · 橙色鸡排 · 黄色芝士 · 白色条纹洋葱</text>
+  <rect x="42" y="242" width="142" height="156" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.6"/>
+  <path d="M 75 348 L 151 348 Q 151 360 137 360 L 89 360 Q 75 360 75 348 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <rect x="74" y="339" width="78" height="8" rx="3" fill="#EF4444" stroke="#B91C1C" stroke-width="1"/>
+  <rect x="74" y="328" width="78" height="12" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <line x1="87" y1="334" x2="139" y2="334" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <path d="M 69 327 Q 77 319 87 327 Q 97 333 107 325 Q 117 319 127 327 Q 137 333 147 325 Q 155 321 157 329 L 151 333 L 75 333 Z" fill="#16A34A" stroke="#15803D" stroke-width="1"/>
+  <path d="M 75 321 Q 75 297 113 297 Q 151 297 151 321 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="97" cy="309" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="109" cy="304" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="123" cy="307" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="133" cy="313" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="105" cy="315" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="119" cy="315" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="113" y="384" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">(A)</text>
+  <rect x="200" y="242" width="142" height="156" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.6"/>
+  <path d="M 233 348 L 309 348 Q 309 360 295 360 L 247 360 Q 233 360 233 348 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <polygon points="227,343 315,343 307,351 271,355 235,351" fill="#FACC15" stroke="#CA8A04" stroke-width="1"/>
+  <rect x="232" y="329" width="78" height="12" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <line x1="245" y1="335" x2="297" y2="335" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <rect x="232" y="321" width="78" height="8" rx="3" fill="#EF4444" stroke="#B91C1C" stroke-width="1"/>
+  <path d="M 233 322 Q 233 298 271 298 Q 309 298 309 322 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="255" cy="310" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="267" cy="305" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="281" cy="308" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="291" cy="314" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="263" cy="316" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="277" cy="316" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="271" y="384" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">(B)</text>
+  <rect x="358" y="242" width="142" height="156" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.6"/>
+  <path d="M 391 348 L 467 348 Q 467 360 453 360 L 405 360 Q 391 360 391 348 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <rect x="390" y="339" width="78" height="8" rx="3" fill="#EF4444" stroke="#B91C1C" stroke-width="1"/>
+  <rect x="389" y="328" width="80" height="12" rx="5" fill="#451A03" stroke="#292524" stroke-width="1"/>
+  <path d="M 385 327 Q 393 319 403 327 Q 413 333 423 325 Q 433 319 443 327 Q 453 333 463 325 Q 471 321 473 329 L 467 333 L 391 333 Z" fill="#16A34A" stroke="#15803D" stroke-width="1"/>
+  <path d="M 391 321 Q 391 297 429 297 Q 467 297 467 321 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="413" cy="309" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="425" cy="304" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="439" cy="307" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="449" cy="313" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="421" cy="315" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="435" cy="315" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="429" y="384" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">(C)</text>
+  <rect x="516" y="242" width="142" height="156" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.6"/>
+  <path d="M 549 348 L 625 348 Q 625 360 611 360 L 563 360 Q 549 360 549 348 Z" fill="#D97706" stroke="#92400E" stroke-width="1.2"/>
+  <path d="M 543 346 Q 551 338 561 346 Q 571 352 581 344 Q 591 338 601 346 Q 611 352 621 344 Q 629 340 631 348 L 625 352 L 549 352 Z" fill="#16A34A" stroke="#15803D" stroke-width="1"/>
+  <rect x="548" y="328" width="78" height="12" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="1"/>
+  <line x1="561" y1="334" x2="613" y2="334" stroke="#FDBA74" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <rect x="551" y="318" width="72" height="10" rx="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="563" y1="318" x2="563" y2="328" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="575" y1="318" x2="575" y2="328" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="587" y1="318" x2="587" y2="328" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="599" y1="318" x2="599" y2="328" stroke="#CBD5E1" stroke-width="1.2"/>
+  <line x1="611" y1="318" x2="611" y2="328" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 549 319 Q 549 295 587 295 Q 625 295 625 319 Z" fill="#F59E0B" stroke="#92400E" stroke-width="1.2"/>
+  <ellipse cx="571" cy="307" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="583" cy="302" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="597" cy="305" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="607" cy="311" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="579" cy="313" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <ellipse cx="593" cy="313" rx="2.2" ry="1.2" fill="#FEF3C7"/>
+  <text x="587" y="384" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">(D)</text>
+  <text x="350" y="424" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">问：下面哪一个汉堡恰好包含配料 A、E、F？</text>
+</svg>

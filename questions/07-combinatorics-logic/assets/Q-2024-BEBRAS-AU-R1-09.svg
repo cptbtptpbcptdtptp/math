@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="676" height="436" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="148" y="42" width="44" height="168" rx="6" fill="#E2E8F0"/>
+  <rect x="238" y="42" width="44" height="168" rx="6" fill="#E2E8F0"/>
+  <rect x="328" y="42" width="44" height="168" rx="6" fill="#E2E8F0"/>
+  <rect x="148" y="172" width="380" height="38" rx="6" fill="#CBD5E1"/>
+  <rect x="148" y="22" width="44" height="24" rx="5" fill="#334155"/>
+  <text x="170" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <rect x="238" y="22" width="44" height="24" rx="5" fill="#334155"/>
+  <text x="260" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+  <rect x="328" y="22" width="44" height="24" rx="5" fill="#334155"/>
+  <text x="350" y="39" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="210" y="197" text-anchor="middle" font-size="18" font-weight="700" fill="#475569">→</text>
+  <text x="300" y="197" text-anchor="middle" font-size="18" font-weight="700" fill="#475569">→</text>
+  <text x="390" y="197" text-anchor="middle" font-size="18" font-weight="700" fill="#475569">→</text>
+  <text x="470" y="197" text-anchor="middle" font-size="18" font-weight="700" fill="#475569">→</text>
+  <text x="536" y="196" font-size="12" font-weight="700" fill="#0F172A">先出发的在前 →</text>
+  <path d="M 158,93 L 160,74 Q 170,67 180,74 L 182,93 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.4"/><rect x="164" y="82" width="12" height="7" rx="2" fill="#93C5FD"/><text x="170" y="81" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">蓝</text>
+  <rect x="154" y="129" width="32" height="22" rx="4" fill="#16A34A" stroke="#14532D" stroke-width="1.4"/><rect x="164" y="125" width="12" height="4" rx="1.5" fill="none" stroke="#14532D" stroke-width="2"/><text x="170" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">绿</text>
+  <ellipse cx="260" cy="84" rx="14" ry="11" fill="#D4A373" stroke="#78350F" stroke-width="1.4"/><polygon points="255,74 265,74 268,68 252,68" fill="#D4A373" stroke="#78350F" stroke-width="1.2"/><text x="260" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="#451A03">袋</text>
+  <ellipse cx="254" cy="140" rx="10" ry="10" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><ellipse cx="268" cy="140" rx="7" ry="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><text x="260" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">红</text>
+  <rect x="335" y="55" width="30" height="22" rx="4" fill="#14B8A6" stroke="#115E59" stroke-width="1.4"/><circle cx="334" cy="74" r="2.5" fill="#0F172A"/><circle cx="334" cy="58" r="2.5" fill="#0F172A"/><text x="350" y="70" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">青</text>
+  <rect x="335" y="97" width="30" height="22" rx="4" fill="#F472B6" stroke="#9D174D" stroke-width="1.4"/><circle cx="341" cy="103" r="2" fill="#FFFFFF"/><circle cx="359" cy="113" r="2" fill="#FFFFFF"/><text x="350" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">粉</text>
+  <rect x="334" y="140" width="32" height="20" rx="3" fill="#92400E" stroke="#451A03" stroke-width="1.4"/><line x1="334" y1="148" x2="366" y2="148" stroke="#FDE68A" stroke-width="1.5"/><text x="350" y="157" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">棕</text>
+  <text x="34" y="253" font-size="15" font-weight="700" fill="#0F172A">(A)</text>
+  <rect x="64" y="228" width="584" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="84" y="254" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <text x="628" y="254" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <rect x="117" y="237" width="30" height="22" rx="4" fill="#14B8A6" stroke="#115E59" stroke-width="1.4"/><circle cx="116" cy="256" r="2.5" fill="#0F172A"/><circle cx="116" cy="240" r="2.5" fill="#0F172A"/><text x="132" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">青</text>
+  <ellipse cx="208" cy="250" rx="14" ry="11" fill="#D4A373" stroke="#78350F" stroke-width="1.4"/><polygon points="203,240 213,240 216,234 200,234" fill="#D4A373" stroke="#78350F" stroke-width="1.2"/><text x="208" y="254" text-anchor="middle" font-size="10" font-weight="700" fill="#451A03">袋</text>
+  <rect x="269" y="237" width="30" height="22" rx="4" fill="#F472B6" stroke="#9D174D" stroke-width="1.4"/><circle cx="275" cy="243" r="2" fill="#FFFFFF"/><circle cx="293" cy="253" r="2" fill="#FFFFFF"/><text x="284" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">粉</text>
+  <rect x="344" y="238" width="32" height="20" rx="3" fill="#92400E" stroke="#451A03" stroke-width="1.4"/><line x1="344" y1="246" x2="376" y2="246" stroke="#FDE68A" stroke-width="1.5"/><text x="360" y="255" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">棕</text>
+  <path d="M 424,259 L 426,240 Q 436,233 446,240 L 448,259 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.4"/><rect x="430" y="248" width="12" height="7" rx="2" fill="#93C5FD"/><text x="436" y="247" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">蓝</text>
+  <rect x="496" y="237" width="32" height="22" rx="4" fill="#16A34A" stroke="#14532D" stroke-width="1.4"/><rect x="506" y="233" width="12" height="4" rx="1.5" fill="none" stroke="#14532D" stroke-width="2"/><text x="512" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">绿</text>
+  <ellipse cx="582" cy="248" rx="10" ry="10" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><ellipse cx="596" cy="248" rx="7" ry="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><text x="588" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">红</text>
+  <text x="34" y="301" font-size="15" font-weight="700" fill="#0F172A">(B)</text>
+  <rect x="64" y="276" width="584" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="84" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <text x="628" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <rect x="116" y="285" width="32" height="22" rx="4" fill="#16A34A" stroke="#14532D" stroke-width="1.4"/><rect x="126" y="281" width="12" height="4" rx="1.5" fill="none" stroke="#14532D" stroke-width="2"/><text x="132" y="300" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">绿</text>
+  <path d="M 196,307 L 198,288 Q 208,281 218,288 L 220,307 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.4"/><rect x="202" y="296" width="12" height="7" rx="2" fill="#93C5FD"/><text x="208" y="295" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">蓝</text>
+  <ellipse cx="278" cy="296" rx="10" ry="10" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><ellipse cx="292" cy="296" rx="7" ry="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><text x="284" y="300" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">红</text>
+  <ellipse cx="360" cy="298" rx="14" ry="11" fill="#D4A373" stroke="#78350F" stroke-width="1.4"/><polygon points="355,288 365,288 368,282 352,282" fill="#D4A373" stroke="#78350F" stroke-width="1.2"/><text x="360" y="302" text-anchor="middle" font-size="10" font-weight="700" fill="#451A03">袋</text>
+  <rect x="421" y="285" width="30" height="22" rx="4" fill="#14B8A6" stroke="#115E59" stroke-width="1.4"/><circle cx="420" cy="304" r="2.5" fill="#0F172A"/><circle cx="420" cy="288" r="2.5" fill="#0F172A"/><text x="436" y="300" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">青</text>
+  <rect x="497" y="285" width="30" height="22" rx="4" fill="#F472B6" stroke="#9D174D" stroke-width="1.4"/><circle cx="503" cy="291" r="2" fill="#FFFFFF"/><circle cx="521" cy="301" r="2" fill="#FFFFFF"/><text x="512" y="300" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">粉</text>
+  <rect x="572" y="286" width="32" height="20" rx="3" fill="#92400E" stroke="#451A03" stroke-width="1.4"/><line x1="572" y1="294" x2="604" y2="294" stroke="#FDE68A" stroke-width="1.5"/><text x="588" y="303" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">棕</text>
+  <text x="34" y="349" font-size="15" font-weight="700" fill="#0F172A">(C)</text>
+  <rect x="64" y="324" width="584" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="84" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <text x="628" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <path d="M 120,355 L 122,336 Q 132,329 142,336 L 144,355 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.4"/><rect x="126" y="344" width="12" height="7" rx="2" fill="#93C5FD"/><text x="132" y="343" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">蓝</text>
+  <rect x="192" y="333" width="32" height="22" rx="4" fill="#16A34A" stroke="#14532D" stroke-width="1.4"/><rect x="202" y="329" width="12" height="4" rx="1.5" fill="none" stroke="#14532D" stroke-width="2"/><text x="208" y="348" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">绿</text>
+  <ellipse cx="278" cy="344" rx="10" ry="10" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><ellipse cx="292" cy="344" rx="7" ry="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><text x="284" y="348" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">红</text>
+  <ellipse cx="360" cy="346" rx="14" ry="11" fill="#D4A373" stroke="#78350F" stroke-width="1.4"/><polygon points="355,336 365,336 368,330 352,330" fill="#D4A373" stroke="#78350F" stroke-width="1.2"/><text x="360" y="350" text-anchor="middle" font-size="10" font-weight="700" fill="#451A03">袋</text>
+  <rect x="421" y="333" width="30" height="22" rx="4" fill="#14B8A6" stroke="#115E59" stroke-width="1.4"/><circle cx="420" cy="352" r="2.5" fill="#0F172A"/><circle cx="420" cy="336" r="2.5" fill="#0F172A"/><text x="436" y="348" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">青</text>
+  <rect x="497" y="333" width="30" height="22" rx="4" fill="#F472B6" stroke="#9D174D" stroke-width="1.4"/><circle cx="503" cy="339" r="2" fill="#FFFFFF"/><circle cx="521" cy="349" r="2" fill="#FFFFFF"/><text x="512" y="348" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">粉</text>
+  <rect x="572" y="334" width="32" height="20" rx="3" fill="#92400E" stroke="#451A03" stroke-width="1.4"/><line x1="572" y1="342" x2="604" y2="342" stroke="#FDE68A" stroke-width="1.5"/><text x="588" y="351" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">棕</text>
+  <text x="34" y="397" font-size="15" font-weight="700" fill="#0F172A">(D)</text>
+  <rect x="64" y="372" width="584" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="84" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <text x="628" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#0F766E">→</text>
+  <rect x="116" y="381" width="32" height="22" rx="4" fill="#16A34A" stroke="#14532D" stroke-width="1.4"/><rect x="126" y="377" width="12" height="4" rx="1.5" fill="none" stroke="#14532D" stroke-width="2"/><text x="132" y="396" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">绿</text>
+  <path d="M 196,403 L 198,384 Q 208,377 218,384 L 220,403 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.4"/><rect x="202" y="392" width="12" height="7" rx="2" fill="#93C5FD"/><text x="208" y="391" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">蓝</text>
+  <rect x="268" y="382" width="32" height="20" rx="3" fill="#92400E" stroke="#451A03" stroke-width="1.4"/><line x1="268" y1="390" x2="300" y2="390" stroke="#FDE68A" stroke-width="1.5"/><text x="284" y="399" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">棕</text>
+  <rect x="345" y="381" width="30" height="22" rx="4" fill="#F472B6" stroke="#9D174D" stroke-width="1.4"/><circle cx="351" cy="387" r="2" fill="#FFFFFF"/><circle cx="369" cy="397" r="2" fill="#FFFFFF"/><text x="360" y="396" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">粉</text>
+  <rect x="421" y="381" width="30" height="22" rx="4" fill="#14B8A6" stroke="#115E59" stroke-width="1.4"/><circle cx="420" cy="400" r="2.5" fill="#0F172A"/><circle cx="420" cy="384" r="2.5" fill="#0F172A"/><text x="436" y="396" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">青</text>
+  <ellipse cx="506" cy="392" rx="10" ry="10" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><ellipse cx="520" cy="392" rx="7" ry="7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.4"/><text x="512" y="396" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">红</text>
+  <ellipse cx="588" cy="394" rx="14" ry="11" fill="#D4A373" stroke="#78350F" stroke-width="1.4"/><polygon points="583,384 593,384 596,378 580,378" fill="#D4A373" stroke="#78350F" stroke-width="1.2"/><text x="588" y="398" text-anchor="middle" font-size="10" font-weight="700" fill="#451A03">袋</text>
+</svg>

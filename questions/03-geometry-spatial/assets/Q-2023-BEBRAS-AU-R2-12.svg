@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 286" width="640" height="286">
+  <rect x="2" y="2" width="636" height="282" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="320" y="28" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">方格机器人指令示例：URDL（回到中心起点）</text>
+  <defs><marker id="marr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/></marker></defs>
+  <rect x="44" y="48" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="88" y="48" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="132" y="48" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="176" y="48" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="220" y="48" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="44" y="92" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="88" y="92" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="132" y="92" width="44" height="44" fill="#E0F2FE" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="176" y="92" width="44" height="44" fill="#E0F2FE" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="220" y="92" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="44" y="136" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="88" y="136" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="132" y="136" width="44" height="44" fill="#FEF08A" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="176" y="136" width="44" height="44" fill="#E0F2FE" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="220" y="136" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="44" y="180" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="88" y="180" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="132" y="180" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="176" y="180" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="220" y="180" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="44" y="224" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="88" y="224" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="132" y="224" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="176" y="224" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="220" y="224" width="44" height="44" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <rect x="132" y="136" width="44" height="44" fill="none" stroke="#CA8A04" stroke-width="2.6"/>
+  <line x1="154.0" y1="147.0" x2="154.0" y2="122.0" stroke="#1D4ED8" stroke-width="2.6" marker-end="url(#marr)"/>
+  <line x1="164.0" y1="114.0" x2="188.0" y2="114.0" stroke="#1D4ED8" stroke-width="2.6" marker-end="url(#marr)"/>
+  <line x1="198.0" y1="124.0" x2="198.0" y2="148.0" stroke="#1D4ED8" stroke-width="2.6" marker-end="url(#marr)"/>
+  <line x1="188.0" y1="167.0" x2="166.0" y2="167.0" stroke="#1D4ED8" stroke-width="2.6" marker-end="url(#marr)"/>
+  <circle cx="141.0" cy="132.5" r="7.5" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="141.0" y="136.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="800" fill="#1D4ED8">U</text>
+  <circle cx="176.0" cy="99.5" r="7.5" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="176.0" y="103.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="800" fill="#1D4ED8">R</text>
+  <circle cx="211.0" cy="132.5" r="7.5" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="211.0" y="136.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="800" fill="#1D4ED8">D</text>
+  <circle cx="176.0" cy="172.5" r="7.5" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="176.0" y="176.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="800" fill="#1D4ED8">L</text>
+  <text x="154.0" y="160.0" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="800" fill="#854D0E">起点</text>
+  <rect x="292" y="48" width="318" height="220" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="451" y="78" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">四个移动指令含义</text>
+  <rect x="312" y="98" width="96" height="28" rx="6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="360" y="117" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="800" fill="#0369A1">U (Up)</text>
+  <text x="424" y="117" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">向上走 1 格</text>
+  <rect x="312" y="134" width="96" height="28" rx="6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="360" y="153" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="800" fill="#0369A1">D (Down)</text>
+  <text x="424" y="153" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">向下走 1 格</text>
+  <rect x="312" y="170" width="96" height="28" rx="6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="360" y="189" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="800" fill="#0369A1">L (Left)</text>
+  <text x="424" y="189" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">向左走 1 格</text>
+  <rect x="312" y="206" width="96" height="28" rx="6" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="360" y="225" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="800" fill="#0369A1">R (Right)</text>
+  <text x="424" y="225" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">向右走 1 格</text>
+  <text x="451" y="254" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#B45309">机器人每次都从 5×5 方格的中心格子出发</text>
+</svg>

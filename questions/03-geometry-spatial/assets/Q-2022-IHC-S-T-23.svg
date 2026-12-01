@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340">
+  <rect x="2" y="2" width="416" height="336" rx="12" ry="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <defs>
+    <marker id="antArr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <line x1="189" y1="68" x2="189" y2="216" stroke="#475569" stroke-width="2" stroke-dasharray="6,5"/>
+  <line x1="263" y1="68" x2="263" y2="290" stroke="#475569" stroke-width="2" stroke-dasharray="6,5"/>
+  <line x1="115" y1="142" x2="263" y2="142" stroke="#475569" stroke-width="2" stroke-dasharray="6,5"/>
+  <line x1="189" y1="216" x2="263" y2="216" stroke="#475569" stroke-width="2" stroke-dasharray="6,5"/>
+  <polygon points="115,68 337,68 337,142 263,142 263,216 337,216 337,290 189,290 189,216 115,216" fill="none" stroke="#1d4ed8" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="115" cy="68" r="6.5" fill="#0f172a"/>
+  <text x="91" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#0f172a">M</text>
+  <circle cx="337" cy="142" r="6.5" fill="#0f172a"/>
+  <text x="359" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#0f172a">A</text>
+  <circle cx="263" cy="142" r="6.5" fill="#0f172a"/>
+  <text x="243" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#0f172a">B</text>
+  <circle cx="263" cy="216" r="6.5" fill="#0f172a"/>
+  <text x="243" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#0f172a">C</text>
+  <circle cx="337" cy="216" r="6.5" fill="#0f172a"/>
+  <text x="359" y="224" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#0f172a">D</text>
+  <circle cx="337" cy="290" r="6.5" fill="#0f172a"/>
+  <text x="359" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#0f172a">E</text>
+  <line x1="127" y1="50" x2="177" y2="50" stroke="#0f172a" stroke-width="2.4" marker-end="url(#antArr)"/>
+  <line x1="97" y1="80" x2="97" y2="130" stroke="#0f172a" stroke-width="2.4" marker-end="url(#antArr)"/>
+  <circle cx="145" cy="36" r="4.5" fill="#92400e"/>
+  <circle cx="153" cy="36" r="3.5" fill="#92400e"/>
+  <circle cx="160" cy="35" r="4" fill="#78350f"/>
+  <circle cx="81" cy="96" r="4.5" fill="#92400e"/>
+  <circle cx="81" cy="104" r="3.5" fill="#92400e"/>
+  <circle cx="81" cy="111" r="4" fill="#78350f"/>
+</svg>
