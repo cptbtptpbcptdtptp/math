@@ -1,0 +1,16 @@
+profile/visuals/g1-06-04-c1-intro.svg
+  h_b68f7e1514d4b7 1-81
+scripts/starter_probes.json
+  h_b68f7e1514d4b7 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e4a6461ba2da037e1dfeaafbda81203a44c8358f",
+  "prompts": {},
+  "humans": {
+    "h_b68f7e1514d4b7": {
+      "author": "AZhan <7768919+cptbtptpbcptdtptp@users.noreply.github.com>"
+    }
+  }
+}
