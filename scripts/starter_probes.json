@@ -4,6 +4,6 @@
     {"skill_id": "G1-02-02", "target_ck": "C1", "path": "profile/visuals/g1-02-02-c1-intro.svg", "prompt": "看图里的①号队和②号队：“小兔前面有 3 个同学”和“从前数小兔排第 3 个”，这两个“3”有什么不一样？"},
     {"skill_id": "G1-02-03", "target_ck": "C1", "path": "profile/visuals/g1-02-03-c1-intro.svg", "prompt": "哥哥要给妹妹几块，两人才一样多？"},
     {"skill_id": "G1-01-03", "target_ck": "C1", "path": "profile/visuals/g1-01-03-c1-intro.svg", "prompt": "用②代入①，1 只小狗等于几只小鸭？"},
-    {"skill_id": "G1-06-04", "target_ck": "C1", "path": "profile/visuals/coin-maze-samples-blank.svg", "prompt": "先找提示数等于 0 或等于格子总数的行列。你能直接标出哪些格？"}
+    {"skill_id": "G1-06-04", "target_ck": "C1", "path": "profile/visuals/g1-06-04-c1-intro.svg", "prompt": "先找提示数等于 0 或等于 4（满格）的行和列，你能直接标出哪些格是 ×、哪些格是 ○？"}
   ]
 }
